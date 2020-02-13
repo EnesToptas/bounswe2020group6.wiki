@@ -20,16 +20,12 @@ _This is for testing italic._
 
 ***
 
-
-`
-int fib(int n) {  
-    if (n <= 1) 
-        return n; 
-    return fib(n-1) + fib(n-2); 
+```
+function test(){
+   console.log("notice blank line before this function.");
 }
 
-` 
-
+```
 ***
 
 
