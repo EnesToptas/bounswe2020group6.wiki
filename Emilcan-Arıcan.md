@@ -1,13 +1,13 @@
-#### About Me
-
+## About Me
+---
 I'm Emilcan Arıcan, an undergraduate computer engineering student at Boğaziçi University. I like abstract strategy games and animations.
 
-#### Skills
-
+## Skills
+---
 - C++, Python, Java
 - Embedded C
 
-#### Contact
-
+## Contact
+---
 - E-mail: emilcan.arican@gmail.com
 - GitHub: [UkcaGreen](https://github.com/UkcaGreen)
