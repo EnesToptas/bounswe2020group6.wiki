@@ -11,5 +11,3 @@ Hello! I'm Emilcan ArÄ±can, an undergraduate computer engineering student at BoÄ
 
 - E-mail: emilcan.arican@gmail.com
 - GitHub: [UkcaGreen](https://github.com/UkcaGreen)
-
-![](https://www.wallpaperup.com/uploads/wallpapers/2014/01/07/218757/79bc7afcd859b371cdd5f26bf4e53324-700.jpg)
