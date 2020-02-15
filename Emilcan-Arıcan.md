@@ -1,6 +1,6 @@
 #### About Me
 
-Hello! I'm Emilcan Arıcan, an undergraduate computer engineering student at Boğaziçi University. I like abstract strategy games and animations.
+I'm Emilcan Arıcan, an undergraduate computer engineering student at Boğaziçi University. I like abstract strategy games and animations.
 
 #### Skills
 
