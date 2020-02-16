@@ -4,4 +4,4 @@ Hello! I am a Computer Engineering student at Bogazici University.
 
 E-Mail : salih.c.ozcelik@gmail.com  
 Linkedin : www.linkedin.com/in/salihcanozcelik/  
-Github :  github.com/salihozcelik  
+Github :  www.github.com/salihozcelik  
