@@ -12,3 +12,5 @@
 
 # Meeting Notes
 * [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-1)
+# Github Repository Research
+* [Repository Research](https://github.com/bounswe/bounswe2020group6/wiki/Github-Repository-Research)
