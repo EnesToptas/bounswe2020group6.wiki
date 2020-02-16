@@ -1,1 +1,0 @@
-Salih Can Özçelik
