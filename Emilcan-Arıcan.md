@@ -1,6 +1,9 @@
 ## About Me
 I'm Emilcan Arıcan, an undergraduate computer engineering student at Boğaziçi University. I like abstract strategy games and animations.
 
+Here is a quote from one of my favourite authors:
+> Whatever it is you're seeking won't come in the form you're expecting. ~Haruki Murakami
+
 ## Skills
 - C++, Python, Java
 - Embedded C
