@@ -130,3 +130,26 @@ Stockfish has been improved over the years and currently has the elo rating of 3
 - Requires a UCI-compatible GUI.
 
 ---
+
+## Hamza IŞIKTAŞ
+### LibGDX
+
+[libGDX](https://github.com/libgdx/libgdx)  
+
+libGDX is a free and open-source game-development application framework written in the Java programming language with some C and C++ components for performance dependent code. It allows for the development of desktop and mobile games by using the same code base. It is cross-platform, supporting Windows, Linux, Mac OS X, Android, iOS, BlackBerry and web browsers with WebGL support.  
+
+[reference to the description](https://www.wikiwand.com/en/LibGDX)  
+
+#### Advantages  
+* It helps to create app working on multiple platforms with single source code.   
+* It has lots of robust functionality.  
+* It has active user community on forums and many tutorials.   
+
+#### Disadvantages  
+* It has no IDE like Godot or Unity.  
+* It requires some initial learning curve.  
+* It lacks a proper documentation and information.  
+
+#### Some references
+[https://gamedev.stackexchange.com/a/23693](https://gamedev.stackexchange.com/a/23693)  
+[https://www.quora.com/What-are-the-cons-of-libGDX/answer/Paruthi-Exe-1](https://www.quora.com/What-are-the-cons-of-libGDX/answer/Paruthi-Exe-1) 
