@@ -7,7 +7,7 @@
 * Tuba Çibuk  
 * [Hamza Işıktaş](https://github.com/bounswe/bounswe2020group6/wiki/Hamza-I%C5%9EIKTA%C5%9E)
 * [Hazer Babur](https://github.com/bounswe/bounswe2020group6/wiki/Hazer-Babur)  
-* Ömer Faruk Özdemir  
+* [Ömer Faruk Özdemir](https://github.com/bounswe/bounswe2020group6/wiki/Ömer-Faruk-Özdemir)
 * [Salih Can Özçelik](https://github.com/bounswe/bounswe2020group6/wiki/Salih-Can-%C3%96z%C3%A7elik)
 
 # Meeting Notes
