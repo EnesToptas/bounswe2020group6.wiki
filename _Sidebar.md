@@ -9,3 +9,6 @@
 * [Hazer Babur](https://github.com/bounswe/bounswe2020group6/wiki/Hazer-Babur)  
 * Ömer Faruk Özdemir  
 * [Salih Can Özçelik](https://github.com/bounswe/bounswe2020group6/wiki/Salih-Can-%C3%96z%C3%A7elik)
+
+# Meeting Notes
+* [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-1)
