@@ -174,3 +174,16 @@ libGDX is a free and open-source game-development application framework written 
 #### Some references
 [https://gamedev.stackexchange.com/a/23693](https://gamedev.stackexchange.com/a/23693)  
 [https://www.quora.com/What-are-the-cons-of-libGDX/answer/Paruthi-Exe-1](https://www.quora.com/What-are-the-cons-of-libGDX/answer/Paruthi-Exe-1) 
+
+## Gülsüm Tuba Çibuk
+
+* Repo : [Google Cartographer](https://github.com/googlecartographer/cartographer)
+* Web page : [Cartographer Web Page](https://google-cartographer-ros.readthedocs.io/en/latest/)
+
+### Things I Like
+* Cartographer is a system that provides real-time localization and mapping. It has ROS integration that makes life easier.
+* It is started to be developed by Google. A few years ago, it became open-source. So that we can use it now instead of [AMCL](https://github.com/ros-planning/navigation/tree/melodic-devel/amcl). It has better stability and reliability than AMCL. But it is harder to tune the parameters for our robots because it has more and complex parameters than AMCL. 
+* It has a good documentation on it's web page but it does not cover everything. Sometimes you should find the best solution for your robot by yourself that wastes your 3 days at least. 
+### Things I Hate
+* A really bad thing about cartographer is that runs on only CPU. So you need a good CPU to run this system.
+* Compiling this project is a disaster. You should follow the [instructions](https://google-cartographer-ros.readthedocs.io/en/latest/compilation.html) strictly. You should be careful about versions.
