@@ -1,4 +1,4 @@
-## 🎓  Team Members  
+### 🎓  Team Members  
 * [Ahmet Berat Can](https://github.com/bounswe/bounswe2020group6/wiki/Ahmet-Berat-Can)  
 * [Doğukan Kalkan](https://github.com/bounswe/bounswe2020group6/wiki/Do%C4%9Fukan-Kalkan)  
 * [Emilcan Arıcan](https://github.com/bounswe/bounswe2020group6/wiki/Emilcan-Ar%C4%B1can)
@@ -9,9 +9,9 @@
 * [Hazer Babur](https://github.com/bounswe/bounswe2020group6/wiki/Hazer-Babur)  
 * [Ömer Faruk Özdemir](https://github.com/bounswe/bounswe2020group6/wiki/Ömer-Faruk-Özdemir)
 * [Salih Can Özçelik](https://github.com/bounswe/bounswe2020group6/wiki/Salih-Can-%C3%96z%C3%A7elik)
-## 🗓 Meeting Notes
+### 🗓 Meeting Notes
 * [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-1)
-## 📞 Communication Plan
+### 📞 Communication Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2020group6/wiki/Communication-Plan)
-## 📝 Github Repository Research
+### 📝 Github Repository Research
 * [Repository Research](https://github.com/bounswe/bounswe2020group6/wiki/Github-Repository-Research)
