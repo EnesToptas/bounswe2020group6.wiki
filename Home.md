@@ -7,6 +7,9 @@
 ## Meeting Notes ##
 * [Meeting Notes #1](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-1)
 
+## Issue Labels ##
+* [Issue Labels - Man Page](https://github.com/bounswe/bounswe2020group6/wiki/Issue-Labels)
+
 ## Resources ##
 * [Repository Research](https://github.com/bounswe/bounswe2020group6/wiki/Github-Repository-Research)
 
