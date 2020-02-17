@@ -191,3 +191,23 @@ libGDX is a free and open-source game-development application framework written 
 * Compiling this project is a disaster. You should follow the [instructions](https://google-cartographer-ros.readthedocs.io/en/latest/compilation.html) strictly. You should be careful about versions.
 
 ---
+## Ahmet Berat Can 
+### Faker.js
+
+[https://github.com/Marak/faker.js](https://github.com/Marak/faker.js)
+
+It generates massive amounts of fake data in the browser and node.js.
+Such as image, commit, address, date, phone number. It is useful for testing web applications before publish them. 
+
+
+##### Pros:
+
+- Clean and useful coding
+- Well-explained documentation and guideline for proper usage.
+- Good demo
+
+##### Cons:
+
+- Not meaningful examples for some languages
+- Images are not match with genders some cases.
+---
