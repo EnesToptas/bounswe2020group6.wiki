@@ -1,34 +1,38 @@
-## HW1 Report  
+## HW1 Report  ##
 
 _Ömer Faruk Özdemir_
----  
+  
+### Serverless
 https://github.com/serverless/serverless    
 
-Pros:  
+**Pros**:  
 -Simple page  
 -Good explanation about installation and usage  
 -Good structure  
 -Convenient tool for developers.  
----  
+  
+### Chakra-UI
 https://github.com/chakra-ui/chakra-ui  
   
-Pros:  
+**Pros**:  
 -Simple page   
 -Sufficient explanation  
 -Easy and modular tool for ui  
   
-Cons:  
+**Cons**:  
 -Lack of wiki page(though it is acceptible for this project since there are many contributors).
   
----  
+### Front-End-Checklist
 https://github.com/thedaviddias/Front-End-Checklist  
   
-Pros:  
+**Pros**:  
 -Detailed explanation  
 -Great tool for front end developers.  
   
-Cons:  
+**Cons**:  
 -Lack of structure and wiki page.  
+
+  
 ---
 
 _Ezgi Gulperi Er_
