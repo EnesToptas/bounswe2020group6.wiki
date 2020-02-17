@@ -175,6 +175,8 @@ libGDX is a free and open-source game-development application framework written 
 [https://gamedev.stackexchange.com/a/23693](https://gamedev.stackexchange.com/a/23693)  
 [https://www.quora.com/What-are-the-cons-of-libGDX/answer/Paruthi-Exe-1](https://www.quora.com/What-are-the-cons-of-libGDX/answer/Paruthi-Exe-1) 
 
+---
+
 ## Gülsüm Tuba Çibuk
 
 * Repo : [Google Cartographer](https://github.com/googlecartographer/cartographer)
@@ -187,3 +189,5 @@ libGDX is a free and open-source game-development application framework written 
 ### Things I Hate
 * A really bad thing about cartographer is that runs on only CPU. So you need a good CPU to run this system.
 * Compiling this project is a disaster. You should follow the [instructions](https://google-cartographer-ros.readthedocs.io/en/latest/compilation.html) strictly. You should be careful about versions.
+
+---
