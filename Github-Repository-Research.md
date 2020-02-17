@@ -131,6 +131,23 @@ Stockfish has been improved over the years and currently has the elo rating of 3
 
 ---
 
+## Muhammed Enes Toptaş
+### Electron
+
+https://github.com/electron/electron
+
+That's a framework allowing developers to write cross-platform desktop applications using JS, HTML and CSS. It is based on Node.js and Chromium.
+
+#### Pros
+* Excellent documentation and labeling
+* Open source, everyone can contribute
+* Has many use cases
+#### Cons
+* Issues section is abused by spam accounts and phishing scams.
+* Might be complicated for beginners.
+
+---
+
 ## Hamza IŞIKTAŞ
 ### LibGDX
 
