@@ -1,1 +1,24 @@
-Welcome to the bounswe2020group6 wiki!
+# Welcome to the bounswe2020group6 wiki! #
+
+## About ##
+* We are a group of Computer Engineering students from Boğaziçi University who are currently taking CMPE352 and will be taking CMPE451 in the next semester. This page is the home page of our project which provides links to personal wiki page of each team member and detailed information regarding meetings, discussions and communication. <br/><br/>
+* This page will be updated throughout the semester.
+
+## Meeting Notes ##
+* [Meeting Notes #1](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-1)
+
+## Resources ##
+* [Repository Research](https://github.com/bounswe/bounswe2020group6/wiki/Github-Repository-Research)
+
+## Communication Plan ##
+
+## Team Members ##
+* [Ahmet Berat Can](https://github.com/bounswe/bounswe2020group6/wiki/Ahmet-Berat-Can)
+* [Doğukan Kalkan](https://github.com/bounswe/bounswe2020group6/wiki/Do%C4%9Fukan-Kalkan)
+* [Emilcan Arıcan](https://github.com/bounswe/bounswe2020group6/wiki/Emilcan-Ar%C4%B1can) (_Communicator_)
+* [Muhammed Enes Toptaş](https://github.com/bounswe/bounswe2020group6/wiki/Muhammed-Enes-Topta%C5%9F)
+* [Ezgi Gülperi Er](https://github.com/bounswe/bounswe2020group6/wiki/Ezgi-G%C3%BClperi-Er)
+* [Hamza Işıktaş](https://github.com/bounswe/bounswe2020group6/wiki/Hamza-I%C5%9EIKTA%C5%9E)
+* [Hazer Babur](https://github.com/bounswe/bounswe2020group6/wiki/Hazer-Babur)
+* [Ömer Faruk Özdemir](https://github.com/bounswe/bounswe2020group6/wiki/%C3%96mer-Faruk-%C3%96zdemir)
+* [Salih Can Özçelik](https://github.com/bounswe/bounswe2020group6/wiki/Salih-Can-%C3%96z%C3%A7elik)
