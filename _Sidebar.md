@@ -9,6 +9,8 @@
 * [Hazer Babur](https://github.com/bounswe/bounswe2020group6/wiki/Hazer-Babur)  
 * [Ömer Faruk Özdemir](https://github.com/bounswe/bounswe2020group6/wiki/Ömer-Faruk-Özdemir)
 * [Salih Can Özçelik](https://github.com/bounswe/bounswe2020group6/wiki/Salih-Can-%C3%96z%C3%A7elik)
+### 🔍 Issue Labels
+* [Issue Labels - Man Page](https://github.com/bounswe/bounswe2020group6/wiki/Issue-Labels)
 ### 🗓 Meeting Notes
 * [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-1)
 ### 📞 Communication Plan
