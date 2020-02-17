@@ -11,6 +11,7 @@
 * [Repository Research](https://github.com/bounswe/bounswe2020group6/wiki/Github-Repository-Research)
 
 ## Communication Plan ##
+* [Communication Plan](https://github.com/bounswe/bounswe2020group6/wiki/Communication-Plan)
 
 ## Team Members ##
 * [Ahmet Berat Can](https://github.com/bounswe/bounswe2020group6/wiki/Ahmet-Berat-Can)
@@ -22,3 +23,4 @@
 * [Hazer Babur](https://github.com/bounswe/bounswe2020group6/wiki/Hazer-Babur)
 * [Ömer Faruk Özdemir](https://github.com/bounswe/bounswe2020group6/wiki/%C3%96mer-Faruk-%C3%96zdemir)
 * [Salih Can Özçelik](https://github.com/bounswe/bounswe2020group6/wiki/Salih-Can-%C3%96z%C3%A7elik)
+* [Tuba Çibuk](https://github.com/bounswe/bounswe2020group6/wiki/G%C3%BCls%C3%BCm-Tuba-%C3%87ibuk)
