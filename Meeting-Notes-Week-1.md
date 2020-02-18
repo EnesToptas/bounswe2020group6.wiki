@@ -33,11 +33,13 @@
 -Thursday 12:00   
 
 
-***Issues  
+**Issues**  
 ------  
 | Assignment | Assignee | Deadline |
 | :---:      | :---:       | :---:           |
-| **-README Editing** | _Emilcan Arıcan_ | _17.02.2020 23.59_ |
+| **README Editing** | _Emilcan Arıcan_ | _17.02.2020 23.59_ |
+| **Customizing Issue Labels** | _Gülsüm Tuba Çibuk_ | _17.02.2020 23.59_ |
+| **Wiki Page Research & Creating** | _Salih Can Özçelik & Hamza Işıktaş_| _17.02.2020 23.59_ |
   
 _Emilcan Arıcan - Deadline: 17.02.2020 23.59_  
 **-Customizing Issue Labels**   
