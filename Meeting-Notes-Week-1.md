@@ -40,6 +40,10 @@
 | **README Editing** | _Emilcan Arıcan_ | _17.02.2020 23.59_ |
 | **Customizing Issue Labels** | _Gülsüm Tuba Çibuk_ | _17.02.2020 23.59_ |
 | **Wiki Page Research & Creating** | _Salih Can Özçelik & Hamza Işıktaş_| _17.02.2020 23.59_ |
+| **Creating Meeting Note & Template & Issuing Jobs*** | _Ömer Faruk Özdemir_ | _17.02.2020 23.59_ |
+| **Exploring Github And Looking To Other Pages And Creating Report** | _Everyone_ | _17.02.2020 23.59_ |
+| **Exploring Git** | _Everyone_ | _17.02.2020 23.59_ |
+| **Creating Personal Wiki Page** | _Everyone_ | _17.02.2020 23.59_ |
   
 _Emilcan Arıcan - Deadline: 17.02.2020 23.59_  
 **-Customizing Issue Labels**   
