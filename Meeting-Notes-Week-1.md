@@ -20,7 +20,7 @@
 #### Did not attend:  
   
 ## Agenda  
-  * [HW1] (https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/Cmpe352HW1.pdf)  
+[HW1](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/Cmpe352HW1.pdf)  
 
 ## Meeting Notes
   -Introduced ourselves.  
