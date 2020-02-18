@@ -33,9 +33,12 @@
 -Thursday 12:00   
 
 
-Issues  
+***Issues  
 ------  
-**-README Editing**  
+| Assignment | Assignee | Deadline |
+| :---:      | :---:       | :---:           |
+| **-README Editing** | _Emilcan Arıcan_ | _17.02.2020 23.59_ |
+  
 _Emilcan Arıcan - Deadline: 17.02.2020 23.59_  
 **-Customizing Issue Labels**   
 _Gülsüm Tuba Çibuk - Deadline: 17.02.2020 23.59_    
