@@ -21,6 +21,7 @@
   
 ## Agenda  
 -Decide on requirements  
+-Talk about the project  
 **[HW2](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW2.pdf)**  
 
 ## Meeting Notes
