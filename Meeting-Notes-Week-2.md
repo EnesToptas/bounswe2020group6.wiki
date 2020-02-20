@@ -1,6 +1,6 @@
 ## Meeting 1 - 20.02.2020 - 12:00 - BM A5  
 
-**Note Taker & Organizator**  
+**Note Taker & Meeting Manager**  
   * [Ömer Faruk Özdemir](https://github.com/bounswe/bounswe2020group6/)
   
 ## Participants:  
