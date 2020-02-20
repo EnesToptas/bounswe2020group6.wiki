@@ -42,5 +42,5 @@
 | **W3C Standards Research** | _Hamza Işıktaş_ | _25.02.2020 23.59_ |
 | **Research requirements in other repos** | _Everyone_ | _25.02.2020 23.59_ |
 | **Starting to initialize requirements** | _Everyone_ | _25.02.2020 23.59_ |
-| **Creating Meeting Notes & Assigning Issues ** | _Ömer Faruk Özdemir_ | _25.02.2020 23.59_ |
+| **Creating Meeting Notes & Assigning Issues** | _Ömer Faruk Özdemir_ | _25.02.2020 23.59_ |
 
