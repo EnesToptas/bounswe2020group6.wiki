@@ -30,9 +30,9 @@
   4-Created some questions for the customer   
   5-Brainstormed about structure of the project(features,structure etc.)  
 ## Questions  
-1-Is comment and rating enabled by all users or older colloboraters. ?
-2-Application selecting system(Automatic selecting, or manual selecting)? 
-3-Is public/private differentiation is for application or the project repo?
+1-Is comment and rating enabled by all users or older colloboraters?  
+2-Application selecting system(Automatic selecting, or manual selecting)?   
+3-Is public/private differentiation is for application or the project repo?  
   
 **Issues**  
 ------  
