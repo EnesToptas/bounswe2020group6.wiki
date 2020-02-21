@@ -17,7 +17,7 @@ This group shows us what kind of work the issue includes.
 <br>`programming` : This issue is about coding. So that the assignee can prepare him/herself to code.
 <br>`documenting` : This issue is about documenting. I wish best for the assignee! 
 <br>`research` : This issue is about googling.
-<br>`designing` : This issue is about desigs & flowcharts.
+<br>`designing` : This issue is about designs & flowcharts.
 
 ### 3. Status
 This group shows the reason of an issue.
