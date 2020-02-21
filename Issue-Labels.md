@@ -17,6 +17,7 @@ This group shows us what kind of work the issue includes.
 <br>`programming` : This issue is about coding. So that the assignee can prepare him/herself to code.
 <br>`documenting` : This issue is about documenting. I wish best for the assignee! 
 <br>`research` : This issue is about googling.
+<br>`designing` : This issue is about desigs & flowcharts.
 
 ### 3. Status
 This group shows the reason of an issue.
@@ -47,7 +48,7 @@ This group shows if there is another similar issue. The only member is `duplicat
 |new|programming|bug|urgent|all members|duplicate|
 |in progress|documenting|help!|high priority|||
 |completed|research|update|medium priority|||
-|overdue||abandoned|low priority|||
+|overdue|designing|abandoned|low priority|||
 |||fixed||||
 |||assignee change||||
 
