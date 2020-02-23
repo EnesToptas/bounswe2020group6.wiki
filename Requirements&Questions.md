@@ -18,6 +18,23 @@
     * **1.1.2.3 Minor 3**
       * **1.1.2.3.1** Minor 3.1
       * **1.1.2.3.2** Minor 3.2
+* #### **1.1.x Profile Page**
+    * **1.1.x.1** Users shall provide information about:
+      * **1.1.x.1.1** The research area
+      * **1.1.x.1.2** Recent publications
+      * **1.1.x.1.3** Affiliation
+
+    * **1.1.x.2** Users shall be able to make their profile public or private. 
+    * **1.1.x.3** Users shall be able to link their Google Scholar or ResearchGate accounts.  
+    * **1.1.x.4** Users shall be able to edit their own profile page. 
+    * **1.1.x.5** Users shall be able to see invitations that are sent from the other users. 
+    * **1.1.x.6** Users shall be able to see messages that are sent from the other users. 
+    * **1.1.x.7** Users shall be able to see ratings and comments that are made by other users concerning their behavior and experiences. 
+    * **1.1.x.8** Users shall be able to see other private users' followers, articles and following list if he/she follows that private user. 
+    * **1.1.x.9** Users shall be able to see other public users' followers, articles and the following list. 
+    * **1.1.x.10** Users shall be able to only see other user's research area if their profile is private and if he/she is not his/her friend. 
+
+
 	  
 * ### **1.2 System Requirements**
   * #### **1.2.1 SystemTool1**
