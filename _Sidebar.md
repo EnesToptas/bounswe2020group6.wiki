@@ -11,14 +11,14 @@
 * [Salih Can Özçelik](https://github.com/bounswe/bounswe2020group6/wiki/Salih-Can-%C3%96z%C3%A7elik)
 ### 💻 Project
 * [Project Description](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/CMPE352Spring2020ProjectAcademicCollaboration.pdf)
-### 🔍 Issue Labels
-* [Issue Labels - Man Page](https://github.com/bounswe/bounswe2020group6/wiki/Issue-Labels)
 ### 🗓 Meeting Notes
 * [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-1)
 * [Meeting #2 (20.02.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-2)
 ### 📎 Assignments
 * [Assignment #1](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/Cmpe352HW1.pdf)
 * [Assignment #2](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW2.pdf)
+### 🔍 Issue Labels
+* [Issue Labels - Man Page](https://github.com/bounswe/bounswe2020group6/wiki/Issue-Labels)
 ### 📞 Communication Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2020group6/wiki/Communication-Plan)
 ### 📝 Github Repository Research
