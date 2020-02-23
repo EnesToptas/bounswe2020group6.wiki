@@ -49,9 +49,7 @@
 * **3.3 Q4**: Can a registered user both collaborate on someone else's paper/project and post paper/project topic for other users to collaborate on?
 * **3.3 Q5**: Who should be able to comment on users' profiles ?
 * **3.3 Q6**: Who should be able to see that a paper/project is in progress.
-* **3.3 Q6**:
-* **3.3 Q6**:
-* **3.3 Q6**:
+
 
 
     
