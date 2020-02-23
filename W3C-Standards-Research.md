@@ -23,7 +23,7 @@ The main purpose was to create web standards so that websites look and work the 
 [Mobile Web](https://www.w3.org/standards/webdesign/mobilweb)  
 [Web Architecture](https://www.w3.org/standards/webarch/)
 
-### references
+### References
 [https://www.wikiwand.com/en/World_Wide_Web_Consortium](https://www.wikiwand.com/en/World_Wide_Web_Consortium)  
 [https://www.w3.org/](https://www.w3.org/)  
 [https://www.bopdesign.com/bop-blog/2013/06/the-importance-of-w3c-standards/](https://www.bopdesign.com/bop-blog/2013/06/the-importance-of-w3c-standards/)
