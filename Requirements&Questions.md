@@ -51,9 +51,9 @@
       * **1.2.2.2** Minor 2
 
 ## **2. Nonfunctional Requirements**
-* ### **2.1 Nonfunctional Reqs 1**
-    * **2.1.1** Minor 1
-    * **2.1.2** Minor 2
+* ### **2.1 Annotations**
+    * **2.1.1** System shall support [W3C Web Annotation Protocol](https://www.w3.org/TR/annotation-protocol/)
+    * **2.1.2** System shall follow [W3C Web Annotation Data Model](https://www.w3.org/TR/annotation-model/)
 * ### **2.2 Nonfunctional Reqs 2**
     * **2.2.1** Minor 1
     * **2.2.2** Minor 2  
