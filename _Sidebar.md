@@ -26,3 +26,4 @@
 * [Repository Research](https://github.com/bounswe/bounswe2020group6/wiki/Github-Repository-Research)
 ### 📝 W3C Research
 * [W3C Standards Research](https://github.com/bounswe/bounswe2020group6/wiki/W3C-Standards-Research)
+* [W3C Activity Streams Reseacrh](https://github.com/bounswe/bounswe2020group6/wiki/W3C-Activity-Streams-Research)
