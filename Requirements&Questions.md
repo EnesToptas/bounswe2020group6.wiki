@@ -36,22 +36,18 @@
        * **1.1.x.1.4** Documents
        * **1.1.x.1.5** Result plots / figures
      * **1.1.x.2** Collaborators shall be able to track the information shared by corresponding author.  
-     * **1.1.x.3** Collaborators shall be able to prepare document or article for submission simultaneously.
-  * #### **1.1.x Search Page**
-    * **1.1.x.1** Users shall be able to search:
-       * **1.1.x.1.1** Other users
-       * **1.1.x.1.2** Papers
-       * **1.1.x.1.3** Projects
-       * **1.1.x.1.4** Conferences
-       * **1.1.x.1.5** Journals
-    * **1.1.x.2** Users shall be able to filter contents according to:
-       * **1.1.x.2.1** Research area
-       * **1.1.x.2.2** Topic
-       * **1.1.x.2.3** Scope
-       * **1.1.x.2.4** Difficulty
-    * **1.1.x.3** Users shall be able to find related posts searching related keywords.
-    * **1.1.x.4** Users shall be able to see papers/journals/projects/conferences that they are interested in.
-   
+     * **1.1.x.3** Collaborators shall be able to prepare document or article for submission simultaneously. 
+  
+  * #### **1.1.x Paper/Project Page**
+     * **1.1.x.1** Users shall be able to create a new paper.
+     * **1.1.x.2** Users shall be able to create a new project.
+     * **1.1.x.3** Users shall be able to see the status of his/her paper(s).
+     * **1.1.x.4** Users shall be able to see the status of his/her project(s).
+     * **1.1.x.5** Users shall be able to edit the specifications of his/her paper(s).
+     * **1.1.x.6** Users shall be able to edit the specifications of his/her project(s).
+     * **1.1.x.7** Users shall be able to see his/her paper(s) in progress.
+     * **1.1.x.8** Users shall be able to see his/her project(s) in progress.
+ 
 * ### **1.2 System Requirements**
   * #### **1.2.1 SystemTool1**
     * **1.2.1.1** Minor 1
