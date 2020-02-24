@@ -24,7 +24,7 @@ The main purpose was to create web standards so that websites look and work the 
 
 ### References
 [https://en.wikipedia.org/wiki/Activity_Streams_(format)](https://en.wikipedia.org/wiki/Activity_Streams_(format))  
-[https://www.w3.org/wiki/Activity_Streams](https://www.w3.org/wiki/Activity_Streams  
+[https://www.w3.org/wiki/Activity_Streams](https://www.w3.org/wiki/Activity_Streams)  
 [https://www.w3.org/Consortium/](https://www.w3.org/Consortium/)
 
 
