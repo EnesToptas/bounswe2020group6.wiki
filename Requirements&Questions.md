@@ -15,7 +15,7 @@ special issues
       * **1.1.1.4.2** Basic user shall provide name, surname, email and password
       * **1.1.1.4.3** User shall validate account via e-mail.
       * **1.1.1.4.4** Users which are academicians should provide university name they're working and academic area they're studying also they should upload two photos of themselves
-      * **1.1.1.4.5** User which are academicians should provide TC number.
+      * **1.1.1.4.5** Users which are academicians should provide TC number.
   
   * #### **1.1.2 Registered Users**
     * **1.1.2.1** User shall login by email and password provided 
