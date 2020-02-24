@@ -9,6 +9,8 @@
 * [Hazer Babur](https://github.com/bounswe/bounswe2020group6/wiki/Hazer-Babur)  
 * [Ömer Faruk Özdemir](https://github.com/bounswe/bounswe2020group6/wiki/Ömer-Faruk-Özdemir)
 * [Salih Can Özçelik](https://github.com/bounswe/bounswe2020group6/wiki/Salih-Can-%C3%96z%C3%A7elik)
+* [Cemre Efe Karakaş](https://github.com/bounswe/bounswe2020group6/wiki/Cemre-Efe-Karakaş)
+
 ### 💻 Project
 * [Project Description](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/CMPE352Spring2020ProjectAcademicCollaboration.pdf)
 * [Project Requirements & Questions](https://github.com/bounswe/bounswe2020group6/wiki/Requirements&Questions)
