@@ -28,7 +28,17 @@
     * **1.1.x.4** Users shall be able to see invitations that are sent from the other users. 
     * **1.1.x.5** Users shall be able to see messages that are sent from the other users. 
     * **1.1.x.6** Users shall be able to see ratings and comments that are made by other users concerning their behavior and experiences. 
-    
+   * #### **1.1.x Creating / Editing Page**
+    * **1.1.x.1** Authors shall be able to share information about:
+      * **1.1.x.1.1** Deadline of submission
+      * **1.1.x.1.2** Milestones
+      * **1.1.x.1.3** Codes
+      * **1.1.x.1.4** Documents
+      * **1.1.x.1.5** Result plots / figures
+ 
+    * **1.1.x.2** Collaborators shall be able to track the information shared by corresponding author.  
+    * **1.1.x.3** Collaborators shall be able to prepare document or article for submission simultaneously. 
+   
 * ### **1.2 System Requirements**
   * #### **1.2.1 SystemTool1**
     * **1.2.1.1** Minor 1
