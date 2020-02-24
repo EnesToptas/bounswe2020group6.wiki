@@ -94,7 +94,23 @@ special issues
     * **1.2.1.5** System shall provide recommendation system based on the user activities and profile.
 
 	  
-  * #### **1.2.2 SystemType2**                                                                          
+  * #### **1.2.2 Homepage**                                                                          
+      * **1.2.2.1** System shall provide a homepage for each registered user according to the user's interests.
+      * **1.2.2.2** System shall provide a homepage that enables registered users to see upcoming events, news about projects and papers, and such.
+      * **1.2.2.3** System shall provide a login page for those who are not registered or signed in.
+
+	  
+  * #### **1.2.3 Profile Page**                                                                          
+      * **1.2.3.1** System shall provide a profile page for each registered user, showcasing their interests, past contributions to projects and papers, their contacts and their related links (such as Google Scholar).
+      * **1.2.3.2** System shall retrieve information (citations, h-index and etc.) of a user from their Google Scholar/ResearchGate pages.
+
+	  
+  * #### **1.2.2 Events**                                                                          
+      * **1.2.2.1** Minor 1
+      * **1.2.2.2** Minor 2
+
+	  
+  * #### **1.2.2 Project/Paper Page**                                                                          
       * **1.2.2.1** Minor 1
       * **1.2.2.2** Minor 2
 
