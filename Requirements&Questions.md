@@ -5,19 +5,27 @@
 ***
 ## **1. Functional Requirements**
 * ### **1.1 User Requirements**
-  * #### **1.1.1 UserType1**
-    * **1.1.1.1** Minor 1
-    * **1.1.1.2** Minor 2
-    * **1.1.1.3 Minor 3**
-      * **1.1.1.3.1** Minor 3.1
-      * **1.1.1.3.2** Minor 3.2
-	  
-  * #### **1.1.2 User Type2**
-    * **1.1.2.1** Minor 1
-    * **1.1.2.2** Minor 2
-    * **1.1.2.3 Minor 3**
-      * **1.1.2.3.1** Minor 3.1
-      * **1.1.2.3.2** Minor 3.2
+  * #### **1.1.1 Guests**
+    * **1.1.1.1** Guests shall be able to search and see public papers or projects
+    * **1.1.1.2** Guests should be able to see profile pages of authors, contributors and collaborators of papers and projects
+    * **1.1.1.3** user can search related information about the upcoming conferences or journal
+special issues
+    * **1.1.1.4 Registration**
+      * **1.1.1.4.1** Guests should be able to register
+      * **1.1.1.4.2** Basic user shall provide name, surname, email and password
+      * **1.1.1.4.3** User shall validate account via e-mail.
+      * **1.1.1.4.4** Users which are academicians should provide university name they're working and academic area they're studying also they should upload two photos of themselves
+      * **1.1.1.4.5** User which are academicians should provide TC number.
+  
+  * #### **1.1.2 Registered Users**
+    * **1.1.2.1** User shall login by email and password provided 
+    * **1.1.2.2** User can send request to join the team of authors
+    * **1.1.2.3** User can accept or reject requests to join the team of authors
+    * **1.1.2.4** User can invite any academicians to participate
+    * **1.1.2.5** User can invite any academicians to participate
+    * **1.1.2.6** user can search related information about the upcoming conferences or journal
+special issues
+
   * #### **1.1.x Profile Page**
      * **1.1.x.1** Users shall provide information about:
        * **1.1.x.1.1** The research area
