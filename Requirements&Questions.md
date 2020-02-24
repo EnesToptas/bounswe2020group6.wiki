@@ -65,14 +65,15 @@
      * **1.1.x.8** Users shall be able to see his/her project(s) in progress.
  
 * ### **1.2 System Requirements**
-  * #### **1.2.1 SystemTool1**
-    * **1.2.1.1** Minor 1
-    * **1.2.1.2** Minor 2
-    * **1.2.1.3 Minor 3**
-      * **1.2.1.3.1** Minor 3.1
-      * **1.2.1.3.2** Minor 3.2
+  * #### **1.2.1 Search & Recommendation**
+    * **1.2.1.1** System shall support basic search of the available content.
+    * **1.2.1.2** System shall support semantic search.
+    * **1.2.1.3** System shall provide a tagging system.
+    * **1.2.1.4** System shall provide a filtering system.
+    * **1.2.1.5** System shall provide recommendation system based on the user activities and profile.
+
 	  
-    * #### **1.2.2 SystemType2**                                                                          
+  * #### **1.2.2 SystemType2**                                                                          
       * **1.2.2.1** Minor 1
       * **1.2.2.2** Minor 2
 
