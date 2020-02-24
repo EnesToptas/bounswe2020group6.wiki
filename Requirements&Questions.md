@@ -130,6 +130,8 @@ special issues
     * **3.15.3 Q15.3**: Should a registered user be able to see papers/projects posted without following the users who posted them? If so,
         * **3.15.3.1 Q15.3.1**: Should he/she be able to request to join papers/projects without following the users who posted them?
     * **3.15.4 Q15.4**: Should a registered user be able to invite another registered user for collaboration without following him/her?
-	
+* **3.16 Q16**: Should a user can be added to a project during the creation?
+* **3.17 Q17**: Should there be an unrelated tag report system?
+
 	  
 	  
