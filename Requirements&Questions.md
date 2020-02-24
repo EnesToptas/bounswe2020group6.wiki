@@ -1,11 +1,11 @@
 # Glossary
 * **Annotation:** A note by way of explanation or comment added to a text, diagram or image.
-* User: A person capable of contributing to or collaborating with others Projects/Papers, and has their own profile page. Authentication is required. There are 2 types of users, personal and corporal(institutional).
-* Events: The news about upcoming conferences, meetings and important dates.
-* Guest: The user who is able to view Projects/Papers and see people's profile pages. No Authentication is required.
-* Profile: A visual display of personal data associated with a specific user.
-* Search: Find semantically similar users and Projects/Papers on the context information provided in the semantic tags.
-* Password: Consists of at least six characters (the more the merrier) that are a combination of letters and numbers.
+* **User:** A person capable of contributing to or collaborating with others Projects/Papers, and has their own profile page. Authentication is required. There are 2 types of users, personal and corporal(institutional).
+* **Events:** The news about upcoming conferences, meetings and important dates.
+* **Guest:** The user who is able to view Projects/Papers and see people's profile pages. No Authentication is required.
+* **Profile:** A visual display of personal data associated with a specific user.
+* **Search:** Find semantically similar users and Projects/Papers on the context information provided in the semantic tags.
+* **Password:** Consists of at least six characters (the more the merrier) that are a combination of letters and numbers.
 
 # **Project Requirements**
 
