@@ -40,29 +40,29 @@ special issues
 
     - **1.1.x.1** Authors shall be able to share information about:
 
-    - **1.1.x.1.1** Topic of the research
+      - **1.1.x.1.1** Topic of the research
 
-    - **1.1.x.1.2** Deadline of submission
-    - **1.1.x.1.3** Milestones
-    - **1.1.x.1.4** Codes
-    - **1.1.x.1.5** Documents
-    - **1.1.x.1.6** Result plots / figures
-    - **1.1.x.1.7** Required skills in order to apply.
-    - **1.1.x.1.8** If the project is funded or not.
+      - **1.1.x.1.2** Deadline of submission
+      - **1.1.x.1.3** Milestones
+      - **1.1.x.1.4** Codes
+      - **1.1.x.1.5** Documents
+      - **1.1.x.1.6** Result plots / figures
+      - **1.1.x.1.7** Required skills in order to apply.
+      - **1.1.x.1.8** If the project is funded or not.
 
-  - **1.1.x.2** Author shall be able to add a summary part.
+    - **1.1.x.2** Author shall be able to add a summary part.
 
-  - **1.1.x.3** Author shall be able to state the type of the content (Paper or Project).
+    - **1.1.x.3** Author shall be able to state the type of the content (Paper or Project).
 
-  - **1.1.x.4** Author shall be able to state whether project/paper is private or public.
+    - **1.1.x.4** Author shall be able to state whether project/paper is private or public.
 
-  - **1.1.x.5** Author shall be able to add co-authors and contributors during creation of a project.
+    - **1.1.x.5** Author shall be able to add co-authors and contributors during creation of a project.
 
-  - **1.1.x.6** Author shall be able to add tags related to project/paper.
+    - **1.1.x.6** Author shall be able to add tags related to project/paper.
 
-  - **1.1.x.7** Collaborators shall be able to track the information shared by corresponding author.  
+    - **1.1.x.7** Collaborators shall be able to track the information shared by corresponding author.  
 
-  - **1.1.x.8** Collaborators shall be able to prepare document or article for submission simultaneously.
+    - **1.1.x.8** Collaborators shall be able to prepare document or article for submission simultaneously.
 
   * #### **1.1.x Search Page**
      * **1.1.x.1** Users shall be able to search:
