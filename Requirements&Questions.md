@@ -25,6 +25,11 @@ special issues
     * **1.1.2.5** user can search related information about the upcoming conferences or journal
 special issues
 
+  * #### **1.1.x Home Page**
+     * **1.1.x.1** There should be Paper/Project Page section
+     * **1.1.x.2** There should be Search Page section 
+     * **1.1.x.3** There should be Creating/Editing Page section
+
   * #### **1.1.x Profile Page**
      * **1.1.x.1** Users shall provide information about:
        * **1.1.x.1.1** The research area
