@@ -14,6 +14,6 @@ I'm an aspiring Computer Engineering student at Boğaziçi University.
 
 ## Contact Information
 
-email: cemreefe@gmail.com
-[github](github.com/cemreefe)
+* [cemreefe@gmail.com](cemreefe@gmail.com)
+* [github](github.com/cemreefe)
 
