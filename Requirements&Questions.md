@@ -29,8 +29,9 @@ special issues
     * **1.1.2.2** User can send request to join the team of authors
     * **1.1.2.3** User can accept or reject requests to join the team of authors
     * **1.1.2.4** User can invite any academicians to participate
-    * **1.1.2.5** user can search related information about the upcoming conferences or journal
+    * **1.1.2.5** User can search related information about the upcoming conferences or journal
 special issues
+    * **1.1.2.6** User shall be able to rate and comment other users that s/he collaborated with. 
 
   * #### **1.1.3 Profile Page**
      * **1.1.3.1** Users shall provide information about:
