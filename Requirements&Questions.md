@@ -15,7 +15,7 @@
   * #### **1.1.1 Guests**
     * **1.1.1.1** Guests shall be able to search and see public papers or projects
     * **1.1.1.2** Guests should be able to see profile pages of authors, contributors and collaborators of papers and projects
-    * **1.1.1.3** user can search related information about the upcoming conferences or journal
+    * **1.1.1.3** Guests can search related information about the upcoming conferences or journal
 special issues
     * **1.1.1.4 Registration**
       * **1.1.1.4.1** Guests should be able to register
