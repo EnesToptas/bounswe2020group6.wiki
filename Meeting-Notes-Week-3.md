@@ -7,7 +7,7 @@
 
 #### Attended:  
   * [Salih Can Özçelik](https://github.com/bounswe/bounswe2020group6/wiki/Salih-Can-Özçelik)
-  * [Hamza Işıktaş](https://github.com/bounswe/bounswe2020group6/wiki/Hamza-ISIKTAS)
+  * [Hamza Işıktaş](https://github.com/bounswe/bounswe2020group6/wiki/Hamza-IŞIKTAŞ)
   * [Gülsüm Tuba Çibuk](https://github.com/bounswe/bounswe2020group6/wiki/Gülsüm-Tuba-Çibuk)
   * [Ezgi Gülperi Er](https://github.com/bounswe/bounswe2020group6/wiki/Ezgi-Gülperi-Er)
   * [Emilcan Arıcan](https://github.com/bounswe/bounswe2020group6/wiki/Emilcan-Arıcan)
@@ -15,7 +15,7 @@
   * [Doğukan Kalkan](https://github.com/bounswe/bounswe2020group6/wiki/Doğukan-Kalkan)
   * [Ahmet Berat Can](https://github.com/bounswe/bounswe2020group6/wiki/Ahmet-Berat-Can)
   * [Ömer Faruk Özdemir](https://github.com/bounswe/bounswe2020group6/wiki/Ömer-Faruk-Özdemir)
-  * [Muhammed Enes Toptaş](https://github.com/bounswe/bounswe2020group6/wiki/Muhammed-Enes-Toptaş)
+  * [Muhammed Enes Toptaş](https://github.com/bounswe/bounswe2020group6/wiki/Muhammed-Enes-Toptaş)  
   * [Cemre Efe Karakaş](https://github.com/bounswe/bounswe2020group6/wiki/Cemre-Efe-Karakaş)
 
 #### Did not attend:  
