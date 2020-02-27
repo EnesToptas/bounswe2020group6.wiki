@@ -24,8 +24,7 @@
 * [Issue Labels - Man Page](https://github.com/bounswe/bounswe2020group6/wiki/Issue-Labels)
 ### 📞 Communication Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2020group6/wiki/Communication-Plan)
-### 📝 Github Repository Research
-* [Repository Research](https://github.com/bounswe/bounswe2020group6/wiki/Github-Repository-Research)
-### 📝 W3C Research
+### 📝 Research
+* [Github Repository Research](https://github.com/bounswe/bounswe2020group6/wiki/Github-Repository-Research)
 * [W3C Standards Research](https://github.com/bounswe/bounswe2020group6/wiki/W3C-Standards-Research)
 * [W3C Activity Streams Reseacrh](https://github.com/bounswe/bounswe2020group6/wiki/W3C-Activity-Streams-Research)
