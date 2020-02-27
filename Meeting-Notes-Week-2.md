@@ -7,16 +7,15 @@
 
 #### Attended:  
   * [Salih Can Özçelik](https://github.com/bounswe/bounswe2020group6/wiki/Salih-Can-Özçelik)
-  * [Hamza Işıktaş](https://github.com/bounswe/bounswe2020group6/wiki/Hamza-Işıktaş)
+  * [Hamza Işıktaş](https://github.com/bounswe/bounswe2020group6/wiki/Hamza-ISIKTAS)
   * [Gülsüm Tuba Çibuk](https://github.com/bounswe/bounswe2020group6/wiki/Gülsüm-Tuba-Çibuk)
   * [Ezgi Gülperi Er](https://github.com/bounswe/bounswe2020group6/wiki/Ezgi-Gülperi-Er)
   * [Emilcan Arıcan](https://github.com/bounswe/bounswe2020group6/wiki/Emilcan-Arıcan)
-  * [Hazer Babür](https://github.com/bounswe/bounswe2020group6/wiki/Hazer-Babür)
+  * [Hazer Babür](https://github.com/bounswe/bounswe2020group6/wiki/Hazer-Babur)
   * [Doğukan Kalkan](https://github.com/bounswe/bounswe2020group6/wiki/Doğukan-Kalkan)
   * [Ahmet Berat Can](https://github.com/bounswe/bounswe2020group6/wiki/Ahmet-Berat-Can)
   * [Ömer Faruk Özdemir](https://github.com/bounswe/bounswe2020group6/wiki/Ömer-Faruk-Özdemir)
-  * [Muhammed Enes Toptaş](https://github.com/bounswe/bounswe2020group6/wiki/Muhammed-Enes-Toptaş)
-
+  * [Muhammed Enes Toptaş](https://github.com/bounswe/bounswe2020group6/wiki/Muhammed-Enes-Toptaş)  
 #### Did not attend:  
   
 ## Agenda  
