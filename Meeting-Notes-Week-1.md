@@ -7,7 +7,7 @@
 
 #### Attended:  
   * [Salih Can Özçelik](https://github.com/bounswe/bounswe2020group6/wiki/Salih-Can-Özçelik)
-  * [Hamza Işıktaş](https://github.com/bounswe/bounswe2020group6/wiki/Hamza-ISIKTAS)
+  * [Hamza Işıktaş](https://github.com/bounswe/bounswe2020group6/wiki/Hamza-IŞIKTAŞ)
   * [Gülsüm Tuba Çibuk](https://github.com/bounswe/bounswe2020group6/wiki/Gülsüm-Tuba-Çibuk)
   * [Ezgi Gülperi Er](https://github.com/bounswe/bounswe2020group6/wiki/Ezgi-Gülperi-Er)
   * [Emilcan Arıcan](https://github.com/bounswe/bounswe2020group6/wiki/Emilcan-Arıcan)
