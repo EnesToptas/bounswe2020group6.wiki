@@ -1,4 +1,4 @@
-Greetings and salutations! I am a senior Computer Engineering student at Boğaziçi University.
+Greetings and salutations! I am a junior Computer Engineering student at Boğaziçi University.
 
 # Contact me via
 Email:   m.enestoptas@gmail.com or muhammed.toptas@boun.edu.tr  
