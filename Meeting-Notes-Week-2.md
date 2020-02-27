@@ -1,21 +1,21 @@
 ## Meeting 2 - 20.02.2020 - 12:00 - Cmpe Building BM A5  
 
 **Note Taker & Meeting Manager**  
-  * [Ömer Faruk Özdemir](https://github.com/bounswe/bounswe2020group6/)
+  * [Ömer Faruk Özdemir](https://github.com/bounswe/bounswe2020group6/wiki/Ömer-Faruk-Özdemir)
   
 ## Participants:  
 
 #### Attended:  
-  * [Salih Can Özçelik](https://github.com/bounswe/bounswe2020group6/)
-  * [Hamza Işıktaş](https://github.com/bounswe/bounswe2020group6/)
-  * [Gülsüm Tuba Çibuk](https://github.com/bounswe/bounswe2020group6/)
-  * [Ezgi Gülperi Er](https://github.com/bounswe/bounswe2020group6/)
-  * [Emilcan Arıcan](https://github.com/bounswe/bounswe2020group6/)
-  * [Hazer Babür](https://github.com/bounswe/bounswe2020group6/)
-  * [Doğukan Kalkan](https://github.com/bounswe/bounswe2020group6/)
-  * [Ahmet Berat Can](https://github.com/bounswe/bounswe2020group6/)
-  * [Ömer Faruk Özdemir](https://github.com/bounswe/bounswe2020group6/)
-  * [Muhammed Enes Toptaş](https://github.com/bounswe/bounswe2020group6/)
+  * [Salih Can Özçelik](https://github.com/bounswe/bounswe2020group6/wiki/Salih-Can-Özçelik)
+  * [Hamza Işıktaş](https://github.com/bounswe/bounswe2020group6/wiki/Hamza-Işıktaş)
+  * [Gülsüm Tuba Çibuk](https://github.com/bounswe/bounswe2020group6/wiki/Gülsüm-Tuba-Çibuk)
+  * [Ezgi Gülperi Er](https://github.com/bounswe/bounswe2020group6/wiki/Ezgi-Gülperi-Er)
+  * [Emilcan Arıcan](https://github.com/bounswe/bounswe2020group6/wiki/Emilcan-Arıcan)
+  * [Hazer Babür](https://github.com/bounswe/bounswe2020group6/wiki/Hazer-Babür)
+  * [Doğukan Kalkan](https://github.com/bounswe/bounswe2020group6/wiki/Doğukan-Kalkan)
+  * [Ahmet Berat Can](https://github.com/bounswe/bounswe2020group6/wiki/Ahmet-Berat-Can)
+  * [Ömer Faruk Özdemir](https://github.com/bounswe/bounswe2020group6/wiki/Ömer-Faruk-Özdemir)
+  * [Muhammed Enes Toptaş](https://github.com/bounswe/bounswe2020group6/wiki/Muhammed-Enes-Toptaş)
 
 #### Did not attend:  
   
@@ -23,7 +23,7 @@
 1-Decide on requirements.  
 2-Read and talk about the project.  
 3-Start creating requirements document.  
-4-Talk about the issue tags.
+4-Talk about the issue tags.  
 **[HW2](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW2.pdf)**  
 
 ## Meeting Notes
