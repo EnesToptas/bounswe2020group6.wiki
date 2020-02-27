@@ -1,4 +1,4 @@
-## Meeting 1 - 13.02.2020 - 12:00 - BM A5  
+## Meeting 1 - 13.02.2020 - 12:00 - Cmpe Building BM A5  
 
 **Note Taker & Meeting Manager**  
   * [Ömer Faruk Özdemir](https://github.com/bounswe/bounswe2020group6/)
@@ -20,13 +20,16 @@
 #### Did not attend:  
   
 ## Agenda  
+1- Meet and get to know each other  
+2- Discuss the communication plan  
+3- Go over Assignment1  
 **[HW1](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/Cmpe352HW1.pdf)**  
 
 ## Meeting Notes
-  -Introduced ourselves.  
-  -Picked Slack as communication environment.  
-  -Decided on weekly meeting plan.  
-  -Talked about Week1's tasks, and distributed the work.  
+  1-Introduced ourselves.  
+  2-Picked Slack as communication environment.  
+  3-Decided on weekly meeting plan.  
+  4-Talked about Week1's tasks, and distributed the work.  
   
 ## Meeting Plan:  
 -Everyone  

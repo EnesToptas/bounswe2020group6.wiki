@@ -1,4 +1,4 @@
-## Meeting 2 - 20.02.2020 - 12:00 - BM A5  
+## Meeting 2 - 20.02.2020 - 12:00 - Cmpe Building BM A5  
 
 **Note Taker & Meeting Manager**  
   * [Ömer Faruk Özdemir](https://github.com/bounswe/bounswe2020group6/)
@@ -20,8 +20,10 @@
 #### Did not attend:  
   
 ## Agenda  
--Decide on requirements  
--Talk about the project  
+1-Decide on requirements  
+2-Read and talk about the project  
+3-Start creating requirements document  
+4-Talk about the issue tags
 **[HW2](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW2.pdf)**  
 
 ## Meeting Notes
@@ -30,6 +32,7 @@
   3-Talked about this weeks tasks, and what to do  
   4-Created some questions for the customer   
   5-Brainstormed about structure of the project(features,structure etc.)  
+  
 ## Questions  
 1-Is comment and rating enabled by all users or older colloboraters?  
 2-Application selecting system(Automatic selecting, or manual selecting)?   
