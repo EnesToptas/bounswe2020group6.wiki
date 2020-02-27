@@ -20,8 +20,8 @@
 #### Did not attend:  
   
 ## Agenda  
-1-Decide on requirements.  
-2-Read and talk about the project.  
+1-Read and talk about the project.  
+2-Decide on requirements.  
 3-Start creating requirements document.  
 4-Talk about the issue tags.  
 **[HW2](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW2.pdf)**  
