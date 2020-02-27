@@ -23,7 +23,7 @@
 1- Meet and get to know each other  
 2- Discuss the communication plan  
 3- Go over Assignment1  
-**[HW1](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/Cmpe352HW1.pdf)**  
+**[Assingment1](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/Cmpe352HW1.pdf)**  
 
 ## Meeting Notes
   1-Introduced ourselves.  

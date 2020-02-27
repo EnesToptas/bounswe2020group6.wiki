@@ -25,7 +25,7 @@
 2-Read the customer feedback talk about it.  
 3-Plan a meeting with customer.  
 4-Brainstorm about user scenarios.  
-**[HW3](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW3.pdf)**  
+**[Assingment3](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW3.pdf)**  
 
 ## Meeting Notes
   1-Talked over user feedback, decided actions with it.  
@@ -44,9 +44,9 @@
 | Assignment | Assignee | Deadline |
 | :---:      | :---:       | :---:           |
 | **Repo Research Report Fixing** | _Everyone_ | _03.03.2020 23.59_ |
-| **Communication Plan Editing** | _Ömer Faruk Özdemir_ | _03.03.2020 23.59_ |
+| **Communication Plan Fixing** | _Ömer Faruk Özdemir_ | _03.03.2020 23.59_ |
 | **Old Meeting Notes Fixing** | _Ömer Faruk Özdemir_ | _03.03.2020 23.59_ |
-| **Creating Meeting Notes** | _Ömer Faruk Özdemir_ | _03.03.2020 23.59_ |
+| **Creating Meeting Notes 3** | _Ömer Faruk Özdemir_ | _03.03.2020 23.59_ |
 | **Assigning Issues** | _Tuba_ | _03.03.2020 23.59_ |
 | **Taking An Appointment & Meeting With Customer** | _Emilcan, Gülperi, Doğukan_ | _03.03.2020 23.59_ |
 | **Writing User Scenarios** | _Salih Can & Hamza_ | _29.02.2020 23.59_ |
