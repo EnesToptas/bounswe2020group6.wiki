@@ -20,17 +20,17 @@
 #### Did not attend:  
   
 ## Agenda  
-1-Decide on requirements  
-2-Read and talk about the project  
-3-Start creating requirements document  
-4-Talk about the issue tags
+1-Decide on requirements.  
+2-Read and talk about the project.  
+3-Start creating requirements document.  
+4-Talk about the issue tags.
 **[HW2](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW2.pdf)**  
 
 ## Meeting Notes
-  1-Talked over project, and tried to decide on requirements    
-  2-Inspected old groups requirements  
-  3-Talked about this weeks tasks, and what to do  
-  4-Created some questions for the customer   
+  1-Talked over project, and tried to decide on requirements.    
+  2-Inspected old groups requirements.  
+  3-Talked about this weeks tasks, and what to do.  
+  4-Created some questions for the customer.   
   5-Brainstormed about structure of the project(features,structure etc.)  
   
 ## Questions  

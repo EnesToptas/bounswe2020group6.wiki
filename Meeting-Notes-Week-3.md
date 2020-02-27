@@ -27,14 +27,14 @@
 **[HW3](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW3.pdf)**  
 
 ## Meeting Notes
-  1-Talked over user feedback, decided actions with it  
-  2-Inspected old groups Mockups & Scenarios  
-  3-Talked about this weeks tasks, distributed the work   
-  4-Brainstormed about the user scenarios, and decided on them  
+  1-Talked over user feedback, decided actions with it.  
+  2-Inspected old groups Mockups & Scenarios.  
+  3-Talked about this weeks tasks, distributed the work.   
+  4-Brainstormed about the user scenarios, and decided on them.  
 
 ## User Scenarios
   1- Profile Page && Comment Part  
-  2- Paper/project idea posting
+  2- Paper/project idea posting  
   3- Inviting someone to paper/project 
 
 
@@ -42,7 +42,7 @@
 ------  
 | Assignment | Assignee | Deadline |
 | :---:      | :---:       | :---:           |
-| **Repo Research Report Fixing ** | _Everyone_ | _03.03.2020 23.59_ |
+| **Repo Research Report Fixing** | _Everyone_ | _03.03.2020 23.59_ |
 | **Communication Plan Editing** | _Ömer Faruk Özdemir_ | _03.03.2020 23.59_ |
 | **Old Meeting Notes Fixing** | _Ömer Faruk Özdemir_ | _03.03.2020 23.59_ |
 | **Creating Meeting Notes & Assigning Issues** | _Ömer Faruk Özdemir_ | _03.03.2020 23.59_ |
