@@ -46,7 +46,8 @@
 | **Repo Research Report Fixing** | _Everyone_ | _03.03.2020 23.59_ |
 | **Communication Plan Editing** | _Ömer Faruk Özdemir_ | _03.03.2020 23.59_ |
 | **Old Meeting Notes Fixing** | _Ömer Faruk Özdemir_ | _03.03.2020 23.59_ |
-| **Creating Meeting Notes & Assigning Issues** | _Ömer Faruk Özdemir_ | _03.03.2020 23.59_ |
+| **Creating Meeting Notes** | _Ömer Faruk Özdemir_ | _03.03.2020 23.59_ |
+| **Assigning Issues** | _Tuba_ | _03.03.2020 23.59_ |
 | **Taking An Appointment & Meeting With Customer** | _Emilcan, Gülperi, Doğukan_ | _03.03.2020 23.59_ |
 | **Writing User Scenarios** | _Salih Can & Hamza_ | _29.02.2020 23.59_ |
 | **Mockup Drawings** | _Tuba, Cemre, Ahmed Berat_ | _03.03.2020 23.59_ |
