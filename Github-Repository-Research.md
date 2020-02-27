@@ -51,13 +51,15 @@ Cons:
 ---
 _Salih Can Özçelik_
 
-https://github.com/flectra-hq/flectra
+https://github.com/numpy/numpy/wiki
 
-It is a free open source ERP.The main Flectra Apps include an Open Source CRM,Website Builder,eCommerce,Warehouse Management, Project Management,Billing & Accounting,Point of Sale,Human Resources,Marketing,Manufacturing, Purchase Management and many more.
+NumPy is the fundamental package needed for scientific computing with Python.
 
 Pros:  
 -Free  
 -Has lots of feature
+-Open source
+-Wiki page is okay
 
 Cons:  
 -Code is difficult to follow.You can easily get lost in the code
