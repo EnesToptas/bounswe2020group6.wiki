@@ -10,6 +10,10 @@ https://github.com/serverless/serverless
 -Good explanation about installation and usage  
 -Good structure  
 -Convenient tool for developers.  
+-Good written ReadMe file, detailed explanation.  
+-Frequently used good issue management.  
+**Cons**:  
+-There is no wiki page.  
   
 ### Chakra-UI
 https://github.com/chakra-ui/chakra-ui  
@@ -20,18 +24,19 @@ https://github.com/chakra-ui/chakra-ui
 -Easy and modular tool for ui  
   
 **Cons**:  
--Lack of wiki page(though it is acceptible for this project since there are many contributors).
+-Lack of wiki page.   
+-Lack of tags in the issues.  
   
 ### Front-End-Checklist
 https://github.com/thedaviddias/Front-End-Checklist  
   
 **Pros**:  
--Detailed explanation  
--Great tool for front end developers.  
-  
+-Detailed explanation in the ReadMe.    
+-Great tool for front end developers. 
+   
 **Cons**:  
 -Lack of structure and wiki page.  
-
+-Lack of labels in the issues.
   
 ---
 
