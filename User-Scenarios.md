@@ -92,7 +92,7 @@
 
 ### User story
 * Atakan is a primary school student who wants to broaden his academic skills. His main goal is to share his knowledge with the world so that a better world could be established with academy.  
-Scenario
+### Scenario
 * The little philosopher visits his profile page. He sees that he has 150k followers and by clicking his google scholar page link he sees that he has 98724 citations. There is an invite button that he can invite someone to his papers/projects. He also has an invitation box wherein he can see all invitations for him. He can accept or reject the invitations. There is also a comment section for his publications. There is also a section that he can see the papers and projects he is currently collaborating. 
 
 ### Acceptance criteria
