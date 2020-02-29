@@ -35,7 +35,9 @@
 
 ## User Scenarios
   1- A visit of a guest user.
-  2- A path of a registered user to post his paper/project idea 3- Inviting someone to paper/project 
+  2- A visit of a registered user to post his paper/project idea 
+  3- A visit of a registered user to invite someone to his papers/projects or to be invited to some papers/projects
+
 
 
 **Issues**  
