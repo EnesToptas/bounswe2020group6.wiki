@@ -1,6 +1,6 @@
 # Welcome to the bounswe2020group6 wiki! #
 
-![Group Logo](https://github.com/Tubagc/Files/blob/master/11d47265-500a-4ddd-a56a-49a1a0ca8fd4.jpg?raw=true)
+![Group Logo](https://github.com/bounswe/bounswe2020group6/blob/master/Files/Media/logo.jpg?raw=true)
 
 ## About ##
 * We are a group of Computer Engineering students from Boğaziçi University who are currently taking CMPE352 and will be taking CMPE451 in the next semester. This page is the home page of our project which provides links to personal wiki page of each team member and detailed information regarding meetings, discussions and communication. <br/><br/>
@@ -32,4 +32,4 @@
 * [Salih Can Özçelik](https://github.com/bounswe/bounswe2020group6/wiki/Salih-Can-%C3%96z%C3%A7elik)
 * [Tuba Çibuk](https://github.com/bounswe/bounswe2020group6/wiki/G%C3%BCls%C3%BCm-Tuba-%C3%87ibuk)
 
-![group photo](https://github.com/Tubagc/Files/blob/master/ad087f02-c3cc-4bfb-85b0-778456363511.jpg?raw=true)
+![group photo](https://github.com/bounswe/bounswe2020group6/blob/master/Files/Media/group-photo.png?raw=true)
