@@ -10,14 +10,14 @@
 * Playing, watching, and thinking about basketball
 ### Goals
 * Being an academic basketball researcher
-* Learning physics such that he can rule basketball
+* Learning physics such that he can nail basketball
 * Learning mathematics like his mother tongue to be a gambler
 
 ### User story
-* Ertugrul is a junior computer engineering student at Bogazici University. He wants to combine his computing and scientific skills with basketball and be the one who rule the whole game. He has followed basketball ever since he knew himself. 
+* Ertugrul is a junior computer engineering student at Bogazici University. He wants to combine his computing and scientific skills with basketball and be the one who rules the whole game. He has been into basketball for as long as he can remember. 
 
 ### Scenario
-* Ertugrul first visits the platform as a guest. Then he searches for some mechanical physics paper to know more about the movement of a basketball. He finds a paper and starts reading it. He also checks the profile page of the contributors. When he wanted to comment, he could not do it because he has not registered. After that he decides to be a registered user so that he can comment to posts, see what he has read up to now, publish papers and projects through his profile page, invite people to them, and join academic collaborations; he provides full name, password, and an e-mail address to register and validate his account. Since he is not an academician, he does not have to provide university-specific information and social security number. 
+* Ertugrul first visits the platform as a guest. Then he looks for some mechanical physics papers to learn more about the movement of a basketball. He finds a paper and starts reading it. He also checks the profile page of its contributors. When he wants to comment, he isn't able to do it since he is not registered. After that he decides to be a registered user so that he can comment to posts, see what he has read up to now, publish papers and projects through his profile page, invite people to contribute to them and join academic collaborations; he provides his full name, password, and an e-mail address to register and validate his account. Since he is not an academician, he does not have to provide university-specific information or his social security number. 
 
 ### Acceptance criteria
 
@@ -38,24 +38,24 @@
 ### Persona (Friedrich Nietzsche)
 * 34 years old
 * Nihilist.
-* German philosopher, cultural critic, composer, poet, philologist, and scholar of Latin and Greek whose work has exerted a profound influence on modern intellectual history.
+* German philosopher, cultural critic, composer, poet, philologist, and scholar of Latin and Ancient Greek whose work has exerted a profound influence on modern intellectual history.
 * Übermensch
-* Love horses
+* Loves horses
 ### Goals
 * Help other people comprehend the world around them
-* Want to publish papers, create projects, and invite people to his research
-* Respect an independent academic platform and support the platform
+* Publish papers, create projects, and invite people to his research
+* Paying respect to and supporting an independent academic platform
 
 ### Preconditions
 * The user has already logged in
 * Friedrich Nietzsche is an old member of the platform
-* He has a great portfolio beforehand
+* He already has a great portfolio beforehand
 	
 ### User story
-* Friedrich Nietzsche is a man who supports the independent academy. He wants to publish ideas/projects/papers to this free platform. He also stands up for that every individual should feel free in academy and not hesitate to reveal their ideas. 
+* Friedrich Nietzsche is a man who supports the independent academy. He wants to publish ideas/projects/papers on this free platform. He also stands up for every individual's right to feel free in academy and not hesitate to reveal their ideas. 
 	
 ### Scenario
-* Friedrich Nietzsche is a spirited member of academy but sick of people not appreciating good work. Because he believes his ideas are thrilling and paradigm-shifter, he applies our platform to be a registered user so that he can freely publish his ideas/papers/projects. While publishing his work he can set a topic of research, a deadline, some requirements, fund request and attach some documents. He can also add a summary part to his work that explains what the work is about and what type of project it is (paper, project). Besides, he can state whether the project is private or public. If the project is private only the collaborators can see its content and can modify it; other people can only see the summary part and collaborators. 
+* Friedrich Nietzsche is a spirited member of academy but sick of people not appreciating good work. Since he believes his ideas are thrilling and paradigm-shifting, he applies to our platform to be a registered user so that he can freely publish his ideas/papers/projects. . While publishing his work he can set a topic of research, a deadline, some requirements, he can create a fund request and attach some documents. He also has the choice to add a summary part to his work that explains what the work is about and what type of publication it is (paper, project). Besides, he can state whether the project is private or public. If the project is private only the collaborators can see its content and can modify it; other people can only see the summary part and collaborators. 
  
 ### Acceptance criteria
 * 1.1.6.1 Users shall be able to create a new paper.
@@ -74,10 +74,10 @@
 ### Persona (Atakan Kayalar)
 * 10 years old
 * Kid
-* Student at primary school
+* Primary school student
 * Part time philosopher
 * Enthusiastic about all kinds of books, papers, and projects
-* Currently holding the Guinness Record to read most book(250) in 5 months 
+* Currently holding the Guinness Record for most books read in 5 months (250)
 	
 ### Goals
 * Wants to expand his knowledge about academic philosophy
@@ -88,7 +88,7 @@
 * The user has already logged in
 * Atakan is a new member of the platform
 * He has a great portfolio beforehand
-* He has many followers who are interested in Atakan’s research and quotas. 
+* He has many followers who are interested in his research and quotas. 
 
 ### User story
 * Atakan is a primary school student who wants to broaden his academic skills. His main goal is to share his knowledge with the world so that a better world could be established with academy.  
