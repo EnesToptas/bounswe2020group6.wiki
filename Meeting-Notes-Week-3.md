@@ -34,9 +34,8 @@
   4-Brainstormed about the user scenarios, and decided on them.  
 
 ## User Scenarios
-  1- Profile Page && Comment Part  
-  2- Paper/project idea posting  
-  3- Inviting someone to paper/project 
+  1- A visit of a guest user.
+  2- A path of a registered user to post his paper/project idea 3- Inviting someone to paper/project 
 
 
 **Issues**  
