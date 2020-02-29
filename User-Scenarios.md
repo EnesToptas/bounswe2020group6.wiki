@@ -84,7 +84,7 @@
 * Wants to publish papers, create projects, and invite people to his research
 * Wants to join other academicians’ research
 
-###Preconditions
+### Preconditions
 * The user has already logged in
 * Atakan is a new member of the platform
 * He has a great portfolio beforehand
