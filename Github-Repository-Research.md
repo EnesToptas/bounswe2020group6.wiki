@@ -98,6 +98,9 @@ An Electronic Design Automation software. A desktop app that you can make electr
   - Informative wiki
   - "easy start" and "challenging start" labels are used for new contributors
 
+##### Cons:
+- None
+
 - Creative Commons Attribution
 
 ---
