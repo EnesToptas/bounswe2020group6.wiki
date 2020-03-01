@@ -80,7 +80,6 @@ A project that makes you able to create charts looks like hand drawn.
 ##### Pros:
 
 - Demo, and Code Sandbox links are provided
-- Simple user interface
 - Special thanks to contributors
 
 ##### Cons:
@@ -100,10 +99,6 @@ An Electronic Design Automation software. A desktop app that you can make electr
   - "easy start" and "challenging start" labels are used for new contributors
 
 - Creative Commons Attribution
-
-##### Cons:
-
-- Not free
 
 ---
 _Hazer Babür_
