@@ -125,8 +125,14 @@ https://github.com/official-stockfish/Stockfish
 
 _Doğukan Kalkan_
 
-Stockfish is an open-source chess engine. It is one of the strongest chess engines in the world, and also stronger than any other human chess master. It is also embedded into chess websites to enable the users to analyze their games, find their mistakes and blunders and improve their games. 
+* Stockfish is an open-source chess engine. It is one of the strongest chess engines in the world, and also stronger than any other human chess master. It is also embedded into chess websites to enable the users to analyze their games, find their mistakes and blunders and improve their games. 
 Stockfish has been improved over the years and currently has the elo rating of 3300+ while the reigning world champion, Magnus Carlsen, has had his peak rating of 2882, which is the highest in the history of chess. Thus, Stockfish is an excellent tool for the chess masters to analyze their games and improve the variations of certain openings.
+
+* The repository has a nice and well-organized Readme file. In the Readme file, there is an overview of the software that briefly explains necessities for it. There is also a section that explains the ways to run Stockfish in desired fashion and they also state that they accept any help coming from the users. There is also a section that explains the terms of use.
+
+* In the issues section, there are a lot of closed issued that were opened by the authors as well as the users who want to ask people about their problem. In the issues that the users opened, people in the Stockfish community help each other. Also there are several labels that can be used in issues to specify the issue as much as possible. 
+
+* However, the repository does not provide a wiki page, and I think the reason is the software itself is self-explanatory and there is also a website for it.
 
 ##### Pros:
 - Well-explained documentation and guideline for proper usage.
