@@ -209,10 +209,10 @@ Such as image, commit, address, date, phone number. It is useful for testing web
 
 - Clean and useful coding
 - Well-explained documentation and guideline for proper usage.
-- Good demo
+- Good demo.
+- Well usage of issue system. 
 
 ##### Cons:
 
-- Not meaningful examples for some languages
-- Images are not match with genders some cases.
+- Insufficient usage of issue labels.
 ---
