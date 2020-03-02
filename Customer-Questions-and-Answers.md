@@ -20,7 +20,7 @@
 
   **A5**: Only the ones that are worked with a user, shall comment on his/her profile.
 
-  - *Choose:* User shall be able to comment; after project completed, or when the collaboration is started.
+  *Choose:* User shall be able to comment; after project completed, or when the collaboration is started.
 
 - **Q6**: Who should be able to see that a paper/project is in progress ?
 
