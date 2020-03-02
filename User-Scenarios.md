@@ -106,6 +106,50 @@
 * 1.1.3.2 Users shall be able to link their Google Scholar or ResearchGate accounts.
 * 1.1.3.4 Users shall be able to see invitations that are sent from the other users
 
+###  Mockup
+* Atakan first logs in with his e-mail and password.
+
+
+![login](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/login.png?raw=true)
+
+* Then home page is opened.
+* He can see the pending projects/papers/conferences/journals
+* He can see the documents of the pending projects/papers/conferences/journals by clicking Link To Doc Button.
+* He can apply to projects/papers/conferences/journals by clicking Apply Button.
+* He can go to his profile page by clicking his own profile photo.
+
+![homepage](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/home%20page.png?raw=true)
+
+* If he clicks on the Link To Doc Button, he can see the document of the project/paper/conference/journal.
+
+![document](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/document.png?raw=true)
+
+* If he clicks on his own profile photo, his profile page is opened.
+* He can see his followers, buttons for linking Google Scholar or ResearchGate Accounts, and information about himself he wrote.
+* He can see his pending projects/papers/conferences/journals.
+* He can invite users by invite button, see applicants by appliers button.
+* He can accept or reject appliers.
+* He can start his pending projects/papers/conferences/journals by start button.
+* He can also see the projects/papers/conferences/journals he collaborates. 
+* He can go to project page by go button.
+* He can see ratings and comments by other users he collabrated with.
+
+![profile page](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/pp.png?raw=true)
+
+* If he clicks invite button, this menu is opened.
+* He can search users to invite them.
+* He can see who is invited before.
+* He can invite users by clicking buttons.
+
+![invite](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/invite.png?raw=true)
+
+* If he clicks Appliers button, this menu is opened.
+* He can search users who applied.
+* He can see who is accepted before.
+* He can accept or reject users by clicking buttons next to their names.
+
+![accept](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/accept.png?raw=true)
+
 
 
 
