@@ -13,7 +13,7 @@
 
 ### 💻 Project
 * [Project Description](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/CMPE352Spring2020ProjectAcademicCollaboration.pdf)
-* [Project Requirements & Questions](https://github.com/bounswe/bounswe2020group6/wiki/Requirements&Questions)
+* [Project Requirements](https://github.com/bounswe/bounswe2020group6/wiki/Requirements&Questions)
 * [Customer Questions & Answers](https://github.com/bounswe/bounswe2020group6/wiki/Customer-Questions-and-Answers)
 * [User Scenarios](https://github.com/bounswe/bounswe2020group6/wiki/User-Scenarios)
 ### 🗓 Meeting Notes
