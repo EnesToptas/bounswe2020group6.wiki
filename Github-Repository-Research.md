@@ -148,11 +148,11 @@ That's a framework allowing developers to write cross-platform desktop applicati
 
 #### Pros
 * Excellent documentation and labeling
-* Open source, everyone can contribute
-* Has many use cases
+* Issues have a conventional format.
 #### Cons
 * Issues section is abused by spam accounts and phishing scams.
 * Might be complicated for beginners.
+* Does not have a wiki page.
 
 ---
 
