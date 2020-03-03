@@ -56,7 +56,21 @@
 * Friedrich Nietzsche is a man who supports the independent academy. He wants to publish ideas/projects/papers on this free platform. He also stands up for every individual's right to feel free in academy and not hesitate to reveal their ideas. 
 	
 ### Scenario
-* Friedrich Nietzsche is a spirited member of academy but sick of people not appreciating good work. Since he believes his ideas are thrilling and paradigm-shifting, he applies to our platform using the web page to be a registered user so that he can freely publish his ideas/papers/projects. While publishing his work he sets a topic of research, a deadline and some requirements. He creates a fund request and attaches some documents. He adds a summary part to his work that explains what the work is about and what type of publication it is (paper, project). He states that the project public and clicks publish. He can now see his paper is "in progress" (progress) and "awaiting funding" (status). 
+* Friedrich Nietzsche is a spirited member of academy but sick of people not appreciating good work. Since he believes his ideas are thrilling and paradigm-shifting, he applies to our platform using the web page to be a registered user so that he can freely publish his ideas/papers/projects. While publishing his new work he sets a topic of research, a deadline and some requirements. He creates a fund request and attaches some documents. He adds a summary part to his work that explains what the work is about and what type of publication it is (paper, project). He states that the project public and clicks publish. He can now see his paper is "in progress" (progress) and "awaiting funding" (status). 
+
+### Action List
+* 1 . Nietzsche is logged in and is looking at his profile page.
+* 2 . He realizes it is a good time for creating a new publication and clicks "add" under publications.
+* 3 . He fills out the new publication form according to his needs.
+  * He sets a topic.
+  * He writes a summary that explains what the work is/will be about.
+  * He selects the type of publication to be "paper".
+  * He skips the add files part.
+  * He writes out some requirements.
+  * He toggles the switch to apply for a funding.
+* 4 . He clicks publish to finish creating the publication.
+* 5 . Now back at his profile, he checks the info for the paper.
+* 6 . He sees that the paper is in progress and is awaiting for funding.
  
 ### Acceptance criteria
 * 1.1.6.1 Users shall be able to create a new paper.
