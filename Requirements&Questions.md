@@ -1,5 +1,4 @@
 # Glossary
-* **Annotation:** A note by way of explanation or comment added to a text, diagram or image.
 * **User:** A person capable of contributing to or collaborating with others Projects/Papers, and has their own profile page. Authentication is required. There are 2 types of users, personal and corporal(institutional).
 * **Events:** The news about upcoming conferences, meetings and important dates.
 * **Guest:** The user who is able to view Projects/Papers and see people's profile pages. No Authentication is required.
