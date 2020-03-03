@@ -109,7 +109,11 @@
 * 1.1.2.3 User shall be able to accept or reject requests to join the team of authors
 * 1.1.2.4 User shall be able to invite any academicians to participate
 * 1.1.2.5 User shall be able to search related information about the upcoming conferences or journal special issues
-* 1.1.2.6 User shall be able to rate and comment other users that s/he collaborated with.
+* 1.1.2.6 User shall be able to rate and comment other users that s/he collaborated with
+* 1.1.2.7 User shall be able to collaborate on more than one paper/project
+* 1.1.2.8 User shall be able to have more than one paper/project topic posted
+* 1.1.2.9 User shall be able to specify a deadline or make the deadline open for the paper/project
+* 1.1.2.10 User shall not be able to delete a paper/project that is in progress
 * 1.1.3.2 Users shall be able to link their Google Scholar or ResearchGate accounts.
 * 1.1.3.4 Users shall be able to see invitations that are sent from the other users
 
