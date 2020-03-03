@@ -84,9 +84,9 @@
 
     **A15.4**: Yes, a registered user should be able to invite another registered user for collaboration without following him/her.
 
-  - **Q16**: Should inactive projects are deleted from the system?
+  - **Q16**: Should inactive projects be deleted from the system?
 
-    **A16**: No, inactive state of the project should be stated by tags instead of deleting from the system.
+    **A16**: No, inactive state of the project should be stated by tags instead of by getting deleting from the system.
 
   - **Q17**: Should there be a report system?
 
