@@ -82,6 +82,31 @@
 * 1.1.6.7 Users shall be able to see his/her paper(s) in progress.
 * 1.1.6.8 Users shall be able to see his/her project(s) in progress.
 
+###  Mockup
+* Nietzsche is logged in and is looking at his profile page.
+* He realizes it is a good time for creating a new publication and clicks "add" under publications.
+
+![profile-before-desktop](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/Scenario2/Profile-Before.png?raw=true)
+
+* He fills out the new publication form according to his needs.
+  * He sets a topic.
+  * He writes a summary that explains what the work is/will be about.
+  * He selects the type of publication to be "paper".
+  * He skips the add files part.
+  * He writes out some requirements.
+  * He toggles the switch to apply for a funding.
+* He clicks publish to finish creating the publication.
+
+![new-pub-desktop](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/Scenario2/New_Publication.png?raw=true)
+
+* Now back at his profile, he checks the info for the paper.
+* He sees that the paper is in progress and is awaiting for funding.
+
+![profile-after-desktop](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/Scenario2/Profile-After.png?raw=true)
+
+
+
+
 ## Registered User / Scenario 3
 
 ![](https://i2.cnnturk.com/i/cnnturk/75/800x400/5e57cc53214ed8226cc2029f)
@@ -107,7 +132,8 @@
 * He linked his Google Scholar account to his profile page. 
 
 ### User story
-* Atakan is a primary school student who wants to broaden his academic skills. His main goal is to share his knowledge with the world so that a better world could be established with academy.  
+* Atakan is a primary school student who wants to broaden his academic skills. His main goal is to share his knowledge with the world so that a better world could be established with academy. 
+ 
 ### Action List
 * 1 . The little philosopher logs in using his android phone.
 * 2 . He looks at his feed and reads the documentation of a paper. He does not like it. He turns back to the homepage.
