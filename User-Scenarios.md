@@ -94,7 +94,7 @@
 
 ### User story
 * Atakan is a primary school student who wants to broaden his academic skills. His main goal is to share his knowledge with the world so that a better world could be established with academy.  
-### Scenario
+### Action List
 * 1 . The little philosopher logs in using his android phone.
 * 2 . He looks at his feed and reads the documentation of a paper. He does not like it. He turns back to the homepage.
 * 3 . The little philosopher visits his profile page. He sees that he has 150k followers and he sees that he has 98724 citations. 
@@ -120,40 +120,34 @@
 ![login](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/login.png?raw=true)
 
 * Then home page is opened.
-* He can see the pending projects/papers/conferences/journals
-* He can see the documents of the pending projects/papers/conferences/journals by clicking Link To Doc Button.
-* He can apply to projects/papers/conferences/journals by clicking Apply Button.
-* He can go to his profile page by clicking his own profile photo.
+* He looks at a pending paper in his feed.
+* He reads the document of the pending paper by clicking Link To Doc Button.
+* He goes to his profile page by clicking his own profile photo. (After closing the document)
 
 ![homepage](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/home%20page.png?raw=true)
 
-* If he clicks on the Link To Doc Button, he can see the document of the project/paper/conference/journal.
+* When he clicks on the Link To Doc Button, he sees the document of the paper.
+* He does not like it and closes it sliding the screen up.
 
 ![document](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/document.png?raw=true)
 
-* If he clicks on his own profile photo, his profile page is opened.
-* He can see his followers, buttons for linking Google Scholar or ResearchGate Accounts, and information about himself he wrote.
-* He can see his pending projects/papers/conferences/journals.
-* He can invite users by invite button, see applicants by appliers button.
-* He can accept or reject appliers.
-* He can start his pending projects/papers/conferences/journals by start button.
-* He can also see the projects/papers/conferences/journals he collaborates. 
-* He can go to project page by go button.
-* He can see ratings and comments by other users he collabrated with.
+* When he clicks on his own profile photo, his profile page is opened.
+* He sees his followers, buttons for linking Google Scholar or ResearchGate Accounts, and information about himself he wrote.
+* He looks at his pending papers.
+* He invites users by invite button, looks at applicants by appliers button.
+* He looks at the ratings and comments by other users he collaborated with.
 
 ![profile page](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/pp.png?raw=true)
 
-* If he clicks invite button, this menu is opened.
-* He can search users to invite them.
-* He can see who is invited before.
-* He can invite users by clicking buttons.
+* When he clicks invite button, this menu is opened.
+* He searches users to invite them.
+* He sees who is invited before.
+* He invites a user by clicking buttons.
 
 ![invite](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/invite.png?raw=true)
 
-* If he clicks Appliers button, this menu is opened.
-* He can search users who applied.
-* He can see who is accepted before.
-* He can accept or reject users by clicking buttons next to their names.
+* When he clicks Appliers button, this menu is opened.
+* He closes the menu touching the screen. (not on the menu but anywhere else)
 
 ![accept](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/accept.png?raw=true)
 
