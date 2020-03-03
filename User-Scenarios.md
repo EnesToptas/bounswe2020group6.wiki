@@ -89,12 +89,19 @@
 * The user has already logged in
 * Atakan is a new member of the platform
 * He has a great portfolio beforehand
-* He has many followers who are interested in his research and quotas. 
+* He has many followers who are interested in his research and quotas.
+* He linked his Google Scholar account to his profile page. 
 
 ### User story
 * Atakan is a primary school student who wants to broaden his academic skills. His main goal is to share his knowledge with the world so that a better world could be established with academy.  
 ### Scenario
-* The little philosopher visits his profile page using his android phone. He sees that he has 150k followers and by clicking his google scholar page link he sees that he has 98724 citations. There is an invite button that he can invite someone to his papers/projects. He also has an invitation box wherein he can see all invitations for him. He can accept or reject the invitations. There is also a comment section for his publications. There is also a section that he can see the papers and projects he is currently collaborating. 
+* 1 . The little philosopher logs in using his android phone.
+* 2 . He looks at his feed and reads the documentation of a paper. He does not like it. He turns back to the homepage.
+* 3 . The little philosopher visits his profile page. He sees that he has 150k followers and he sees that he has 98724 citations. 
+* 4 . He looks at his pending paper and sees who is invited.
+* 5 . He searches for one specific user and invites him. 
+* 6 . He checks the appliers for his paper.
+* 7 . He checks the ratings and reads the comments.
 
 ### Acceptance criteria
 * 1.1.2.1 User shall login by email and password provided
