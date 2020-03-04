@@ -25,17 +25,18 @@ special issues
   
   * #### **1.1.2 Registered Users**
     * **1.1.2.1** User shall login by email and password provided 
-    * **1.1.2.2** User shall be able to send request to join the team of authors
-    * **1.1.2.3** User shall be able to accept or reject requests to join the team of authors
-    * **1.1.2.4** User shall be able to invite any academicians to participate
-    * **1.1.2.5** User shall be able to search related information about the upcoming conferences or journal
+    * **1.1.2.2** User can state whether s/he is looking for a project to collaborate
+    * **1.1.2.3** User shall be able to send request to join the team of authors
+    * **1.1.2.4** User shall be able to accept or reject requests to join the team of authors
+    * **1.1.2.5** User shall be able to invite any academicians to participate
+    * **1.1.2.6** User shall be able to search related information about the upcoming conferences or journal
 special issues
-    * **1.1.2.6** User shall be able to rate and comment other users that s/he collaborated with 
-	* **1.1.2.7** User shall be able to collaborate on more than one paper/project
-    * **1.1.2.8** If user is not taking collaborators anymore s/he should state that
-	* **1.1.2.9** User shall be able to have more than one paper/project topic posted
-	* **1.1.2.10** User shall be able to specify a deadline or make the deadline open for the paper/project
-	* **1.1.2.11** User shall not be able to delete a paper/project that is in progress
+    * **1.1.2.7** User shall be able to rate and comment other users that s/he collaborated with 
+	* **1.1.2.8** User shall be able to collaborate on more than one paper/project
+    * **1.1.2.9** If user is not taking collaborators anymore s/he should state that
+	* **1.1.2.10** User shall be able to have more than one paper/project topic posted
+	* **1.1.2.11** User shall be able to specify a deadline or make the deadline open for the paper/project
+	* **1.1.2.12** User shall not be able to delete a paper/project that is in progress
 
   * #### **1.1.3 Profile Page**
      * **1.1.3.1** Users shall provide information about:
