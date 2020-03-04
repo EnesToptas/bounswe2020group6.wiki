@@ -32,11 +32,12 @@ special issues
     * **1.1.2.6** User shall be able to search related information about the upcoming conferences or journal
 special issues
     * **1.1.2.7** User shall be able to rate and comment other users that s/he collaborated with 
-	* **1.1.2.8** User shall be able to collaborate on more than one paper/project
-    * **1.1.2.9** If user is not taking collaborators anymore s/he should state that
-	* **1.1.2.10** User shall be able to have more than one paper/project topic posted
-	* **1.1.2.11** User shall be able to specify a deadline or make the deadline open for the paper/project
-	* **1.1.2.12** User shall not be able to delete a paper/project that is in progress
+    * **1.1.2.8** User shall be able to make comments on his/her profile page private
+	* **1.1.2.9** User shall be able to collaborate on more than one paper/project
+    * **1.1.2.10** If user is not taking collaborators anymore s/he should state that
+	* **1.1.2.11** User shall be able to have more than one paper/project topic posted
+	* **1.1.2.12** User shall be able to specify a deadline or make the deadline open for the paper/project
+	* **1.1.2.13** User shall not be able to delete a paper/project that is in progress
 
   * #### **1.1.3 Profile Page**
      * **1.1.3.1** Users shall provide information about:
