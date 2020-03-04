@@ -31,6 +31,20 @@
 * 1.1.1.4.3 User shall validate account via e-mail.
 * 1.1.1.4.4 Users which are academicians should provide university name they're working and academic area they're studying also they should upload two photos of themselves
 * 1.1.1.4.5 Users which are academicians should provide TC number.
+### Mockup
+* Ertugrul wants to learn about mechanical physic in basketball. He visits the web page as a guest.
+* Then search for "mechanical physic".
+![](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/Scenario1/home_page.png) 
+* Find a paper related to 
+![](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/Scenario1/search_results.png)
+* After reading he wants to write comment
+![](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/Scenario1/Comments.png)
+* Writing a comment requires to be login.
+* In order to write a comment he decides to be a registered user.
+![](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/Scenario1/Warning.png)
+![](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/Scenario1/Registration-page.png)
+* After filling the registration form validation e-mail is sent. 
+![](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/Scenario1/Validation-mail.png)
 
 ## Registered User / Scenario 2
 
