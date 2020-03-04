@@ -31,7 +31,7 @@ special issues
     * **1.1.2.5** User shall be able to invite any academicians to participate
     * **1.1.2.6** User shall be able to search related information about the upcoming conferences or journal
 special issues
-    * **1.1.2.7** User shall be able to rate and comment other users that s/he collaborated with 
+    * **1.1.2.7** User shall be able to rate and comment other users that s/he collaborated with after the project completed
     * **1.1.2.8** User shall be able to make comments on his/her profile page private
 	* **1.1.2.9** User shall be able to collaborate on more than one paper/project
     * **1.1.2.10** If user is not taking collaborators anymore s/he should state that
