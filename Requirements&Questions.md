@@ -13,9 +13,11 @@
 * ### **1.1 User Requirements**
   * #### **1.1.1 Guests**
     * **1.1.1.1** Guests shall be able to search and see public papers or projects
-    * **1.1.1.2** Guests should be able to see profile pages of authors, contributors and collaborators of papers and projects
-    * **1.1.1.3** Guests shall be able to search related information about the upcoming conferences or journal
+    * **1.1.1.2** Guests shall be able to search private papers or projects but not see the content of them
+    * **1.1.1.3** Guests should be able to see profile pages of authors, contributors and collaborators of papers and projects
+    * **1.1.1.4** Guests shall be able to search related information about the upcoming conferences or journal
 special issues
+    * **1.1.1.5** Guests shall not be able to join papers/projects, comment to papers/projects or post new papers/projects.
     * **1.1.1.4 Registration**
       * **1.1.1.4.1** Guests should be able to register
       * **1.1.1.4.2** Basic user shall provide name, surname, email and password
