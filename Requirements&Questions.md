@@ -5,7 +5,8 @@
 * **Profile:** A visual display of personal data associated with a specific user.
 * **Search:** Find semantically similar users and Projects/Papers on the context information provided in the semantic tags.
 * **Password:** Consists of at least six characters (the more the merrier) that are a combination of letters and numbers.
-
+* **Projects:** Long-term works that involve milestones, business packages, deadlines.
+* **Papers:** Short-term works that contain original research results or review existing results or show a totally new invention.  
 # **Project Requirements**
 
 ***
