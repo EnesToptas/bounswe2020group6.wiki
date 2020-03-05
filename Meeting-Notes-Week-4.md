@@ -27,13 +27,13 @@
 
 ## Meeting Notes
   1-TC number will be removed.  
-  2-Glossary will be extended.
-  3-Authors will be changed with users.
-  4-Event requirements will be written.
-  5-Empty Project/Paper page will be removed.
-  6-Notification requirementss will be written in system requirements.
-  7-Nonfunctional requirements will be extended.
-  8-User requirements will be edited to remove duplication.
+  2-Glossary will be extended.  
+  3-Authors will be changed with users.  
+  4-Event requirements will be written.  
+  5-Empty Project/Paper page will be removed.  
+  6-Notification requirementss will be written in system requirements.  
+  7-Nonfunctional requirements will be extended.  
+  8-User requirements will be edited to remove duplication.  
   
 **Issues**  
 ------  
