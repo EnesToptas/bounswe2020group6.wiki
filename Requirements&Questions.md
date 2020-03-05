@@ -121,10 +121,6 @@ special issues
       * **1.2.2.1** Minor 1
       * **1.2.2.2** Minor 2
 
-	  
-  * #### **1.2.2 Project/Paper Page**                                                                          
-      * **1.2.2.1** Minor 1
-      * **1.2.2.2** Minor 2
 
 ## **2. Nonfunctional Requirements**
 * ### **2.1 Activity Streams**
