@@ -39,9 +39,9 @@
 ------  
 | Assignment | Assignee | Deadline |
 | :---:      | :---:       | :---:           |
-| **Creating Meeting Notes 4** | _Ömer Faruk Özdemir_ | _08.03.2020 23.59_ |
-| **Assigning Issues** | _Ömer Faruk Özdemir_ | _08.03.2020 23.59_ |
-| **Empty project/paper page will be removed in requirements page** | _Ömer Faruk Özdemir_ | _08.03.2020 23.59_ |
+| **Creating Meeting Notes 4** | _Ömer Faruk_ | _08.03.2020 23.59_ |
+| **Assigning Issues** | _Ömer Faruk_| _08.03.2020 23.59_ |
+| **Empty project/paper page will be removed in requirements page** | _Ömer Faruk_ | _08.03.2020 23.59_ |
 | **Completing Requirements For V1.0** | _Everyone_ | _08.03.2020 23.59_ |
 | **Events will be written in requirements page** | _Enes_ | _08.03.2020 23.59_ |
 | **Notification requirements will be written in system requirements** | _Hazer_ | _08.03.2020 23.59_ |
