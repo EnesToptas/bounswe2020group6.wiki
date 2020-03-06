@@ -41,6 +41,9 @@ special issues
     * **1.1.5.10** User shall be able to have more than one paper/project topic posted
     * **1.1.5.11** User shall be able to specify a deadline or make the deadline open for the paper/project
     * **1.1.5.12** User shall not be able to delete a paper/project that is in progress
+    * **1.1.5.13** User shall be able to file complaints
+      * **1.1.5.13.1** User shall be able to report another user, a project or a paper for unwanted/inappropriate behavior
+      * **1.1.5.13.2** User shall be able to mark a publication as unrelated
 
   * #### **1.1.6 Profile Page**
      * **1.1.6.1** Users shall provide information about:
