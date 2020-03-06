@@ -87,15 +87,15 @@ special issues
        * **1.1.8.4** Users shall be able to see papers/journals/projects/conferences that they are interested in.
  
   
-  * #### **1.1.7 Paper/Project Page**
-     * **1.1.7.1** Users shall be able to create a new paper.
-     * **1.1.7.2** Users shall be able to create a new project.
-     * **1.1.7.3** Users shall be able to see the status of his/her paper(s).
-     * **1.1.7.4** Users shall be able to see the status of his/her project(s).
-     * **1.1.7.5** Users shall be able to edit the specifications of his/her paper(s).
-     * **1.1.7.6** Users shall be able to edit the specifications of his/her project(s).
-     * **1.1.7.7** Users shall be able to see his/her paper(s) in progress.
-     * **1.1.7.8** Users shall be able to see his/her project(s) in progress.
+  * #### **1.1.9 Paper/Project Page**
+     * **1.1.9.1** Users shall be able to create a new paper.
+     * **1.1.9.2** Users shall be able to create a new project.
+     * **1.1.9.3** Users shall be able to see the status of his/her paper(s).
+     * **1.1.9.4** Users shall be able to see the status of his/her project(s).
+     * **1.1.9.5** Users shall be able to edit the specifications of his/her paper(s).
+     * **1.1.9.6** Users shall be able to edit the specifications of his/her project(s).
+     * **1.1.9.7** Users shall be able to see his/her paper(s) in progress.
+     * **1.1.9.8** Users shall be able to see his/her project(s) in progress.
  
 * ### **1.2 System Requirements**
   * #### **1.2.1 Search & Recommendation**
