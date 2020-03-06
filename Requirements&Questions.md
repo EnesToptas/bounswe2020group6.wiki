@@ -103,13 +103,12 @@ special issues
     * **1.2.1.2** System shall support semantic search.
     * **1.2.1.3** System shall provide a tagging system.
     * **1.2.1.4** System shall provide a filtering system.
-    * **1.2.1.5** System shall provide recommendation system based on the user activities and profile.
+    * **1.2.1.5** System shall provide a recommendation system that recommends papers/journals/projects/conferences to the registered user based on the user activities and profile.
 
 	  
   * #### **1.2.2 Homepage**                                                                          
       * **1.2.2.1** System shall provide a homepage for each registered user according to the user's interests.
       * **1.2.2.2** System shall provide a homepage that enables registered users to see upcoming events, news about projects and papers, and such.
-      * **1.2.2.3** System shall provide a login page for those who are not registered or signed in.
 
 	  
   * #### **1.2.3 Profile Page**                                                                          
