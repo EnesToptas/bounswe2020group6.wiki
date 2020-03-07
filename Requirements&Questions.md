@@ -18,32 +18,32 @@
 - ### **1.1 User Requirements**
 
   - **1.1.1** Users shall be able to search and see public papers or projects
-  - **1.1.2** Users should be able to see profile pages of authors, and collaborators of papers and projects
+  - **1.1.2** Users shall be able to see profile pages of authors, and collaborators of papers and projects
   - **1.1.3** Users shall be able to search related information about the upcoming conferences or journal
     special issues
 
   - #### **1.1.4 Guests**
 
-    - **1.1.4.1** Guests shall be able to search and see private papers or projects but should not be able to see their content
+    - **1.1.4.1** Guests shall be able to search and see private papers or projects but shall not be able to see their content
     - **1.1.4.2** Guests shall not be able to join papers/projects, comment to papers/projects or post new papers/projects.
     - **1.1.4.3 Registration**
-      - **1.1.4.3.1** Guests should be able to register
+      - **1.1.4.3.1** Guests shall be able to register
       - **1.1.4.3.2** To register, guest user shall provide name, surname, email and password
       - **1.1.4.3.3** User shall validate account via e-mail.
-      - **1.1.4.3.4** Users who are academicians should provide the name of the university/institution they're working at and the academic area they're studying they should also upload two photos of themselves
+      - **1.1.4.3.4** Users who are academicians shall provide the name of the university/institution they're working at and the academic area they're studying they shall also upload two photos of themselves
       - **1.1.4.3.5** Users who are academicians shall provide id/social security number.
 
   - #### **1.1.5 Registered Users**
 
     - **1.1.5.1** User shall login by email and password provided 
-    - **1.1.5.2** User can state whether s/he is looking for a project to collaborate
+    - **1.1.5.2** User shall be able to state whether s/he is looking for a project to collaborate
     - **1.1.5.3** User shall be able to send request to join the team
     - **1.1.5.4** User shall be able to accept or reject requests to join the team
     - **1.1.5.5** User shall be able to invite any academicians to participate
     - **1.1.5.6** User shall be able to rate and comment other users that s/he collaborated with after the project completed
     - **1.1.5.7** User shall be able to make comments on his/her profile page private
     - **1.1.5.8** User shall be able to collaborate on more than one paper/project
-    - **1.1.5.9** If user is not taking collaborators anymore s/he should state that
+    - **1.1.5.9** If user is not taking collaborators anymore s/he shall  state that
     - **1.1.5.10** User shall be able to have more than one paper/project topic posted
     - **1.1.5.11** User shall be able to specify a deadline or make the deadline open for the paper/project
     - **1.1.5.12** User shall not be able to delete a paper/project that is in progress
@@ -61,7 +61,7 @@
     - **1.1.6.3** Users shall be able to edit their own profile page. 
     - **1.1.6.4** Users shall be able to see invitations that are sent from the other users. 
     - **1.1.6.5** Users shall be able to see messages that are sent from the other users. 
-    - **1.1.6.6** Users shall be able to see ratings and comments that are made by other users concerning their behavior and experiences. 
+    - **1.1.6.6** Users shall be able to see ratings and comments that are made by other users. 
 
   - #### **1.1.7 Creating / Editing Page**
 
@@ -96,7 +96,7 @@
       - **1.1.8.2.3** Scope
       - **1.1.8.2.4** Difficulty
       - **1.1.8.3** Users shall be able to find related posts searching related keywords.
-      - **1.1.8.4** Users shall be able to see papers/journals/projects/conferences that they are interested in.
+      - **1.1.8.4** Users shall be able to see papers/journals/projects/conferences.
 
   - #### **1.1.9 Paper/Project Page**
 
@@ -122,12 +122,11 @@
   - #### **1.2.2 Homepage**                                                                          
 
     - **1.2.2.1** System shall provide a homepage for each registered user according to the user's interests.
-    - **1.2.2.2** System shall provide a homepage that enables registered users to see upcoming events, news about projects and papers, and such.
-
+   
   - #### **1.2.3 Profile Page**                                                                          
 
-    - **1.2.3.1** System shall provide a profile page for each registered user, showcasing their interests, past contributions to projects and papers, their contacts and their related links (such as Google Scholar).
-    - **1.2.3.2** System shall retrieve information (citations, h-index and etc.) of a user from their Google Scholar/ResearchGate pages.
+    - **1.2.3.1** System shall provide a profile page for each registered user, showcasing their interests, past contributions to projects and papers, their contacts and their related links (example: Google Scholar).
+    - **1.2.3.2** System shall retrieve information (example: citations, h-index) of a user from their Google Scholar/ResearchGate pages.
 
   - #### **1.2.4 Notifications** 
 
