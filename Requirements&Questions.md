@@ -128,9 +128,7 @@ special issues
 * ### **2.1 Activity Streams**
     * **2.1.1** System shall obey [W3C Standards](https://www.w3.org/standards/)
     * **2.1.2** System shall follow [W3C Activity Streams Model](https://www.w3.org/TR/activitystreams-core/)
-* ### **2.2 Nonfunctional Reqs 2**
-    * **2.2.1** Minor 1
-    * **2.2.2** Minor 2  
+
 
 	  
 	  
