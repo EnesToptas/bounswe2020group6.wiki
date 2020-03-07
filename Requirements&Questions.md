@@ -118,7 +118,12 @@ special issues
       * **1.2.3.1** System shall provide a profile page for each registered user, showcasing their interests, past contributions to projects and papers, their contacts and their related links (such as Google Scholar).
       * **1.2.3.2** System shall retrieve information (citations, h-index and etc.) of a user from their Google Scholar/ResearchGate pages.
 
-	  
+  * #### **1.2.4 Notifications** 
+      * **1.2.4.1** System shall provide a notification system for registered user, with which user shall be able to see invitations
+      * **1.2.4.2** System shall provide a notification system for registered user, with which user shall be able to his/her request to join a team accepted or rejected
+      * **1.2.4.3**  System shall provide a notification system for registered user, with which user shall be able to see if someone is accepted his/her invitation
+      * **1.2.4.4**  System shall provide a notification system for registered user, with which user shall be able to see if someone is commented on his/her profile page
+  
   * #### **1.2.2 Events**                                                                          
       * **1.2.2.1** Minor 1
       * **1.2.2.2** Minor 2
