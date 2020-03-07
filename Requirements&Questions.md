@@ -78,7 +78,7 @@
     - **1.1.7.3** User shall be able to state the type of the content (Paper or Project).
     - **1.1.7.4** User shall be able to state whether project/paper is private or public.
     - **1.1.7.5** User shall be able to add co-authors and contributors during creation of a project.
-    - **1.1.7.6 **User shall be able to add tags related to project/paper.
+    - **1.1.7.6** User shall be able to add tags related to project/paper.
     - **1.1.7.7** Collaborators shall be able to track the information shared by corresponding user.  
     - **1.1.7.8** Collaborators shall be able to prepare document or article for submission simultaneously.
 
