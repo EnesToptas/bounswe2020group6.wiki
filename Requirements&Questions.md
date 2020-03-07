@@ -18,7 +18,7 @@
 - ### **1.1 User Requirements**
 
   - **1.1.1** Users shall be able to search and see public papers or projects
-  - **1.1.2** Users should be able to see profile pages of authors, contributors and collaborators of papers and projects
+  - **1.1.2** Users should be able to see profile pages of authors, and collaborators of papers and projects
   - **1.1.3** Users shall be able to search related information about the upcoming conferences or journal
     special issues
 
@@ -77,8 +77,8 @@
     - **1.1.7.2** User shall be able to add a summary part.
     - **1.1.7.3** User shall be able to state the type of the content (Paper or Project).
     - **1.1.7.4** User shall be able to state whether project/paper is private or public.
-    - **1.1.7.5** User shall be able to add co-authors and contributors during creation of a project.
-    - **1.1.7.6** User shall be able to add tags related to project/paper.
+    - **1.1.7.5** User shall be able to add co-authors and  collaborators during creation of a project.
+    - **1.1.7.6 **User shall be able to add tags related to project/paper.
     - **1.1.7.7** Collaborators shall be able to track the information shared by corresponding user.  
     - **1.1.7.8** Collaborators shall be able to prepare document or article for submission simultaneously.
 
