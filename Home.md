@@ -2,7 +2,7 @@
 
 - **1. User:** A person capable of contributing to or collaborating with others Projects/Papers, and has their own profile page. Authentication is required. There are 2 types of users, personal and corporal(institutional).
 - **2. Collaborator:** A user that participates a project/paper.
-- **3. Profile Page: ** Page that users shall be able to share information about themselves.
+- **3. Profile Page:** Page that users shall be able to share information about themselves.
 - **4. Events:** The news about upcoming conferences, meetings and important dates.
 - **5. Guest:** The user who is able to view Projects/Papers and see people's profile pages. No Authentication is required.
 - **6. Profile:** A visual display of personal data associated with a specific user.
