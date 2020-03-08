@@ -78,7 +78,7 @@
     - **1.1.7.3** User shall be able to state the type of the content (Paper or Project).
     - **1.1.7.4** User shall be able to state whether project/paper is private or public.
     - **1.1.7.5** User shall be able to add co-authors and  collaborators during creation of a project.
-    - **1.1.7.6 **User shall be able to add tags related to project/paper.
+    - **1.1.7.6** User shall be able to add tags related to project/paper.
     - **1.1.7.7** Collaborators shall be able to track the information shared by corresponding user.  
     - **1.1.7.8** Collaborators shall be able to prepare document or article for submission simultaneously.
 
@@ -108,6 +108,12 @@
     - **1.1.9.6** Users shall be able to edit the specifications of his/her project(s).
     - **1.1.9.7** Users shall be able to see his/her paper(s) in progress.
     - **1.1.9.8** Users shall be able to see his/her project(s) in progress.
+    - **1.1.9.9** Users shall be able to edit the specifications of his/her paper(s) in progress.
+    - **1.1.9.10** Users shall be able to edit the specifications of his/her project(s) in progress.
+    - **1.1.9.11** Users shall be able to invite another registered user to collaborate on his/her paper(s) in progress.
+    - **1.1.9.12** Users shall be able to invite another registered user to collaborate on his/her project(s) in progress.
+
+
 
 - ### **1.2 System Requirements**
 
