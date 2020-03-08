@@ -140,6 +140,7 @@
     - **1.2.4.2** System shall provide a notification system for registered user, with which user shall be able to his/her request to join a team accepted or rejected
     - **1.2.4.3**  System shall provide a notification system for registered user, with which user shall be able to see if someone is accepted his/her invitation
     - **1.2.4.4**  System shall provide a notification system for registered user, with which user shall be able to see if someone is commented on his/her profile page
+    - **1.2.4.5** If a user performs an unauthorized activity System shall warn user
 
   - #### **1.2.2 Events**                                                                          
 
