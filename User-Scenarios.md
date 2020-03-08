@@ -13,12 +13,25 @@
 * Being an academic basketball researcher
 * Learning physics such that he can nail basketball
 * Learning mathematics like his mother tongue to be a gambler
+### Preconditions
+* Ertugrul is not a member of the platform.
+* He visits the platform as a guest.
 
 ### User story
 * Ertugrul is a junior computer engineering student at Bogazici University. He wants to combine his computing and scientific skills with basketball and be the one who rules the whole game. He has been into basketball for as long as he can remember. 
 
 ### Scenario
-* Ertugrul first visits the web page as a guest. Then he looks for some mechanical physics papers to learn more about the movement of a basketball. He finds a paper and starts reading it. He also checks the profile page of its contributors. When he wants to comment, he isn't able to do it since he is not registered. After that he decides to be a registered user so that he can comment to posts, see what he has read up to now, publish papers and projects through his profile page, invite people to contribute to them and join academic collaborations; he provides his full name, password, and an e-mail address to register and validate his account. Since he is not an academician, he does not have to provide university-specific information or his social security number. 
+* Ertugrul first visits the web page as a guest. Then he looks for some mechanical physics papers to learn more about the movement of a basketball. He finds a paper and starts reading it. When he wants to comment, he isn't able to do it since he is not registered. After that he decides to be a registered user so that he can comment to posts, see what he has read up to now, publish papers and projects through his profile page, invite people to contribute to them and join academic collaborations; he provides his full name, password, and an e-mail address to register and validate his account. Since he is not an academician, he does not have to provide university-specific information or his social security number. 
+### Action List
+* 1 . Ertugrul visits the web page as a guest.
+* 2 . He searches for "mechanical physic".
+* 3 . He finds a paper related to it.
+* 4 . He opens the document.
+* 5 . He wants to write a comment after reading.
+* 6 . He decides to register since writing a comment requires to be a registered user.
+* 7 . He fills the registration form.
+ 
+
 
 ### Acceptance criteria
 
@@ -35,7 +48,7 @@
 * Ertugrul wants to learn about mechanical physic in basketball. He visits the web page as a guest.
 * Then search for "mechanical physic".
 ![](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/Scenario1/home_page.png) 
-* Find a paper related to 
+* Find a paper related to it. 
 ![](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/Scenario1/search_results.png)
 * After reading he wants to write comment
 ![](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/Scenario1/Comments.png)
