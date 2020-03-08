@@ -10,6 +10,11 @@
 - **8. Password:** Consists of at least six characters (the more the merrier) that are a combination of letters and numbers.
 - **9. Projects:** Long-term works that involve milestones, business packages, deadlines.
 - **10. Papers:** Short-term works that contain original research results or review existing results or show a totally new invention.  
+- **11. Basic Search:**  Only text matching based search.
+- **12.  Tag:** Small labels that indicates related aspects of an project/paper.
+- **13. Report System:** System that allows users to report problematic cases.
+- **14. Notification:** Message that informs the user about a specific event.
+- **15. Recommendation System:** System that recommends contents, papers, and project that user might interested in.
 
 # **Project Requirements**
 
