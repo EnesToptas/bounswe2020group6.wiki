@@ -142,10 +142,7 @@
     - **1.2.4.4**  System shall provide a notification system for registered user, with which user shall be able to see if someone is commented on his/her profile page
     - **1.2.4.5** If a user performs an unauthorized activity System shall warn user
 
-  - #### **1.2.2 Events**                                                                          
 
-    - **1.2.2.1** Minor 1
-    - **1.2.2.2** Minor 2
 
 ## **2. Nonfunctional Requirements**
 
