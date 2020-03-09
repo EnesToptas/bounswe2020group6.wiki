@@ -128,7 +128,14 @@
     - **1.1.9.11** Users shall be able to invite another registered user to collaborate on his/her paper(s) in progress.
     - **1.1.9.12** Users shall be able to invite another registered user to collaborate on his/her project(s) in progress.
 
+  - #### **1.1.10 Events Page**
 
+    - **1.1.10.1** Users shall be able to see about upcoming conferences related to joined projects/papers.
+    - **1.1.10.2** Users shall be able to see closing deadlines of joined projects/papers.
+    - **1.1.10.3** Users shall be able to travel in the timeline to see past events.
+    - **1.1.10.4** Users shall be able to travel in the timeline to see far future events.
+    - **1.1.10.5** Users shall be able to synchronize this calendar with other calendar applications.
+    - **1.1.10.6** Users shall be able to view particular event more detailed when clicked/tapped.
 
 - ### **1.2 System Requirements**
 
@@ -157,6 +164,10 @@
     - **1.2.4.4**  System shall provide a notification system for registered user, with which user shall be able to see if someone is commented on his/her profile page
     - **1.2.4.5** If a user performs an unauthorized activity System shall warn user
 
+  - #### **1.2.5 Notifications** 
+
+    - **1.2.5.1** System shall provide a page of Events for every registered user.
+    - **1.2.5.2** System shall fill this page with the events related to registered user.
 
 
 ## **2. Nonfunctional Requirements**
