@@ -164,7 +164,7 @@
     - **1.2.4.4**  System shall provide a notification system for registered user, with which user shall be able to see if someone is commented on his/her profile page
     - **1.2.4.5** If a user performs an unauthorized activity System shall warn user
 
-  - #### **1.2.5 Notifications** 
+  - #### **1.2.5 Events** 
 
     - **1.2.5.1** System shall provide a page of Events for every registered user.
     - **1.2.5.2** System shall fill this page with the events related to registered user.
