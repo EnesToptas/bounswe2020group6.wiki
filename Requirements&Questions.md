@@ -50,6 +50,12 @@
     - **1.1.5.13** User shall be able to file complaints
       - **1.1.5.13.1** User shall be able to report another user, a project or a paper for unwanted/inappropriate behavior
       - **1.1.5.13.2** User shall be able to mark a publication as unrelated
+    - **1.1.5.14** User shall be able to follow other users on the platform.
+      - **1.1.5.14.1** User shall be able to approve/reject follow requests.
+      - **1.1.5.14.2** User shall be able to set visibility of their projects/papers for the users not following them.
+      - **1.1.5.14.3** User shall be able to request to join a project/paper if they can see it.
+      - **1.1.5.14.4** User shall be able to invite other uses to collaborate, without following them.
+    - **1.1.5.15** User shall be able to set their profiles to public or private.
 
   - #### **1.1.6 Profile Page**
 
