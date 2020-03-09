@@ -1,13 +1,20 @@
 # Glossary
 
-- **User:** A person capable of contributing to or collaborating with others Projects/Papers, and has their own profile page. Authentication is required. There are 2 types of users, personal and corporal(institutional).
-- **Events:** The news about upcoming conferences, meetings and important dates.
-- **Guest:** The user who is able to view Projects/Papers and see people's profile pages. No Authentication is required.
-- **Profile:** A visual display of personal data associated with a specific user.
-- **Search:** Find semantically similar users and Projects/Papers on the context information provided in the semantic tags.
-- **Password:** Consists of at least six characters (the more the merrier) that are a combination of letters and numbers.
-- **Projects:** Long-term works that involve milestones, business packages, deadlines.
-- **Papers:** Short-term works that contain original research results or review existing results or show a totally new invention.  
+- **1. User:** A person capable of contributing to or collaborating with others Projects/Papers, and has their own profile page. Authentication is required. There are 2 types of users, personal and corporal(institutional).
+- **2. Collaborator:** A user that participates a project/paper.
+- **3. Profile Page:** Page that users shall be able to share information about themselves.
+- **4. Events:** The news about upcoming conferences, meetings and important dates.
+- **5. Guest:** The user who is able to view Projects/Papers and see people's profile pages. No Authentication is required.
+- **6. Profile:** A visual display of personal data associated with a specific user.
+- **7. Search:** Find semantically similar users and Projects/Papers on the context information provided in the semantic tags.
+- **8. Password:** Consists of at least six characters (the more the merrier) that are a combination of letters and numbers.
+- **9. Projects:** Long-term works that involve milestones, business packages, deadlines.
+- **10. Papers:** Short-term works that contain original research results or review existing results or show a totally new invention.  
+- **11. Basic Search:**  Only text matching based search.
+- **12.  Tag:** Small labels that indicates related aspects of an project/paper.
+- **13. Report System:** System that allows users to report problematic cases.
+- **14. Notification:** Message that informs the user about a specific event.
+- **15. Recommendation System:** System that recommends contents, papers, and project that user might interested in.
 
 # **Project Requirements**
 
@@ -18,7 +25,9 @@
 - ### **1.1 User Requirements**
 
   - **1.1.1** Users shall be able to search and see public papers or projects
+
   - **1.1.2** Users shall be able to see profile pages of authors, and collaborators of papers and projects
+
   - **1.1.3** Users shall be able to search related information about the upcoming conferences or journal
     special issues
 
@@ -128,7 +137,6 @@
     - **1.1.10.5** Users shall be able to synchronize this calendar with other calendar applications.
     - **1.1.10.6** Users shall be able to view particular event more detailed when clicked/tapped.
 
-
 - ### **1.2 System Requirements**
 
   - #### **1.2.1 Search & Recommendation**
@@ -142,7 +150,7 @@
   - #### **1.2.2 Homepage**                                                                          
 
     - **1.2.2.1** System shall provide a homepage for each registered user according to the user's interests.
-   
+
   - #### **1.2.3 Profile Page**                                                                          
 
     - **1.2.3.1** System shall provide a profile page for each registered user, showcasing their interests, past contributions to projects and papers, their contacts and their related links (example: Google Scholar).
@@ -161,25 +169,10 @@
     - **1.2.5.1** System shall provide a page of Events for every registered user.
     - **1.2.5.2** System shall fill this page with the events related to registered user.
 
+
 ## **2. Nonfunctional Requirements**
 
 - ### **2.1 Activity Streams**
+
   - **2.1.1** System shall obey [W3C Standards](https://www.w3.org/standards/)
   - **2.1.2** System shall follow [W3C Activity Streams Model](https://www.w3.org/TR/activitystreams-core/)
-- ### **2.2 Availability & Accessibility**
-  - **2.2.1** The system shall be available as a website and as an Android application.
-  - **2.2.2** The website and the application shall be available in English.
-  - **2.2.3** The system shall notify users in case of a failure.
-  - **2.2.4** Any failure in the system shall be handled in at most half an hour.
-- ### **2.3 Perfomance & Scalability**
-  - **2.3.1** The website shall be able to provide service for at most 10,000 users.
-  - **2.3.2** The system shall respond to a request at most 5 seconds.
-
-- ### **2.4 Security**
-  - **2.4.1** The system shall be protected from unauthorized accesses and attacks to the system and its stored data.
-  - **2.4.2** The system shall force users to use strong passwords that contain a lowercase letter, an uppercase letter, a number and a special character and contain 6-24 characters in total.
-  - **2.4.3** The system shall store only the hashed version of passwords.
-  - **2.4.4** The system shall force users to change their passwords once a year.
-  - **2.4.5** The system shall deny all the access attempts to an account after three failed access attempts until user re-validates his/her account via a link sent in an email.
-  - **2.4.6** The system shall provide a validation code for users during registration.
-  
