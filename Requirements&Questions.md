@@ -176,3 +176,19 @@
 
   - **2.1.1** System shall obey [W3C Standards](https://www.w3.org/standards/)
   - **2.1.2** System shall follow [W3C Activity Streams Model](https://www.w3.org/TR/activitystreams-core/)
+- ### **2.2 Availability & Accessibility**
+  - **2.2.1** The system shall be available as a website and as an Android application.
+  - **2.2.2** The website and the application shall be available in English.
+  - **2.2.3** The system shall notify users in case of a failure.
+  - **2.2.4** Any failure in the system shall be handled in at most half an hour.
+- ### **2.3 Perfomance & Scalability**
+  - **2.3.1** The website shall be able to provide service for at most 10,000 users.
+  - **2.3.2** The system shall respond to a request at most 5 seconds.
+
+- ### **2.4 Security**
+  - **2.4.1** The system shall be protected from unauthorized accesses and attacks to the system and its stored data.
+  - **2.4.2** The system shall force users to use strong passwords that contain a lowercase letter, an uppercase letter, a number and a special character and contain 6-24 characters in total.
+  - **2.4.3** The system shall store only the hashed version of passwords.
+  - **2.4.4** The system shall force users to change their passwords once a year.
+  - **2.4.5** The system shall deny all the access attempts to an account after three failed access attempts until user re-validates his/her account via a link sent in an email.
+  - **2.4.6** The system shall provide a validation code for users during registration.
