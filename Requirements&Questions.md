@@ -184,6 +184,7 @@
 - ### **2.3 Perfomance & Scalability**
   - **2.3.1** The system shall use queuing algorithms and caching mechanism to reduce response time.
   - **2.3.2** The system shall respond to a request at most 5 seconds.
+  - **2.3.3** The system shall be able to respond up to 1000 requests per second.
 
 - ### **2.4 Security**
   - **2.4.1** The system shall be protected from unauthorized accesses and attacks to the system and its stored data according to [KVKK](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf)  
