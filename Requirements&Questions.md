@@ -182,13 +182,14 @@
   - **2.2.3** The system shall notify users in case of a failure.
   - **2.2.4** Any failure in the system shall be handled in at most half an hour.
 - ### **2.3 Perfomance & Scalability**
-  - **2.3.1** The website shall be able to provide service for at most 10,000 users.
+  - **2.3.1** The system shall use queuing algorithms and caching mechanism to reduce response time.
   - **2.3.2** The system shall respond to a request at most 5 seconds.
 
 - ### **2.4 Security**
-  - **2.4.1** The system shall be protected from unauthorized accesses and attacks to the system and its stored data.
+  - **2.4.1** The system shall be protected from unauthorized accesses and attacks to the system and its stored data according to [KVKK](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf)  
   - **2.4.2** The system shall force users to use strong passwords that contain a lowercase letter, an uppercase letter, a number and a special character and contain 6-24 characters in total.
   - **2.4.3** The system shall store only the hashed version of passwords.
   - **2.4.4** The system shall force users to change their passwords once a year.
   - **2.4.5** The system shall deny all the access attempts to an account after three failed access attempts until user re-validates his/her account via a link sent in an email.
   - **2.4.6** The system shall provide a validation code for users during registration.
+  - **2.4.7** The system shall be protected against SQL injection and DDOS attacks.  
