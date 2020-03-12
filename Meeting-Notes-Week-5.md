@@ -1,4 +1,4 @@
-## Meeting 5 - 04.03.2020 - 12:00 - Cmpe Building BM A5  
+## Meeting 5 - 12.03.2020 - 12:00 - Cmpe Building BM A5  
 
 **Note Taker & Meeting Manager**  
   * [Ömer Faruk Özdemir](https://github.com/bounswe/bounswe2020group6/wiki/Ömer-Faruk-Özdemir)
