@@ -21,11 +21,13 @@
 * [Meeting #2 (20.02.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-2)
 * [Meeting #3 (27.02.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-3)
 * [Meeting #4 (05.03.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-4)
+* [Meeting #5 (12.03.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-4)
 ### 📎 Assignments
 * [Assignment #1](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/Cmpe352HW1.pdf)
 * [Assignment #2](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW2.pdf)
 * [Assignment #3](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW3.pdf)
 * [Assignment #4](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW4.pdf)
+* [Assignment #5](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW4.pdf)
 ### 🔍 Issue Labels
 * [Issue Labels - Man Page](https://github.com/bounswe/bounswe2020group6/wiki/Issue-Labels)
 ### 📞 Communication Plan
