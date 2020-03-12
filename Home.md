@@ -10,6 +10,10 @@
 * [Meeting Notes #1](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-1)
 * [Meeting Notes #2](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-2)
 * [Meeting Notes #3](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-3)
+* [Meeting Notes #4](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-4)
+* [Meeting Notes #5](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-5)
+
+## User Scenarios & Mockups
 
 ## Issue Labels ##
 * [Issue Labels - Man Page](https://github.com/bounswe/bounswe2020group6/wiki/Issue-Labels)

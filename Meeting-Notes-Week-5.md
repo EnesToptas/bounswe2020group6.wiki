@@ -47,10 +47,10 @@
 | **Assigning Issues Of Week 5** | _Ömer Faruk_| _12.03.2020 23.59_ |
 | **Researching diagrams of previous years & Giving feedback to diagrams** | _Everyone_ | _16.03.2020 23.59_ |
 | **Creating use case diagram** | _Cemre,Tuba,Salih_ | _14.03.2020 23.59_ |
-| **Asking questions to customer** | _Emilcan_ | _14.03.2020 23.59_ |
-| **Creating class case diagram** | _Ahmet Berat, Doğukan, Gülperi,Hamza_| _14.03.2020 23.59_ |
-| **Maintaining Specific Format Among All User Scenarios** | _Tuba,Cemre,Ahmet Berat_ | _16.03.2020 23.59_ |
+| **Creating class diagram** | _Ahmet Berat, Doğukan, Gülperi,Hamza_| _14.03.2020 23.59_ |
 | **Creating sequence case diagram** | _Enes, Hazer, Emilcan_| _17.03.2020 22:00_ |
+| **Asking questions to customer** | _Emilcan_ | _14.03.2020 23.59_ |
+| **Maintaining Specific Format Among All User Scenarios&Mockups** | _Tuba,Cemre,Ahmet Berat_ | _16.03.2020 23.59_ |
 | **Fixing 1st user scenario&mockup according to feedback** | _Ahmet Berat_ | _16.03.2020 23.59_ |
 | **Fixing 2nd user scenarios&mockup according to feedback** | _Cemre_ | _16.03.2020 23.59_ |
 | **Fixing 3rd user scenarios&mockup according to feedback** | _Tuba_ | _16.03.2020 23.59_ |
