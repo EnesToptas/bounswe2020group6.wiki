@@ -68,10 +68,7 @@
 
   - #### **1.1.6 Profile Page**
 
-    - **1.1.6.1** Users shall provide information about:
-      - **1.1.6.1.1** The research area
-      - **1.1.6.1.2** Recent publications
-      - **1.1.6.1.3** Affiliation
+    - **1.1.6.1** Users shall provide information about the research area, recent publications and affiliation.
     - **1.1.6.2** Users shall be able to link their Google Scholar or ResearchGate accounts.  
     - **1.1.6.3** Users shall be able to edit their own profile page. 
     - **1.1.6.4** Users shall be able to see invitations that are sent from the other users. 
@@ -80,15 +77,7 @@
 
   - #### **1.1.7 Creating / Editing Page**
 
-    - **1.1.7.1** Users shall be able to share information about:
-      - **1.1.7.1.1** Topic of the research
-      - **1.1.7.1.2** Deadline of submission
-      - **1.1.7.1.3** Milestones
-      - **1.1.7.1.4** Codes
-      - **1.1.7.1.5** Documents
-      - **1.1.7.1.6** Result plots / figures
-      - **1.1.7.1.7** Required skills in order to apply.
-      - **1.1.7.1.8** If the project is funded or not.
+    - **1.1.7.1** Users shall be able to share information about: topic of the research, deadline of sunmission, milestones, codes, documents, result plots / figures, required skills in order to apply and if the the project is funded or not.
     - **1.1.7.2** User shall be able to add a summary part.
     - **1.1.7.3** User shall be able to state the type of the content (Paper or Project).
     - **1.1.7.4** User shall be able to state whether project/paper is private or public.
@@ -99,19 +88,10 @@
 
   - #### **1.1.8 Search Page**
 
-    - **1.1.8.1** Users shall be able to search:
-      - **1.1.8.1.1** Other users
-      - **1.1.8.1.2** Papers
-      - **1.1.8.1.3** Projects
-      - **1.1.8.1.4** Conferences
-      - **1.1.8.1.5** Journals
-      - **1.1.8.2** Users shall be able to filter contents according to:
-      - **1.1.8.2.1** Research area
-      - **1.1.8.2.2** Topic
-      - **1.1.8.2.3** Scope
-      - **1.1.8.2.4** Difficulty
-      - **1.1.8.3** Users shall be able to find related posts searching related keywords.
-      - **1.1.8.4** Users shall be able to see papers/journals/projects/conferences.
+    - **1.1.8.1** Users shall be able to search; other users, papers, projects, conferences and journals .
+    - **1.1.8.2** Users shall be able to filter contents according to: research area, topic, scope and diffuculty.
+    - **1.1.8.3** Users shall be able to find related posts searching related keywords.
+    - **1.1.8.4** Users shall be able to see papers/journals/projects/conferences.
 
   - #### **1.1.9 Paper/Project Page**
 
