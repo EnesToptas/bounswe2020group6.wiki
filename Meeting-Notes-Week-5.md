@@ -45,6 +45,7 @@
 | :---:      | :---:       | :---:           |
 | **Creating Meeting Notes 5** | _Ömer Faruk_ | _12.03.2020 23.59_ |
 | **Assigning Issues Of Week 5** | _Ömer Faruk_| _12.03.2020 23.59_ |
+| **Keeping track of diagram progress and compatibility** | _Ömer Faruk_ | _12.03.2020 23.59_ |
 | **Researching diagrams of previous years & Giving feedback to diagrams** | _Everyone_ | _16.03.2020 23.59_ |
 | **Creating use case diagram** | _Cemre,Tuba,Salih_ | _14.03.2020 23.59_ |
 | **Creating class diagram** | _Ahmet Berat, Doğukan, Gülperi,Hamza_| _14.03.2020 23.59_ |
