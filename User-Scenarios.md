@@ -160,15 +160,16 @@
 
 ### User story
 * Atakan is a primary school student who wants to broaden his academic skills. His main goal is to share his knowledge with the world so that a better world could be established with academy. 
+
+### Scenario
+* The little philosopher visits his profile page using his android phone. He sees that he has 150k followers and by clicking his google scholar page link he sees that he has 98724 citations. There is an invite button that he can invite someone to his papers/projects. He also has an invitation box wherein he can see all invitations for him. He can accept or reject the invitations.
  
 ### Action List
 * 1 . The little philosopher logs in using his android phone.
-* 2 . He looks at his feed and reads the documentation of a paper. He does not like it. He turns back to the homepage.
-* 3 . The little philosopher visits his profile page. He sees that he has 150k followers and he sees that he has 98724 citations. 
-* 4 . He looks at his pending paper and sees who is invited.
-* 5 . He searches for one specific user and invites him. 
-* 6 . He checks the appliers for his paper.
-* 7 . He checks the ratings and reads the comments.
+* 2 . The little philosopher visits his profile page. He sees that he has 150k followers and he sees that he has 98724 citations. 
+* 3 . He looks at his pending paper and sees who is invited.
+* 4 . He searches for one specific user and invites him. 
+* 5 . He checks the appliers for his paper.
 
 ### Acceptance criteria
 * 1.1.5.1 User shall login by email and password provided
@@ -191,22 +192,14 @@
 ![login](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/login.png?raw=true)
 
 * Then home page is opened.
-* He looks at a pending paper in his feed.
-* He reads the document of the pending paper by clicking Link To Doc Button.
 * He goes to his profile page by clicking his own profile photo. (After closing the document)
 
 ![homepage](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/home%20page.png?raw=true)
-
-* When he clicks on the Link To Doc Button, he sees the document of the paper.
-* He does not like it and closes it sliding the screen up.
-
-![document](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/document.png?raw=true)
 
 * When he clicks on his own profile photo, his profile page is opened.
 * He sees his followers, buttons for linking Google Scholar or ResearchGate Accounts, and information about himself he wrote.
 * He looks at his pending papers.
 * He invites users by invite button, looks at applicants by appliers button.
-* He looks at the ratings and comments by other users he collaborated with.
 
 ![profile page](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/pp.png?raw=true)
 
