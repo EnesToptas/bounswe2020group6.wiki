@@ -18,7 +18,7 @@
 * [User Scenarios & Mockups](https://github.com/bounswe/bounswe2020group6/wiki/User-Scenarios)
 
 ## Project Requirements
-* [Requirements] (https://github.com/bounswe/bounswe2020group6/wiki/Requirements&Questions)
+* [Requirements](https://github.com/bounswe/bounswe2020group6/wiki/Requirements&Questions)
 
 ## Issue Labels ##
 * [Issue Labels - Man Page](https://github.com/bounswe/bounswe2020group6/wiki/Issue-Labels)
