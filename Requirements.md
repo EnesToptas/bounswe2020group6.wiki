@@ -67,6 +67,9 @@
     - **1.1.5.15** User shall be able to set their profiles to public or private.
     - **1.1.5.16** User shall be able to log out from his account.
     - **1.1.5.17** User shall be able to delete his account.
+    - **1.1.5.18** User shall be able to delete or update a comment s/he made before.
+    - **1.1.5.19** User shall be able to delete or update a rate s/he gave before.
+
 
   - #### **1.1.6 Profile Page**
 
