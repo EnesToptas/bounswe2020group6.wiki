@@ -37,7 +37,7 @@
     - **1.1.4.2** Guests shall not be able to join papers/projects, comment to papers/projects or post new papers/projects.
     - **1.1.4.3 Registration**
       - **1.1.4.3.1** Guests shall be able to register
-      - **1.1.4.3.2** To register, guest user shall provide name, surname, email and password
+      - **1.1.4.3.2** To register, guest user shall provide name, surname, email, username and password
       - **1.1.4.3.3** User shall validate account via e-mail.
       - **1.1.4.3.4** Users who are academicians shall provide the name of the university/institution they're working at and the academic area they're studying they shall also upload two photos of themselves
       - **1.1.4.3.5** Users who are academicians shall provide id/social security number.
