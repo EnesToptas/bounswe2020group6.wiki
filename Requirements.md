@@ -79,6 +79,8 @@
     - **1.1.6.4** Users shall be able to see invitations that are sent from the other users. 
     - **1.1.6.5** Users shall be able to see messages that are sent from the other users. 
     - **1.1.6.6** Users shall be able to see ratings and comments that are made by other users. 
+    - **1.1.6.7** Users shall be able to see their followers.
+    - **1.1.6.8** Users shall be able to see people who they follow.
 
   - #### **1.1.7 Creating / Editing Page**
 
