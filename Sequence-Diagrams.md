@@ -7,13 +7,13 @@
 # Be private / Reject Invitation #
 ![](https://i.ibb.co/Fwn51Z0/3diyagrm.png)
 
-# a #
+# Make Comment #
 ![](https://i.ibb.co/NK3Pwrn/Make-Comment-Seq-Diag.png)
 
-# b #
+# File Complaints #
 ![](https://i.ibb.co/tzJGV7g/File-Conplains-Seq-Diag.png)
 
-# c #
+# Create Project #
 ![](https://i.ibb.co/XsgDHph/Create-Project-Seq-Diag.png)
 
 
