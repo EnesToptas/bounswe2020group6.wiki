@@ -16,5 +16,13 @@
 # Create Project #
 ![](https://i.ibb.co/XsgDHph/Create-Project-Seq-Diag.png)
 
+# Delete Account #
+![](https://i.ibb.co/r7cbyp2/Page-1.png)
+
+# Reject Collab Invitation #
+![](https://i.ibb.co/NpqrgsY/Page-2.png)
+
+# Send Collab Request #
+![](https://i.ibb.co/mzx9jRs/Yeni-Bit-E-lem-Resmi.png)
 
 
