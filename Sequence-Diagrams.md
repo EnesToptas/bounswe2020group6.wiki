@@ -8,14 +8,13 @@
 ![](https://i.ibb.co/Fwn51Z0/3diyagrm.png)
 
 # a #
-![](https://ibb.co/rHtSn3f)
+![](https://i.ibb.co/NK3Pwrn/Make-Comment-Seq-Diag.png)
 
 # b #
-![](
-https://ibb.co/w7zk59V)
+![](https://i.ibb.co/tzJGV7g/File-Conplains-Seq-Diag.png)
 
 # c #
-![](https://ibb.co/tstzRc7)
+![](https://i.ibb.co/XsgDHph/Create-Project-Seq-Diag.png)
 
 
 
