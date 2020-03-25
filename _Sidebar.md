@@ -16,7 +16,7 @@
 * [Project Requirements](https://github.com/bounswe/bounswe2020group6/wiki/Requirements)
 * [Customer Questions & Answers](https://github.com/bounswe/bounswe2020group6/wiki/Questions-to-Customer-and-Answers-of-Customer)
 * [User Scenarios&Mockups](https://github.com/bounswe/bounswe2020group6/wiki/User-Scenarios)
-* [Sequence Diagrams](https://github.com/bounswe/bounswe2020group6/wiki/User-Scenarios)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2020group6/wiki/Sequence-Diagrams)
 ### 🗓 Meeting Notes
 * [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-1)
 * [Meeting #2 (20.02.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-2)
