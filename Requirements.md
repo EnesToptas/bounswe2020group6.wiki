@@ -36,7 +36,7 @@
 
   - #### **1.1.4 Guests**
 
-    - **1.1.4.1** Guests shall be able to search and see private papers or projects but shall not be able to see their content
+    - **1.1.4.1** Guests shall not be able to view private papers or projects.
     - **1.1.4.2** Guests shall not be able to join papers/projects, comment to papers/projects or post new papers/projects.
 
   - #### **1.1.5 Registered Users**
