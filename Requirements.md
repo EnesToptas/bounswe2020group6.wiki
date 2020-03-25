@@ -38,12 +38,6 @@
 
     - **1.1.4.1** Guests shall be able to search and see private papers or projects but shall not be able to see their content
     - **1.1.4.2** Guests shall not be able to join papers/projects, comment to papers/projects or post new papers/projects.
-  - #### **1.1._ Registration**
-    - **1.1._.1** Users shall be able to register by providing name, surname, unique email address and password
-    - **1.1._.2** User shall validate the e-mail address for completing the registration phase
-    - **1.1._.3** Users shall be able to specify the research interests
-    - **1.1._.4** Users shall provide the information about affiliation
-    - **1.1._.5** Users shall idendify themselves as student or academician
 
   - #### **1.1.5 Registered Users**
 
@@ -126,6 +120,13 @@
     - **1.1.10.4** Users shall be able to travel in the timeline to see far future events.
     - **1.1.10.5** Users shall be able to synchronize this calendar with other calendar applications.
     - **1.1.10.6** Users shall be able to view particular event more detailed when clicked/tapped.
+
+  - #### **1.1.11 Registration**
+    - **1.1.11.1** Users shall be able to register by providing name, surname, unique email address and password
+    - **1.1.11.2** User shall validate the e-mail address for completing the registration phase
+    - **1.1.11.3** Users shall be able to specify the research interests
+    - **1.1.11.4** Users shall provide the information about affiliation
+    - **1.1.11.5** Users shall idendify themselves as student or academician
 
 - ### **1.2 System Requirements**
 
