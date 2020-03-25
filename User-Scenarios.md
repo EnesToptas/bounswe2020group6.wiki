@@ -41,7 +41,7 @@
 * 1.1.4.3 Registration
 * 1.1.4.3.1 Guests should be able to register
 * 1.1.4.3.2 Basic user shall provide name, surname, email and password
-* 1.1.4.3.3 User shall validate account via e-mail.
+* 1.1.4.3.3 Users shall validate account via e-mail.
 * 1.1.4.3.4 Users which are academicians should provide university name they're working and academic area they're studying also they should upload two photos of themselves
 * 1.1.4.3.5 Users which are academicians should provide TC number.
 ### Mockup
@@ -172,16 +172,16 @@
 * 5 . He checks the appliers for his paper.
 
 ### Acceptance criteria
-* 1.1.5.1 User shall login by email and password provided
-* 1.1.5.2 User shall be able to send request to join the team of authors
-* 1.1.5.3 User shall be able to accept or reject requests to join the team of authors
-* 1.1.5.4 User shall be able to invite any academicians to participate
-* 1.1.5.5 User shall be able to search related information about the upcoming conferences or journal special issues
-* 1.1.5.6 User shall be able to rate and comment other users that s/he collaborated with
-* 1.1.5.7 User shall be able to collaborate on more than one paper/project
-* 1.1.5.8 User shall be able to have more than one paper/project topic posted
-* 1.1.5.9 User shall be able to specify a deadline or make the deadline open for the paper/project
-* 1.1.5.10 User shall not be able to delete a paper/project that is in progress
+* 1.1.5.1 Users shall login by email and password provided
+* 1.1.5.2 Users shall be able to send request to join the team of authors
+* 1.1.5.3 Users shall be able to accept or reject requests to join the team of authors
+* 1.1.5.4 Users shall be able to invite any academicians to participate
+* 1.1.5.5 Users shall be able to search related information about the upcoming conferences or journal special issues
+* 1.1.5.6 Users shall be able to rate and comment other users that s/he collaborated with
+* 1.1.5.7 Users shall be able to collaborate on more than one paper/project
+* 1.1.5.8 Users shall be able to have more than one paper/project topic posted
+* 1.1.5.9 Users shall be able to specify a deadline or make the deadline open for the paper/project
+* 1.1.5.10 Users shall not be able to delete a paper/project that is in progress
 * 1.1.6.2 Users shall be able to link their Google Scholar or ResearchGate accounts.
 * 1.1.6.4 Users shall be able to see invitations that are sent from the other users
 
