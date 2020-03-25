@@ -40,7 +40,6 @@
       - **1.1.4.3.2** To register, guest user shall provide name, surname, email, username and password
       - **1.1.4.3.3** User shall validate account via e-mail.
       - **1.1.4.3.4** Users who are academicians shall provide the name of the university/institution they're working at and the academic area they're studying.
-      - **1.1.4.3.5** Users who are academicians shall provide id/social security number.
 
   - #### **1.1.5 Registered Users**
 
