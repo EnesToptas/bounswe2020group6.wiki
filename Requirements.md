@@ -40,6 +40,7 @@
     - **1.1._.2** User shall validate the e-mail address for completing the registration phase
     - **1.1._.3** Users shall be able to specify the research interests
     - **1.1._.4** Users shall provide the information about affiliation
+    - **1.1._.4** Users shall idendify themselves as student or academician
 
   - #### **1.1.5 Registered Users**
 
@@ -55,7 +56,9 @@
     - **1.1.5.10** User shall be able to have more than one paper/project topic posted
     - **1.1.5.11** User shall be able to specify a deadline or make the deadline open for the paper/project
     - **1.1.5.12** User shall not be able to delete a paper/project that is in progress
-    - **1.1.5.13** User shall be able to report another user, a project or a paper for unwanted/inappropriate behavior
+    - **1.1.5.13** User shall be able to file complaints
+      - **1.1.5.13.1** User shall be able to report another user, a project or a paper for unwanted/inappropriate behavior
+      - **1.1.5.13.2** User shall be able to mark a publication as unrelated
     - **1.1.5.14** User shall be able to follow other users on the platform.
       - **1.1.5.14.1** User shall be able to approve/reject follow requests.
       - **1.1.5.14.2** User shall be able to set visibility of their projects/papers for the users not following them.
