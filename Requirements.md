@@ -36,10 +36,10 @@
     - **1.1.4.1** Guests shall be able to search and see private papers or projects but shall not be able to see their content
     - **1.1.4.2** Guests shall not be able to join papers/projects, comment to papers/projects or post new papers/projects.
     - **1.1.4.3 Registration**
-      - **1.1.4.3.1** Guests shall be able to register
-      - **1.1.4.3.2** To register, guest user shall provide name, surname, email, username and password
-      - **1.1.4.3.3** User shall validate account via e-mail.
-      - **1.1.4.3.4** Users who are academicians shall provide the name of the university/institution they're working at and the academic area they're studying.
+      - **1.1.4.3.1** Guest users shall be able to register by providing name, surname, unique email address and password
+      - **1.1.4.3.2** User shall validate the e-mail address for completing the registration phase
+      - **1.1.4.3.3** Users shall be able to specify the research interests
+      - **1.1.4.3.4** Users shall provide the information about affiliation
 
   - #### **1.1.5 Registered Users**
 
