@@ -41,31 +41,31 @@
 
   - #### **1.1.5 Registered Users**
 
-    - **1.1.5.1** User shall login by email and password provided 
-    - **1.1.5.2** User shall be able to state whether s/he is looking for a project to collaborate
-    - **1.1.5.3** User shall be able to send request to join the team
-    - **1.1.5.4** User shall be able to accept or reject requests to join the team
-    - **1.1.5.5** User shall be able to invite any academicians to participate
-    - **1.1.5.6** User shall be able to rate and comment other users that s/he collaborated with after the project completed
-    - **1.1.5.7** User shall be able to make comments on his/her profile page private
-    - **1.1.5.8** User shall be able to collaborate on more than one paper/project
-    - **1.1.5.9** If user is not taking collaborators anymore s/he shall  state that
-    - **1.1.5.10** User shall be able to have more than one paper/project topic posted
-    - **1.1.5.11** User shall be able to specify a deadline or make the deadline open for the paper/project
-    - **1.1.5.12** User shall not be able to delete a paper/project that is in progress
-    - **1.1.5.13** User shall be able to file complaints
-      - **1.1.5.13.1** User shall be able to report another user, a project or a paper for unwanted/inappropriate behavior
-      - **1.1.5.13.2** User shall be able to mark a publication as unrelated
-    - **1.1.5.14** User shall be able to follow other users on the platform.
-      - **1.1.5.14.1** User shall be able to approve/reject follow requests.
-      - **1.1.5.14.2** User shall be able to set visibility of their projects/papers for the users not following them.
-      - **1.1.5.14.3** User shall be able to request to join a project/paper if they can see it.
-      - **1.1.5.14.4** User shall be able to invite other uses to collaborate, without following them.
-    - **1.1.5.15** User shall be able to set their profiles to public or private.
-    - **1.1.5.16** User shall be able to log out from his account.
-    - **1.1.5.17** User shall be able to delete his account.
-    - **1.1.5.18** User shall be able to delete or update a comment s/he made before.
-    - **1.1.5.19** User shall be able to delete or update a rate s/he gave before.
+    - **1.1.5.1** Users shall login by email and password provided 
+    - **1.1.5.2** Users shall be able to state whether s/he is looking for a project to collaborate
+    - **1.1.5.3** Users shall be able to send request to join the team
+    - **1.1.5.4** Users shall be able to accept or reject requests to join the team
+    - **1.1.5.5** Users shall be able to invite any academicians to participate
+    - **1.1.5.6** Users shall be able to rate and comment other users that s/he collaborated with after the project completed
+    - **1.1.5.7** Users shall be able to make comments on his/her profile page private
+    - **1.1.5.8** Users shall be able to collaborate on more than one paper/project
+    - **1.1.5.9** If users is not taking collaborators anymore s/he shall  state that
+    - **1.1.5.10** Users shall be able to have more than one paper/project topic posted
+    - **1.1.5.11** Users shall be able to specify a deadline or make the deadline open for the paper/project
+    - **1.1.5.12** Users shall not be able to delete a paper/project that is in progress
+    - **1.1.5.13** Users shall be able to file complaints
+      - **1.1.5.13.1** Users shall be able to report another user, a project or a paper for unwanted/inappropriate behavior
+      - **1.1.5.13.2** Users shall be able to mark a publication as unrelated
+    - **1.1.5.14** Users shall be able to follow other users on the platform.
+      - **1.1.5.14.1** Users shall be able to approve/reject follow requests.
+      - **1.1.5.14.2** Users shall be able to set visibility of their projects/papers for the users not following them.
+      - **1.1.5.14.3** Users shall be able to request to join a project/paper if they can see it.
+      - **1.1.5.14.4** Users shall be able to invite other uses to collaborate, without following them.
+    - **1.1.5.15** Users shall be able to set their profiles to public or private.
+    - **1.1.5.16** Users shall be able to log out from his account.
+    - **1.1.5.17** Users shall be able to delete his account.
+    - **1.1.5.18** Users shall be able to delete or update a comment s/he made before.
+    - **1.1.5.19** Users shall be able to delete or update a rate s/he gave before.
 
 
   - #### **1.1.6 Profile Page**
@@ -82,12 +82,12 @@
   - #### **1.1.7 Creating / Editing Page**
 
     - **1.1.7.1** Users shall be able to share information about: topic of the research, deadline of sunmission, milestones, codes, documents, result plots / figures, required skills in order to apply and if the the project is funded or not.
-    - **1.1.7.2** User shall be able to add a summary part.
-    - **1.1.7.3** User shall be able to state the type of the content (Paper or Project).
-    - **1.1.7.4** User shall be able to state whether project/paper is private or public.
-    - **1.1.7.5** User shall be able to add co-authors and  collaborators during creation of a project.
-    - **1.1.7.6** User shall be able to add tags related to project/paper.
-    - **1.1.7.7** Collaborators shall be able to track the information shared by corresponding user.  
+    - **1.1.7.2** Users shall be able to add a summary part.
+    - **1.1.7.3** Users shall be able to state the type of the content (Paper or Project).
+    - **1.1.7.4** Users shall be able to state whether project/paper is private or public.
+    - **1.1.7.5** Users shall be able to add co-authors and  collaborators during creation of a project.
+    - **1.1.7.6** Users shall be able to add tags related to project/paper.
+    - **1.1.7.7** Collaborators shall be able to track the information shared by corresponding users.  
     - **1.1.7.8** Collaborators shall be able to prepare document or article for submission simultaneously.
 
   - #### **1.1.8 Search Page**
@@ -123,7 +123,7 @@
 
   - #### **1.1.11 Registration**
     - **1.1.11.1** Users shall be able to register by providing name, surname, unique email address and password
-    - **1.1.11.2** User shall validate the e-mail address for completing the registration phase
+    - **1.1.11.2** Users shall validate the e-mail address for completing the registration phase
     - **1.1.11.3** Users shall be able to specify the research interests
     - **1.1.11.4** Users shall provide the information about affiliation
     - **1.1.11.5** Users shall idendify themselves as student or academician
@@ -149,10 +149,10 @@
 
   - #### **1.2.4 Notifications** 
 
-    - **1.2.4.1** System shall provide a notification system for registered user, with which user shall be able to see invitations
-    - **1.2.4.2** System shall provide a notification system for registered user, with which user shall be able to see whether his/her request to join a team accepted or rejected
-    - **1.2.4.3**  System shall provide a notification system for registered user, with which user shall be able to see if someone is accepted his/her invitation
-    - **1.2.4.4**  System shall provide a notification system for registered user, with which user shall be able to see if someone has commented on his/her profile page  
+    - **1.2.4.1** System shall provide a notification system for registered users, with which user shall be able to see invitations
+    - **1.2.4.2** System shall provide a notification system for registered users, with which user shall be able to see whether his/her request to join a team accepted or rejected
+    - **1.2.4.3**  System shall provide a notification system for registered users, with which user shall be able to see if someone is accepted his/her invitation
+    - **1.2.4.4**  System shall provide a notification system for registered users, with which user shall be able to see if someone has commented on his/her profile page  
     - **1.2.4.5** If a user performs an unauthorized activity System shall warn user
 
   - #### **1.2.5 Events** 
