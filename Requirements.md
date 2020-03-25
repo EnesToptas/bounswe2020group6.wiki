@@ -41,7 +41,7 @@
     - **1.1.5.3** Users shall be able to specify the research interests
     - **1.1.5.4** Users shall provide the information about affiliation
 
-  - #### **1.1.5 Registered Users**
+  - #### **1.1._ Registered Users**
 
     - **1.1.5.1** User shall login by email and password provided 
     - **1.1.5.2** User shall be able to state whether s/he is looking for a project to collaborate
