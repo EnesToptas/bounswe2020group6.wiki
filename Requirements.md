@@ -24,9 +24,9 @@
 
 - ### **1.1 User Requirements**
 
-  - **1.1.1** Users shall be able to search and see public papers or projects
+  - **1.1.1** Users shall be able to search and view public papers or projects
 
-  - **1.1.2** Users shall be able to see profile pages of authors, and collaborators of papers and projects
+  - **1.1.2** Users shall be able to view profile pages of authors, and collaborators of papers and projects
 
   - **1.1.3** Users shall be able to search related information about the upcoming conferences or journal
     special issues
