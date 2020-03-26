@@ -38,12 +38,12 @@
 * 1.1.1 Users shall be able to search and see public papers or projects
 * 1.1.2 Guests should be able to see profile pages of authors, contributors and collaborators of papers and projects
 * 1.1.3 Guests shall be able to search related information about the upcoming conferences or journal special issues
-* 1.1.4.3 Registration
-* 1.1.4.3.1 Guests should be able to register
-* 1.1.4.3.2 Basic user shall provide name, surname, email and password
-* 1.1.4.3.3 Users shall validate account via e-mail.
-* 1.1.4.3.4 Users which are academicians should provide university name they're working and academic area they're studying also they should upload two photos of themselves
-* 1.1.4.3.5 Users which are academicians should provide TC number.
+* 1.1.11 Registration
+* 1.1.11.1 Users shall be able to register by providing name, surname, unique email address and password
+* 1.1.11.2 Users shall validate the e-mail address for completing the registration phase
+* 1.1.11.3 Users shall be able to specify the research interests
+* 1.1.11.4 Users shall provide the information about affiliation
+* 1.1.11.5 Users shall be able to idendify themselves as student or academician
 ### Mockup
 * Ertugrul wants to learn about mechanical physic in basketball. He visits the web page as a guest.
 * Then search for "mechanical physic".
