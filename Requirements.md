@@ -51,7 +51,7 @@
     - **1.1.5.8** Users shall be able to collaborate on more than one paper/project
     - **1.1.5.9** If users is not taking collaborators anymore s/he shall  state that
     - **1.1.5.10** Users shall be able to have more than one paper/project topic posted
-    - **1.1.5.11** Users shall be able to specify a deadline or make the deadline open for the paper/project
+    - **1.1.5.11** Users shall be able to specify a deadline for the paper/project
     - **1.1.5.12** Users shall not be able to delete a paper/project that is in progress
     - **1.1.5.13** Users shall be able to file complaints
       - **1.1.5.13.1** Users shall be able to report another user, a project or a paper for unwanted/inappropriate behavior
