@@ -126,7 +126,7 @@
     - **1.1.11.2** Users shall validate the e-mail address for completing the registration phase
     - **1.1.11.3** Users shall be able to specify the research interests
     - **1.1.11.4** Users shall provide the information about affiliation
-    - **1.1.11.5** Users shall idendify themselves as student or academician
+    - **1.1.11.5** Users shall be able to idendify themselves as student or academician
 
 - ### **1.2 System Requirements**
 
