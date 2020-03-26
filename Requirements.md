@@ -27,7 +27,7 @@
 
 - ### **1.1 User Requirements**
 
-  - **1.1.1** Users shall be able to search and view public papers or projects
+  - **1.1.1** Users shall be able to search and view users, public papers and projects
 
   - **1.1.2** Users shall be able to view profile pages of authors, and collaborators of papers and projects
 
