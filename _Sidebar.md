@@ -17,8 +17,8 @@
 * [Customer Questions & Answers](https://github.com/bounswe/bounswe2020group6/wiki/Questions-to-Customer-and-Answers-of-Customer)
 * [User Scenarios&Mockups](https://github.com/bounswe/bounswe2020group6/wiki/User-Scenarios)
 * **Diagrams**
-  * [Use Case Diagrams](https://github.com/bounswe/bounswe2020group6/wiki/Sequence-Diagrams)
-  * [Class Diagrams](https://github.com/bounswe/bounswe2020group6/wiki/Sequence-Diagrams)
+  * [Use Case Diagram](https://github.com/bounswe/bounswe2020group6/wiki/Use-Case-Diagram)
+  * [Class Diagram](https://github.com/bounswe/bounswe2020group6/wiki/Class-Diagram)
   * [Sequence Diagrams](https://github.com/bounswe/bounswe2020group6/wiki/Sequence-Diagrams)
 ### 🗓 Meeting Notes
 * [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-1)
