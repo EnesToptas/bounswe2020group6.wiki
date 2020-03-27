@@ -16,7 +16,7 @@
 * [Project Requirements](https://github.com/bounswe/bounswe2020group6/wiki/Requirements)
 * [Customer Questions & Answers](https://github.com/bounswe/bounswe2020group6/wiki/Questions-to-Customer-and-Answers-of-Customer)
 * [User Scenarios&Mockups](https://github.com/bounswe/bounswe2020group6/wiki/User-Scenarios)
-* ### Diagrams
+* **Diagrams**
   * [Use Case Diagrams](https://github.com/bounswe/bounswe2020group6/wiki/Sequence-Diagrams)
   * [Class Diagrams](https://github.com/bounswe/bounswe2020group6/wiki/Sequence-Diagrams)
   * [Sequence Diagrams](https://github.com/bounswe/bounswe2020group6/wiki/Sequence-Diagrams)
