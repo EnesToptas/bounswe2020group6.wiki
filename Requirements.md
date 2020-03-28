@@ -44,12 +44,12 @@
     - **1.1.5.1** Users shall login by email and password provided 
     - **1.1.5.2** Users shall be able to state whether s/he is looking for a project to collaborate
     - **1.1.5.3** Users shall be able to send request to join the team
-    - **1.1.5.4** Users shall be able to accept or reject requests to join the team
-    - **1.1.5.5** Users shall be able to invite any academicians to participate
-    - **1.1.5.6** Users shall be able to rate and comment other users that s/he collaborated with after the project completed
+    - **1.1.5.4** Users ,as the owner of the projects, shall be able to accept or reject requests to join the team
+    - **1.1.5.5** Users shall be able to invite any user to participate to participate
+    - **1.1.5.6** Users shall be able to rate and comment other users that s/he collaborated with during the collaboration and after the project is completed
     - **1.1.5.7** Users shall be able to make comments on his/her profile page private
     - **1.1.5.8** Users shall be able to collaborate on more than one paper/project
-    - **1.1.5.9** If users is not taking collaborators anymore s/he shall  state that
+    - **1.1.5.9** User shall be able to disable join requests to end call for collaboration phase
     - **1.1.5.10** Users shall be able to have more than one paper/project topic posted
     - **1.1.5.11** Users shall be able to specify a deadline for the paper/project
     - **1.1.5.12** Users shall not be able to delete a paper/project that is in progress
@@ -70,7 +70,7 @@
 
   - #### **1.1.6 Profile Page**
 
-    - **1.1.6.1** Users shall provide information about the research area, recent publications and affiliation.
+    - **1.1.6.1** Users shall be able to provide information about the research area, recent publications and affiliation.
     - **1.1.6.2** Users shall be able to link their Google Scholar or ResearchGate accounts.  
     - **1.1.6.3** Users shall be able to edit their own profile page. 
     - **1.1.6.4** Users shall be able to see invitations that are sent from the other users. 
@@ -81,7 +81,7 @@
 
   - #### **1.1.7 Creating / Editing Page**
 
-    - **1.1.7.1** Users shall be able to share information about: topic of the research, deadline of sunmission, milestones, codes, documents, result plots / figures, required skills in order to apply and if the the project is funded or not.
+    - **1.1.7.1** Users shall be able to provide information about: topic of the research, deadline of sunmission, milestones, codes, documents, result plots / figures, required skills in order to apply and if the the project is funded or not.
     - **1.1.7.2** Users shall be able to add a summary part.
     - **1.1.7.3** Users shall be able to state the type of the content (Paper or Project).
     - **1.1.7.4** Users shall be able to state whether project/paper is private or public.
