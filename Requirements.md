@@ -108,8 +108,11 @@
     - **1.1.9.8** Users shall be able to see his/her project(s) in progress.
     - **1.1.9.9** Users shall be able to edit the specifications of his/her paper(s) in progress.
     - **1.1.9.10** Users shall be able to edit the specifications of his/her project(s) in progress.
-    - **1.1.9.11** Users shall be able to invite another registered user to collaborate on his/her paper(s) in progress.
-    - **1.1.9.12** Users shall be able to invite another registered user to collaborate on his/her project(s) in progress.
+    - **1.1.9.11** Users shall be able to invite another user to collaborate on his/her paper(s) in progress.
+    - **1.1.9.12** Users shall be able to invite another user to collaborate on his/her project(s) in progress.
+    - **1.1.9.13** Users shall be able to accept or reject another users invitation to collaborate on his/her paper or project
+
+
 
   - #### **1.1.10 Events Page**
 
