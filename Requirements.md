@@ -45,26 +45,27 @@
     - **1.1.5.2** Users shall be able to state whether s/he is looking for a project to collaborate
     - **1.1.5.3** Users shall be able to send request to join the team
     - **1.1.5.4** Users ,as the owner of the projects, shall be able to accept or reject requests to join the team
-    - **1.1.5.5** Users shall be able to invite any user to participate to participate
-    - **1.1.5.6** Users shall be able to rate and comment other users that s/he collaborated with during the collaboration and after the project is completed
-    - **1.1.5.7** Users shall be able to collaborate on more than one paper/project
-    - **1.1.5.8** User shall be able to disable join requests to end call for collaboration phase
-    - **1.1.5.9** Users shall be able to have more than one paper/project topic posted
-    - **1.1.5.10** Users shall be able to specify a deadline for the paper/project
-    - **1.1.5.11** Users shall not be able to delete a paper/project that is in progress
-    - **1.1.5.12** Users shall be able to file complaints
-      - **1.1.5.12.1** Users shall be able to report another user, a project or a paper for unwanted/inappropriate behavior
-      - **1.1.5.12.2** Users shall be able to mark a publication as unrelated
-    - **1.1.5.13** Users shall be able to follow other users on the platform.
-      - **1.1.5.13.1** Users shall be able to approve/reject follow requests.
-      - **1.1.5.13.2** Users shall be able to set visibility of their projects/papers for the users not following them.
-      - **1.1.5.13.3** Users shall be able to request to join a project/paper if they can see it.
-      - **1.1.5.13.4** Users shall be able to invite other uses to collaborate, without following them.
-    - **1.1.5.14** Users shall be able to set their profiles to public or private.
-    - **1.1.5.15** Users shall be able to log out from his account.
-    - **1.1.5.16** Users shall be able to delete his account.
-    - **1.1.5.17** Users shall be able to delete or update a comment s/he made before.
-    - **1.1.5.18** Users shall be able to delete or update a rate s/he gave before.
+    - **1.1.5.5** Users shall be able to invite any user to participate
+    - **1.1.5.6** Users shall be able to accept or reject invitations
+    - **1.1.5.7** Users shall be able to rate and comment other users that s/he collaborated with during the collaboration and after the project is completed
+    - **1.1.5.8** Users shall be able to collaborate on more than one paper/project
+    - **1.1.5.9** User shall be able to disable join requests to end call for collaboration phase
+    - **1.1.5.10** Users shall be able to have more than one paper/project topic posted
+    - **1.1.5.11** Users shall be able to specify a deadline for the paper/project
+    - **1.1.5.12** Users shall not be able to delete a paper/project that is in progress
+    - **1.1.5.13** Users shall be able to file complaints
+      - **1.1.5.13.1** Users shall be able to report another user, a project or a paper for unwanted/inappropriate behavior
+      - **1.1.5.13.2** Users shall be able to mark a publication as unrelated
+    - **1.1.5.14** Users shall be able to follow other users on the platform.
+      - **1.1.5.14.1** Users shall be able to approve/reject follow requests.
+      - **1.1.5.14.2** Users shall be able to set visibility of their projects/papers for the users not following them.
+      - **1.1.5.14.3** Users shall be able to request to join a project/paper if they can see it.
+      - **1.1.5.14.4** Users shall be able to invite other uses to collaborate, without following them.
+    - **1.1.5.15** Users shall be able to set their profiles to public or private.
+    - **1.1.5.16** Users shall be able to log out from his account.
+    - **1.1.5.17** Users shall be able to delete his account.
+    - **1.1.5.18** Users shall be able to delete or update a comment s/he made before.
+    - **1.1.5.19** Users shall be able to delete or update a rate s/he gave before.
 
   - #### **1.1.6 Profile Page**
 
