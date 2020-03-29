@@ -122,12 +122,7 @@
         - **1.1.10.5** Users shall be able to synchronize this calendar with other calendar applications.
         - **1.1.10.6** Users shall be able to view particular event more detailed when clicked/tapped.
 
- - #### **1.1.8 Search Page**
 
-        - **1.1.8.1** Users shall be able to search; other users, papers, projects, conferences and journals .
-        - **1.1.8.2** Users shall be able to filter contents according to: research area, topic, scope and difficulty.
-        - **1.1.8.3** Users shall be able to find related posts searching related keywords.
-        - **1.1.8.4** Users shall be able to see papers/journals/projects/conferences.
 
 
 - ### **1.2 System Requirements**
