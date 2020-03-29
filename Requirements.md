@@ -151,11 +151,11 @@
 
   - #### **1.2.4 Notifications** 
 
-    - **1.2.4.1** System shall provide a notification system for registered users, with which user shall be able to see invitations
-    - **1.2.4.2** System shall provide a notification system for registered users, with which user shall be able to see whether his/her request to join a team accepted or rejected
-    - **1.2.4.3**  System shall provide a notification system for registered users, with which user shall be able to see if someone is accepted his/her invitation
-    - **1.2.4.4**  System shall provide a notification system for registered users, with which user shall be able to see if someone has commented on his/her profile page  
-    - **1.2.4.5** If a user performs an unauthorized activity System shall warn user
+    - **1.2.4.1** System shall provide a notification mechanism for informing users about the incoming invitations
+    - **1.2.4.2** System shall provide a notification mechanism for informing users about whether their request to join a team accepted or rejected
+    - **1.2.4.3**  System shall provide a notification mechanism for informing users about whether someone accepted or rejected their invitations
+    - **1.2.4.4**  System shall provide a notification mechanism for informing users about whether someone has commented on their profile
+    - **1.2.4.5** System shall provide a notification mechanism for warning users if they perform an unauthorized activity
 
   - #### **1.2.5 Events** 
 
