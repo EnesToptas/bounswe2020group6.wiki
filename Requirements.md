@@ -113,13 +113,13 @@
         - **1.1.7.3.11** Users shall be able to invite another registered user to collaborate on his/her paper(s) in progress.
         - **1.1.7.3.12** Users shall be able to invite another registered user to collaborate on his/her project(s) in progress.
 
-     - #### 1.1.8 Search Page
+  - #### 1.1.8 Search Page
         - **1.1.8.1** Users shall be able to search; other users, papers, projects, conferences and journals.
         - **1.1.8.2** Users shall be able to filter contents according to: research area, topic, scope and difficulty.
         - **1.1.8.3** Users shall be able to find related posts via searching related keywords.
         - **1.1.8.4** Users shall be able to see papers/journals/projects/conferences.
 
-     - #### 1.1.9 Events Page
+  - #### 1.1.9 Events Page
         - **1.1.9.1** Users shall be able to see about upcoming conferences related to joined projects/papers.
         - **1.1.9.2** Users shall be able to see closing deadlines of joined projects/papers.
         - **1.1.9.3** Users shall be able to travel in the timeline to see past events.
