@@ -39,91 +39,95 @@
     - **1.1.4.1** Guests shall not be able to view private papers or projects.
     - **1.1.4.2** Guests shall not be able to join papers/projects, comment to papers/projects or post new papers/projects.
 
-  - #### **1.1.11 Registration**
-    - **1.1.11.1** Users shall be able to register by providing name, surname, unique email address and password
-    - **1.1.11.2** Users shall validate the e-mail address for completing the registration phase
-    - **1.1.11.3** Users shall be able to specify the research interests
-    - **1.1.11.4** Users shall provide the information about affiliation
-    - **1.1.11.5** Users shall be able to idendify themselves as student or academician
+  - #### **1.1.5 Registration**
+    - **1.1.5.1** Users shall be able to register by providing name, surname, unique email address and password
+    - **1.1.5.2** Users shall validate the e-mail address for completing the registration phase
+    - **1.1.5.3** Users shall be able to specify the research interests
+    - **1.1.5.4** Users shall provide the information about affiliation
+    - **1.1.5.5** Users shall be able to identify themselves as student or academician
 
-  - #### **1.1.5 Registered Users**
+  - #### **1.1.6 Registered Users**
 
-    - **1.1.5.1** Users shall login by email and password provided 
-    - **1.1.5.2** Users shall be able to state whether s/he is looking for a project to collaborate
-    - **1.1.5.3** Users shall be able to send request to join the team
-    - **1.1.5.4** Users ,as the owner of the projects, shall be able to accept or reject requests to join the team
-    - **1.1.5.5** Users shall be able to invite any user to participate to participate
-    - **1.1.5.6** Users shall be able to rate and comment other users that s/he collaborated with during the collaboration and after the project is completed
-    - **1.1.5.7** Users shall be able to make comments on his/her profile page private
-    - **1.1.5.8** Users shall be able to collaborate on more than one paper/project
-    - **1.1.5.9** User shall be able to disable join requests to end call for collaboration phase
-    - **1.1.5.10** Users shall be able to have more than one paper/project topic posted
-    - **1.1.5.11** Users shall be able to specify a deadline for the paper/project
-    - **1.1.5.12** Users shall not be able to delete a paper/project that is in progress
-    - **1.1.5.13** Users shall be able to file complaints
-      - **1.1.5.13.1** Users shall be able to report another user, a project or a paper for unwanted/inappropriate behavior
-      - **1.1.5.13.2** Users shall be able to mark a publication as unrelated
-    - **1.1.5.14** Users shall be able to follow other users on the platform.
-      - **1.1.5.14.1** Users shall be able to approve/reject follow requests.
-      - **1.1.5.14.2** Users shall be able to set visibility of their projects/papers for the users not following them.
-      - **1.1.5.14.3** Users shall be able to request to join a project/paper if they can see it.
-      - **1.1.5.14.4** Users shall be able to invite other uses to collaborate, without following them.
-    - **1.1.5.15** Users shall be able to set their profiles to public or private.
-    - **1.1.5.16** Users shall be able to log out from his account.
-    - **1.1.5.17** Users shall be able to delete his account.
-    - **1.1.5.18** Users shall be able to delete or update a comment s/he made before.
-    - **1.1.5.19** Users shall be able to delete or update a rate s/he gave before.
+    - **1.1.6.1** Users shall login by email and password provided 
+    - **1.1.6.2** Users shall be able to state whether s/he is looking for a project to collaborate
+    - **1.1.6.3** Users shall be able to send request to join the team
+    - **1.1.6.4** Users ,as the owner of the projects, shall be able to accept or reject requests to join the team
+    - **1.1.6.5** Users shall be able to invite any user to participate to participate
+    - **1.1.6.6** Users shall be able to rate and comment other users that s/he collaborated with during the collaboration and after the project is completed
+    - **1.1.6.7** Users shall be able to make comments on his/her profile page private
+    - **1.1.6.8** Users shall be able to collaborate on more than one paper/project
+    - **1.1.6.9** User shall be able to disable join requests to end call for collaboration phase
+    - **1.1.6.10** Users shall be able to have more than one paper/project topic posted
+    - **1.1.6.11** Users shall be able to specify a deadline for the paper/project
+    - **1.1.6.12** Users shall not be able to delete a paper/project that is in progress
+    - **1.1.6.13** Users shall be able to file complaints
+      - **1.1.6.13.1** Users shall be able to report another user, a project or a paper for unwanted/inappropriate behavior
+      - **1.1.6.13.2** Users shall be able to mark a publication as unrelated
+    - **1.1.6.14** Users shall be able to follow other users on the platform.
+      - **1.1.6.14.1** Users shall be able to approve/reject follow requests.
+      - **1.1.6.14.2** Users shall be able to set visibility of their projects/papers for the users not following them.
+      - **1.1.6.14.3** Users shall be able to request to join a project/paper if they can see it.
+      - **1.1.6.14.4** Users shall be able to invite other uses to collaborate, without following them.
+    - **1.1.6.15** Users shall be able to set their profiles to public or private.
+    - **1.1.6.16** Users shall be able to log out from his account.
+    - **1.1.6.17** Users shall be able to delete his account.
+    - **1.1.6.18** Users shall be able to delete or update a comment s/he made before.
+    - **1.1.6.19** Users shall be able to delete or update a rate s/he gave before.
     
-  - #### **1.1.6 Registered Users Requirements**
+  - #### **1.1.7 Registered Users Requirements**
 
-     - #### **1.1.6.1 Profile Page**
+     - #### **1.1.7.1 Profile Page**
 
-        - **1.1.6.1.1** Users shall be able to provide information about the research area, recent publications and affiliation.
-        - **1.1.6.1.2** Users shall be able to link their Google Scholar or ResearchGate accounts.  
-        - **1.1.6.1.3** Users shall be able to edit their own profile page. 
-        - **1.1.6.1.4** Users shall be able to see invitations that are sent from the other users. 
-        - **1.1.6.1.5** Users shall be able to see messages that are sent from the other users. 
-        - **1.1.6.1.6** Users shall be able to see ratings and comments that are made by other users. 
-        - **1.1.6.1.7** Users shall be able to see their followers.
-        - **1.1.6.1.8** Users shall be able to see people who they follow.
+        - **1.1.7.1.1** Users shall be able to provide information about the research area, recent publications and affiliation.
+        - **1.1.7.1.2** Users shall be able to link their Google Scholar or ResearchGate accounts.  
+        - **1.1.7.1.3** Users shall be able to edit their own profile page. 
+        - **1.1.7.1.4** Users shall be able to see invitations that are sent from the other users. 
+        - **1.1.7.1.5** Users shall be able to see messages that are sent from the other users. 
+        - **1.1.7.1.6** Users shall be able to see ratings and comments that are made by other users. 
+        - **1.1.7.1.7** Users shall be able to see their followers.
+        - **1.1.7.1.8** Users shall be able to see people who they follow.
 
-     - #### **1.1.6.2 Creating / Editing Page**
+     - #### **1.1.7.2 Creating / Editing Page**
 
-        - **1.1.6.2.1** Users shall be able to provide information about: topic of the research, deadline of sunmission, milestones, codes, documents, result plots / figures, required skills in order to apply and if the the project is funded or not.
-        - **1.1.6.2.2** Users shall be able to add a summary part.
-        - **1.1.6.2.3** Users shall be able to state the type of the content (Paper or Project).
-        - **1.1.6.2.4** Users shall be able to state whether project/paper is private or public.
-        - **1.1.6.2.5** Users shall be able to add co-authors and  collaborators during creation of a project.
-        - **1.1.6.2.6** Users shall be able to add tags related to project/paper.
-        - **1.1.6.2.7** Collaborators shall be able to track the information shared by corresponding users.  
-        - **1.1.6.2.8** Collaborators shall be able to prepare document or article for submission simultaneously.
+        - **1.1.7.2.1** Users shall be able to provide information about: topic of the research, deadline of sunmission, milestones, codes, documents, result plots / figures, required skills in order to apply and if the the project is funded or not.
+        - **1.1.7.2.2** Users shall be able to add a summary part.
+        - **1.1.7.2.3** Users shall be able to state the type of the content (Paper or Project).
+        - **1.1.7.2.4** Users shall be able to state whether project/paper is private or public.
+        - **1.1.7.2.5** Users shall be able to add co-authors and  collaborators during creation of a project.
+        - **1.1.7.2.6** Users shall be able to add tags related to project/paper.
+        - **1.1.7.2.7** Collaborators shall be able to track the information shared by corresponding users.  
+        - **1.1.7.2.8** Collaborators shall be able to prepare document or article for submission simultaneously.
 
-     - #### **1.1.6.3 Paper/Project Page**
+     - #### **1.1.7.3 Paper/Project Page**
 
-        - **1.1.6.3.1** Users shall be able to create a new paper.
-        - **1.1.6.3.2** Users shall be able to create a new project.
-        - **1.1.6.3.3** Users shall be able to see the status of his/her paper(s).
-        - **1.1.6.3.4** Users shall be able to see the status of his/her project(s).
-        - **1.1.6.3.5** Users shall be able to edit the specifications of his/her paper(s).
-        - **1.1.6.3.6** Users shall be able to edit the specifications of his/her project(s).
-        - **1.1.6.3.7** Users shall be able to see his/her paper(s) in progress.
-        - **1.1.6.3.8** Users shall be able to see his/her project(s) in progress.
-        - **1.1.6.3.9** Users shall be able to edit the specifications of his/her paper(s) in progress.
-        - **1.1.6.3.10** Users shall be able to edit the specifications of his/her project(s) in progress.
-        - **1.1.6.3.11** Users shall be able to invite another registered user to collaborate on his/her paper(s) in progress.
-        - **1.1.9.12** Users shall be able to invite another registered user to collaborate on his/her project(s) in progress.
+        - **1.1.7.3.1** Users shall be able to create a new paper.
+        - **1.1.7.3.2** Users shall be able to create a new project.
+        - **1.1.7.3.3** Users shall be able to see the status of his/her paper(s).
+        - **1.1.7.3.4** Users shall be able to see the status of his/her project(s).
+        - **1.1.7.3.5** Users shall be able to edit the specifications of his/her paper(s).
+        - **1.1.7.3.6** Users shall be able to edit the specifications of his/her project(s).
+        - **1.1.7.3.7** Users shall be able to see his/her paper(s) in progress.
+        - **1.1.7.3.8** Users shall be able to see his/her project(s) in progress.
+        - **1.1.7.3.9** Users shall be able to edit the specifications of his/her paper(s) in progress.
+        - **1.1.7.3.10** Users shall be able to edit the specifications of his/her project(s) in progress.
+        - **1.1.7.3.11** Users shall be able to invite another registered user to collaborate on his/her paper(s) in progress.
+        - **1.1.7.3.12** Users shall be able to invite another registered user to collaborate on his/her project(s) in progress.
 
-     - #### **1.1.10 Events Page**
+  - #### **1.1.8 Search Page**
 
-        - **1.1.10.1** Users shall be able to see about upcoming conferences related to joined projects/papers.
-        - **1.1.10.2** Users shall be able to see closing deadlines of joined projects/papers.
-        - **1.1.10.3** Users shall be able to travel in the timeline to see past events.
-        - **1.1.10.4** Users shall be able to travel in the timeline to see far future events.
-        - **1.1.10.5** Users shall be able to synchronize this calendar with other calendar applications.
-        - **1.1.10.6** Users shall be able to view particular event more detailed when clicked/tapped.
+        - **1.1.8.1** Users shall be able to search; other users, papers, projects, conferences and journals .
+        - **1.1.8.2** Users shall be able to filter contents according to: research area, topic, scope and difficulty.
+        - **1.1.8.3** Users shall be able to find related posts searching related keywords.
+        - **1.1.8.4** Users shall be able to see papers/journals/projects/conferences.
 
+  - #### **1.1.9 Events Page**
 
-
+        - **1.1.9.1** Users shall be able to see about upcoming conferences related to joined projects/papers.
+        - **1.1.9.2** Users shall be able to see closing deadlines of joined projects/papers.
+        - **1.1.9.3** Users shall be able to travel in the timeline to see past events.
+        - **1.1.9.4** Users shall be able to travel in the timeline to see far future events.
+        - **1.1.9.5** Users shall be able to synchronize this calendar with other calendar applications.
+        - **1.1.9.6** Users shall be able to view particular event more detailed when clicked/tapped.
 
 - ### **1.2 System Requirements**
 
