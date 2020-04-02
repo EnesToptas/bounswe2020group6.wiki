@@ -116,10 +116,10 @@
 
   - #### **1.1.8 Search Page**
 
-    - **1.1.8.1** Users shall be able to search; other users, papers, projects, conferences and journals .
-    - **1.1.8.2** Users shall be able to filter contents according to: research area, topic, scope and difficulty.
+    - **1.1.8.1** Users shall be able to search; other users, papers, projects, conferences and journals within the system.
+    - **1.1.8.2** Users shall be able to filter search results with regards to the research area, topic, scope and difficulty.
     - **1.1.8.3** Users shall be able to find related posts searching related keywords.
-    - **1.1.8.4** Users shall be able to see papers/journals/projects/conferences.
+    - **1.1.8.4** Users shall be able to view previews of papers/journals/projects/conferences related to their activities, profile and interests.
 
   - #### **1.1.9 Events Page**
 
@@ -137,12 +137,12 @@
     - **1.2.1.1** System shall support basic search of the available content.
     - **1.2.1.2** System shall support semantic search.
     - **1.2.1.3** System shall provide a tagging system.
-    - **1.2.1.4** System shall provide a filtering system.
+    - **1.2.1.4** System shall provide a filtering system. This system filters the content such as projects/papers/profiles showed to the registered user.
     - **1.2.1.5** System shall provide a recommendation system that recommends papers/journals/projects/conferences to the registered user based on the user activities and profile.
 
   - #### **1.2.2 Homepage**                                                                          
 
-    - **1.2.2.1** System shall provide a homepage for each registered user according to the user's interests.
+    - **1.2.2.1** System shall provide a homepage for each registered user, showcasing recent sharings.
 
   - #### **1.2.3 Profile Page**                                                                          
 
