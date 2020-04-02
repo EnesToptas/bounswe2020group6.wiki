@@ -74,45 +74,45 @@
     - **1.1.6.18** Users shall be able to delete or update a comment s/he made before.
     - **1.1.6.19** Users shall be able to delete or update a rate s/he gave before.
 
- - #### **1.1.7 Registered Users Requirements**
+  - #### **1.1.7 Registered Users Requirements**
 
-     - #### **1.1.7.1 Profile Page**
+      - #### **1.1.7.1 Profile Page**
 
-       - **1.1.7.1.1** Users shall be able to provide information about the research area, recent publications and affiliation.
-       - **1.1.7.1.2** Users shall be able to link their Google Scholar or ResearchGate accounts.  
-       - **1.1.7.1.3** Users shall be able to edit their own profile page. 
-       - **1.1.7.1.4** Users shall be able to see invitations that are sent from the other users. 
-       - **1.1.7.1.5** Users shall be able to see messages that are sent from the other users. 
-       - **1.1.7.1.6** Users shall be able to see ratings and comments that are made by other users. 
-       - **1.1.7.1.7** Users shall be able to see their followers.
-       - **1.1.7.1.8** Users shall be able to see people who they follow.
+        - **1.1.7.1.1** Users shall be able to provide information about the research area, recent publications and affiliation.
+        - **1.1.7.1.2** Users shall be able to link their Google Scholar or ResearchGate accounts.  
+        - **1.1.7.1.3** Users shall be able to edit their own profile page. 
+        - **1.1.7.1.4** Users shall be able to see invitations that are sent from the other users. 
+        - **1.1.7.1.5** Users shall be able to see messages that are sent from the other users. 
+        - **1.1.7.1.6** Users shall be able to see ratings and comments that are made by other users. 
+        - **1.1.7.1.7** Users shall be able to see their followers.
+        - **1.1.7.1.8** Users shall be able to see people who they follow.
 
-     - #### **1.1.7.2 Creating / Editing Page**
+      - #### **1.1.7.2 Creating / Editing Page**
 
-       - **1.1.7.2.1** Users shall be able to provide information about: topic of the research, deadline of submission, milestones, codes, documents, result plots / figures, required skills in order to apply and if the the project is funded or not.
-       - **1.1.7.2.2** Users shall be able to add a summary part.
-       - **1.1.7.2.3** Users shall be able to state the type of the content (Paper or Project).
-       - **1.1.7.2.4** Users shall be able to state whether project/paper is private or public.
-       - **1.1.7.2.5** Users shall be able to add co-authors and  collaborators during creation of a project.
-       - **1.1.7.2.6** Users shall be able to add tags related to project/paper.
-       - **1.1.7.2.7** Collaborators shall be able to track the information shared by corresponding users.  
-       - **1.1.7.2.8** Collaborators shall be able to prepare document or article for submission simultaneously.
+        - **1.1.7.2.1** Users shall be able to provide information about: topic of the research, deadline of submission, milestones, codes, documents, result plots / figures, required skills in order to apply and if the the project is funded or not.
+        - **1.1.7.2.2** Users shall be able to add a summary part.
+        - **1.1.7.2.3** Users shall be able to state the type of the content (Paper or Project).
+        - **1.1.7.2.4** Users shall be able to state whether project/paper is private or public.
+        - **1.1.7.2.5** Users shall be able to add co-authors and  collaborators during creation of a project.
+        - **1.1.7.2.6** Users shall be able to add tags related to project/paper.
+        - **1.1.7.2.7** Collaborators shall be able to track the information shared by corresponding users.  
+        - **1.1.7.2.8** Collaborators shall be able to prepare document or article for submission simultaneously.
 
-    - #### **1.1.7.3 Paper/Project Page**
+     - #### **1.1.7.3 Paper/Project Page**
 
-       - **1.1.7.3.1** Users shall be able to create a new paper.
-       - **1.1.7.3.2** Users shall be able to create a new project.
-       - **1.1.7.3.3** Users shall be able to see the status of his/her paper(s).
-       - **1.1.7.3.4** Users shall be able to see the status of his/her project(s).
-       - **1.1.7.3.5** Users shall be able to edit the specifications of his/her paper(s).
-       - **1.1.7.3.6** Users shall be able to edit the specifications of his/her project(s).
-       - **1.1.7.3.7** Users shall be able to see his/her paper(s) in progress.
-       - **1.1.7.3.8** Users shall be able to see his/her project(s) in progress.
-       - **1.1.7.3.9** Users shall be able to edit the specifications of his/her paper(s) in progress.
-       - **1.1.7.3.10** Users shall be able to edit the specifications of his/her project(s) in progress.
-       - **1.1.7.3.11** Users shall be able to invite another user to collaborate on his/her paper(s) in progress.
-       - **1.1.7.3.12** Users shall be able to invite another user to collaborate on his/her project(s) in progress.
-       - **1.1.7.3.13** Users shall be able to accept or reject another users invitation to collaborate on his/her paper or project
+        - **1.1.7.3.1** Users shall be able to create a new paper.
+        - **1.1.7.3.2** Users shall be able to create a new project.
+        - **1.1.7.3.3** Users shall be able to see the status of his/her paper(s).
+        - **1.1.7.3.4** Users shall be able to see the status of his/her project(s).
+        - **1.1.7.3.5** Users shall be able to edit the specifications of his/her paper(s).
+        - **1.1.7.3.6** Users shall be able to edit the specifications of his/her project(s).
+        - **1.1.7.3.7** Users shall be able to see his/her paper(s) in progress.
+        - **1.1.7.3.8** Users shall be able to see his/her project(s) in progress.
+        - **1.1.7.3.9** Users shall be able to edit the specifications of his/her paper(s) in progress.
+        - **1.1.7.3.10** Users shall be able to edit the specifications of his/her project(s) in progress.
+        - **1.1.7.3.11** Users shall be able to invite another user to collaborate on his/her paper(s) in progress.
+        - **1.1.7.3.12** Users shall be able to invite another user to collaborate on his/her project(s) in progress.
+        - **1.1.7.3.13** Users shall be able to accept or reject another users invitation to collaborate on his/her paper or project
 
   - #### **1.1.8 Search Page**
 
