@@ -51,7 +51,7 @@
     - **1.1.6.1** Users shall login by email and password provided 
     - **1.1.6.2** Users shall be able to state whether s/he is looking for a project to collaborate
     - **1.1.6.3** Users shall be able to send request to join the team
-    - **1.1.6.4** Users ,as the owner of the projects, shall be able to accept or reject requests to join the team
+    - **1.1.6.4** Users, as the owner of the projects, shall be able to accept or reject requests to join the team
     - **1.1.6.5** Users shall be able to invite any user to participate
     - **1.1.6.6** Users shall be able to accept or reject invitations
     - **1.1.6.7** Users shall be able to rate and comment other users that s/he collaborated with during the collaboration and after the project is completed
@@ -90,7 +90,7 @@
       - #### **1.1.7.2 Creating / Editing Page**
 
         - **1.1.7.2.1** Users shall be able to provide information about: topic of the research, deadline of submission, milestones, codes, documents, result plots / figures, required skills in order to apply and if the the project is funded or not.
-        - **1.1.7.2.2** Users shall be able to add a summary part.
+        - **1.1.7.2.2** Users shall be able to add a summary(abstract) part.
         - **1.1.7.2.3** Users shall be able to state the type of the content (Paper or Project).
         - **1.1.7.2.4** Users shall be able to state whether project/paper is private or public.
         - **1.1.7.2.5** Users shall be able to add co-authors and  collaborators during creation of a project.
