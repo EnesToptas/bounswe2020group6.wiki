@@ -8,7 +8,7 @@
 ![](https://i.ibb.co/g77cZmM/3.png)
 
 # Make Comment #
-![](https://i.ibb.co/NK3Pwrn/Make-Comment-Seq-Diag.png)
+![](https://www.lucidchart.com/documents/embeddedchart/5b729ad7-a9ea-4cf4-80b1-903d71d93950)
 
 # File Complaints #
 ![](https://i.ibb.co/tzJGV7g/File-Conplains-Seq-Diag.png)
