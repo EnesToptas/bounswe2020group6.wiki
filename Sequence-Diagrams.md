@@ -1,11 +1,11 @@
 # See Upcoming Events in Detail #
 ![](https://i.ibb.co/WHqTLK8/1.png)
 
-# Search / Follow #
-![](https://i.ibb.co/d4gg8zL/2.png)
+# Search and Follow #
+![](https://i.ibb.co/Tt1bMnq/2.png)
 
-# Be private / Reject Invitation #
-![](https://i.ibb.co/1TrxjDs/3.png)
+# Be private #
+![](https://i.ibb.co/JQzcv7G/3.png)
 
 # Make Comment #
 ![](https://i.ibb.co/NK3Pwrn/Make-Comment-Seq-Diag.png)
