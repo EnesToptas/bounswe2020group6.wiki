@@ -1,1 +1,1 @@
-![Class Diagram](https://i.ibb.co/72jCQ7F/Class-Diagram-with-UML-Notation.png)
+![Class Diagram](https://raw.githubusercontent.com/bounswe/bounswe2020group6/master/Files/Diagrams/Class%20Diagram/Class%20Diagram.png)
