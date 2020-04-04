@@ -1,5 +1,5 @@
-# login / Become Academician #
-![](https://i.ibb.co/jHSN3v5/1diyagrm.png)
+# See Upcoming Events in Detail #
+![](https://i.ibb.co/vV4jXyw/1.png)
 
 # Search / Follow #
 ![](https://i.ibb.co/m8QqkzQ/2diyagrm.png)
