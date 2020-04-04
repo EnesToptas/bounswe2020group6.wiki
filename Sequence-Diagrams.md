@@ -14,7 +14,7 @@
 ![](https://i.ibb.co/tzJGV7g/File-Conplains-Seq-Diag.png)
 
 # Create Project #
-![](https://i.ibb.co/XsgDHph/Create-Project-Seq-Diag.png)
+![](https://raw.githubusercontent.com/bounswe/bounswe2020group6/master/Files/Diagrams/Sequence%20Diagrams/Create%20Project%20Seq.%20Diag.%20v2.png)
 
 # Delete Account #
 ![](https://i.ibb.co/r7cbyp2/Page-1.png)
