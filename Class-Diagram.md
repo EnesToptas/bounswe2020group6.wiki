@@ -1,1 +1,1 @@
-![Class Diagram](https://i.ibb.co/y5SZvQr/Class-Diagram.png)
+![Class Diagram](https://i.ibb.co/72jCQ7F/Class-Diagram-with-UML-Notation.png)
