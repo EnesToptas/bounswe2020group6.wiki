@@ -1,1 +1,1 @@
-![Use Case Diagram](https://i.ibb.co/ckKQD4b/Use-Case-Diagram-V1-Page-1.png)
+![Use Case Diagram](https://raw.githubusercontent.com/bounswe/bounswe2020group6/master/Files/Diagrams/Use%20Case%20Diagram/Use%20Case%20Diagram.png)
