@@ -2,7 +2,7 @@
 ![](https://i.ibb.co/vV4jXyw/1.png)
 
 # Search / Follow #
-![](https://i.ibb.co/m8QqkzQ/2diyagrm.png)
+![](https://i.ibb.co/zbmj1Xm/2.png)
 
 # Be private / Reject Invitation #
 ![](https://i.ibb.co/Fwn51Z0/3diyagrm.png)
