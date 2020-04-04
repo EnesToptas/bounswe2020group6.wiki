@@ -1,5 +1,5 @@
 # See Upcoming Events in Detail #
-![](https://i.ibb.co/vV4jXyw/1.png)
+![](https://i.ibb.co/WHqTLK8/1.png)
 
 # Search / Follow #
 ![](https://i.ibb.co/d4gg8zL/2.png)
