@@ -5,7 +5,7 @@
 ![](https://i.ibb.co/d4gg8zL/2.png)
 
 # Be private / Reject Invitation #
-![](https://i.ibb.co/Fwn51Z0/3diyagrm.png)
+![](https://i.ibb.co/1TrxjDs/3.png)
 
 # Make Comment #
 ![](https://i.ibb.co/NK3Pwrn/Make-Comment-Seq-Diag.png)
