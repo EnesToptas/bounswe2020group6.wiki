@@ -2,10 +2,10 @@
 ![](https://i.ibb.co/WHqTLK8/1.png)
 
 # Search and Follow #
-![](https://i.ibb.co/Tt1bMnq/2.png)
+![](https://i.ibb.co/FkpZN55/2.png)
 
 # Be private #
-![](https://i.ibb.co/JQzcv7G/3.png)
+![](https://i.ibb.co/g77cZmM/3.png)
 
 # Make Comment #
 ![](https://i.ibb.co/NK3Pwrn/Make-Comment-Seq-Diag.png)
