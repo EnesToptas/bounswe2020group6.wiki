@@ -74,6 +74,7 @@
     - **1.1.6.18** Users shall be able to delete or update a comment s/he made before.
     - **1.1.6.19** Users shall be able to delete or update a rate s/he gave before.
     - **1.1.6.20** Users shall be able to add additional files to the collaborated projects/papers.
+    - **1.1.6.21** Users shall be able to add additional files to their projects/papers in progress.
 
 
   - #### **1.1.7 Registered Users Requirements**
