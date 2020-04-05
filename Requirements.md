@@ -140,7 +140,8 @@
     - **1.2.1.2** System shall support semantic search.
     - **1.2.1.3** System shall provide a tagging system.
     - **1.2.1.4** System shall provide a filtering system. This system filters the content such as projects/papers/profiles showed to the registered user.
-    - **1.2.1.5** System shall provide a recommendation system that recommends papers/journals/projects/conferences to the registered user based on the user activities and profile.
+    - **1.2.1.5** System shall provide a recommendation mechanism that recommends papers/journals/projects/conferences to the registered user based on the user activities and profile.
+    - **1.2.1.6** System shall provide a recommendation mechanism for project owners, to recommend possible collaborators based on their research interests, or previous works in that area.
 
   - #### **1.2.2 Homepage**                                                                          
 
