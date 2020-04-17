@@ -1,7 +1,7 @@
 Hello! I am a Computer Engineering student at Bogazici University.
 
 Here is a quote from my favourite ones:
-> Imitation is the sincerest form of fluttery.
+> Imitation is the sincerest form of flattery.
 
 # Contact
 
