@@ -45,5 +45,5 @@
 * [W3C Standards Research](https://github.com/bounswe/bounswe2020group6/wiki/W3C-Standards-Research)
 * [W3C Activity Streams Reseacrh](https://github.com/bounswe/bounswe2020group6/wiki/W3C-Activity-Streams-Research)
 
-###Project Plan
-* [Project Plan] (https://github.com/bounswe/bounswe2020group6/wiki/cmpe352_2020_group6.pod)
+### Project Plan
+* [Project Plan](https://github.com/bounswe/bounswe2020group6/wiki/cmpe352_2020_group6.pod)
