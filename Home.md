@@ -6,13 +6,6 @@
 * We are a group of Computer Engineering students from Boğaziçi University who are currently taking CMPE352 and will be taking CMPE451 in the next semester. This page is the home page of our project which provides links to personal wiki page of each team member and detailed information regarding meetings, discussions and communication. <br/><br/>
 * This page will be updated throughout the semester.
 
-## Meeting Notes ##
-* [Meeting Notes #1](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-1)
-* [Meeting Notes #2](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-2)
-* [Meeting Notes #3](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-3)
-* [Meeting Notes #4](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-4)
-* [Meeting Notes #5](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-5)
-
 ## User Scenarios & Mockups
 
 * [User Scenarios & Mockups](https://github.com/bounswe/bounswe2020group6/wiki/User-Scenarios)
