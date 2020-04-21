@@ -36,6 +36,7 @@
 * [Assignment #4](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW4.pdf)
 * [Assignment #5](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW5.pdf)
 * [Assignment #6](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW6.txt)
+* [Assignment #7](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW7.pdf)
 ### 🔍 Issue Labels
 * [Issue Labels - Man Page](https://github.com/bounswe/bounswe2020group6/wiki/Issue-Labels)
 ### 📞 Communication Plan
