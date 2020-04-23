@@ -28,7 +28,8 @@
 **[Assingment7](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW7.pdf)**    
 
 ## Meeting Notes  
-
+1-Everyone will research tools for the assingment.
+2-Everyone will fix project plan according to feedback.
 
 **Issues**  
 ------  
