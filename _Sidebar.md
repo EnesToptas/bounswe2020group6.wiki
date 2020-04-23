@@ -28,6 +28,7 @@
 * [Meeting #5 (12.03.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-5)
 * [Meeting #6 (05.04.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-6)
 * [Meeting #7 (16.04.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-7)
+* [Meeting #8 (23.04.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-8)
 
 ### 📎 Assignments
 * [Assignment #1](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/Cmpe352HW1.pdf)
