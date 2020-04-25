@@ -20,6 +20,7 @@
   * [Use Case Diagram](https://github.com/bounswe/bounswe2020group6/wiki/Use-Case-Diagram)
   * [Class Diagram](https://github.com/bounswe/bounswe2020group6/wiki/Class-Diagram)
   * [Sequence Diagrams](https://github.com/bounswe/bounswe2020group6/wiki/Sequence-Diagrams)
+
 ### 🗓 Meeting Notes
 * [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-1)
 * [Meeting #2 (20.02.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-2)
@@ -29,7 +30,8 @@
 * [Meeting #6 (05.04.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-6)
 * [Meeting #7 (16.04.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-7)
 * [Meeting #8 (23.04.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-8)
-
+### Milestones
+* [Milestone Report 1](https://github.com/bounswe/bounswe2020group6/wiki/Milestone-Report-1)
 ### 📎 Assignments
 * [Assignment #1](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/Cmpe352HW1.pdf)
 * [Assignment #2](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW2.pdf)
