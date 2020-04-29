@@ -147,6 +147,7 @@
   - #### **1.2.2 Homepage**                                                                          
 
     - **1.2.2.1** System shall provide a homepage for each registered user, showcasing recent sharings.
+    - **1.2.2.2** System shall provide ongoing activities of the collaborators for each registered user.
 
   - #### **1.2.3 Profile Page**                                                                          
 
