@@ -120,9 +120,10 @@
   - #### **1.1.8 Search Page**
 
     - **1.1.8.1** Users shall be able to search; other users, papers, projects, conferences and journals within the system.
-    - **1.1.8.2** Users shall be able to filter search results with regards to the research area, topic, scope and difficulty.
-    - **1.1.8.3** Users shall be able to find related posts searching related keywords.
-    - **1.1.8.4** Users shall be able to view previews of papers/journals/projects/conferences related to their activities, profile and interests.
+    - **1.1.8.2** Users shall not be able to see private projects/papers unless he/she is a contributor of that project/paper.
+    - **1.1.8.3** Users shall be able to filter search results with regards to the research area, topic, scope and difficulty.
+    - **1.1.8.4** Users shall be able to find related posts searching related keywords.
+    - **1.1.8.5** Users shall be able to view previews of papers/journals/projects/conferences related to their activities, profile and interests.
 
   - #### **1.1.9 Events Page**
 
