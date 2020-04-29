@@ -178,13 +178,14 @@
   - **2.2.2** The website and the application shall be available in English.
   - **2.2.3** The system shall notify users in case of a failure.
   - **2.2.4** Any failure in the system shall be handled in at most half an hour.
+  - **2.2.5** The system shall support Safari, Chrome and Firexfox as a browser and shall support Android 7.0 and later versions.
 - ### **2.3 Perfomance & Scalability**
   - **2.3.1** The system shall use queuing algorithms and caching mechanism to reduce response time.
   - **2.3.2** The system shall respond to a request at most 5 seconds.
   - **2.3.3** The system shall be able to respond up to 1000 requests per second.
 
 - ### **2.4 Security**
-  - **2.4.1** The system shall be protected from unauthorized accesses and attacks to the system and its stored data according to [KVKK](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf)  
+  - **2.4.1** The system shall be protected from unauthorized accesses and attacks to the system and its stored data according to [KVKK](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf) and [GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32016R0679)  
   - **2.4.2** The system shall force users to use strong passwords that contain a lowercase letter, an uppercase letter, a number and a special character and contain 6-24 characters in total.
   - **2.4.3** The system shall store only the hashed version of passwords.
   - **2.4.4** The system shall force users to change their passwords once a year.
