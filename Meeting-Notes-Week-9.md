@@ -38,6 +38,8 @@
 7-Backend: Tuba,Ömer,Hamza,Ahmet 
 8-Frontend: Salih,Cemre,Doğu,Emilcan, 
 9-Milestone Tasks:
+Old Works and Documents Will Be Written In Milestone:
+Salih
 
 Evaluation of tools and processes:
 Github –  Doğu
@@ -59,8 +61,8 @@ Tuba
 | :---:      | :---:       | :---:           |
 | **Creating Meeting Notes 9** | _Ömer Faruk_ | _01.05.2020 23.59_ |
 | **Assigning Issues Of Week 9** | _Ömer Faruk_| _01.05.2020 23.59_ |
-| **Old Works Will Be Written In Milestone** | _Salih_| _07.05.2020 23.59_ |
 | **Looking Up Google Scholars API And Publicity** | _Cemre_ | _07.05.2020 23.59_ |
+| **Ram Chart Will Be Completed In Project Plan** | _Ahmet_ | _07.05.2020 23.59_ |
 | **CMPE451 Plan Will Be Completed In Project Plan** | _Hazer,Enes,Gülperi,Hamza_| _07.05.2020 23.59_ |
 | **A simple backend will be created** | _Ömer,Tuba,Hamza,Ahmet_ | _07.05.2020 23.59_ |
 | **A simple frontend will be created**| _Salih,Cemre,Emilcan,Doğu_| _07.05.2020 23.59_ |
