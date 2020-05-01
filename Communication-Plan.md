@@ -6,5 +6,6 @@
 | Bogazici University, Cmpe Building, BM Classes | Customer Meeting | When Needed |	Some members | Face-to-face  | 
 | Whatsapp | Urgent Communication | Anytime |	All members | Online  | 
 | Piazza | Communication With The Customer | Anytime |	All members | Online  | 
+| Zoom | Weekly Review | Every Thursday @ 12 PM | All members | Online  | 
 
 
