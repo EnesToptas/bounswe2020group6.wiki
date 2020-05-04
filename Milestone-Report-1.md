@@ -1,1 +1,1 @@
-Milestone 1
+[to be changed](https://github.com/bounswe/bounswe2020group6/blob/master/Files/Templates/milestone1.docx)Milestone 1
