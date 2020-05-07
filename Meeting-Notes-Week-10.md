@@ -22,12 +22,12 @@
  
 ## Agenda    
 1-Review current progress on API creation assingment.  
-2-Talk about APIs available, sources by Cemre.  
+2-Talk about APIs available, inspect sources found by Cemre.  
 **[Assingment7](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW7.pdf)**    
 
 ## Meeting Notes  
 1-Emilcan will ask questions to customer about api, web page, frontend template  
-2-Hazer, Enes, Gülperi research Restful API and implement Restful API  
+2-Hazer, Enes, Gülperi will research Restful API and implement Restful API  
 
 
 **Issues**  
