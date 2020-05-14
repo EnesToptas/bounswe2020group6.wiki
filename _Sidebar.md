@@ -32,6 +32,8 @@
 * [Meeting #8 (23.04.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-8)
 * [Meeting #9 (30.04.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-9)
 * [Meeting #10 (07.05.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-10)
+* [Meeting #11 (14.05.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-11)
+
 ### Milestones
 * [Milestone Report 1](https://github.com/bounswe/bounswe2020group6/blob/master/deliverables/M1-Group6.pdf)
 ### 📎 Assignments
