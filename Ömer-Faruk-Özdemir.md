@@ -8,6 +8,6 @@ Hello there! This my wiki page. I am a senior at Bogazici University Computer En
 
 1-I created main flask template.
 
-2-I created structure for scholarly recieving part with open TODO functions.
+2-I created structure for scholarly part of the project with open TODO functions.
 
 3-I created an endpoint for plotting any given country as an input, day by day case no.
