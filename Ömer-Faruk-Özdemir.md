@@ -11,3 +11,7 @@ Hello there! This my wiki page. I am a senior at Bogazici University Computer En
 2-I created structure for scholarly part of the project with open TODO functions.
 
 3-I created an endpoint for plotting any given country as an input, day by day case no.
+
+http://ec2-54-229-68-140.eu-west-1.compute.amazonaws.com/plotCountry?country=turkey
+
+You can change the last part as the input country :)
