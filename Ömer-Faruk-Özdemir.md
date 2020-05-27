@@ -18,27 +18,9 @@ You can change the last part as the input country :)
 
 Here plotDataFetch returns a json with having all covid statistics about the country.
 
-
 `def plotDataFetch(countryName):`
     `link="https://api.covid19api.com/total/country/"+countryName+"/status/confirmed"`
     `r=requests.get(link)`
     `if not 'json' in r.headers.get('Content-Type'):`
         `return False`
     `return json.loads(r.text)`
-
-`#Returns plot from total case request`
-`def create_figure(countryName):`
-    `j=plotDataFetch(countryName)`
-    `if j==False:`
-        `return False`
-    `fig = Figure()`
-    `axis = fig.add_subplot(1, 1, 1)`
-    
-    `dayNo=len(j)`
-    `dayByDayTotalNo=[0]*dayNo    `
-    `for i in range(len(j)):`
-        `dayByDayTotalNo[i]=j[i]["Cases"]    `
-    `fig = Figure()`
-    `axis = fig.add_subplot(1, 1, 1)`
-    `axis.plot(dayByDayTotalNo)`
-    `return fig`
