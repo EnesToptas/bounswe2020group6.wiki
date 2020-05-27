@@ -22,5 +22,7 @@ And /api/plot returns this json.
 
 Also /plot_country uses this data to plot the graph.
 
-![p1](G:\Terms\term7\cmpe352\bounswe2020group6.wiki\faruk_s1.png)
-![p2](G:\Terms\term7\cmpe352\bounswe2020group6.wiki\faruk_s2.png)
+[p1](G:\Terms\term7\cmpe352\bounswe2020group6.wiki\faruk_s1.png)
+
+[p2](G:\Terms\term7\cmpe352\bounswe2020group6.wiki\faruk_s2.png)
+
