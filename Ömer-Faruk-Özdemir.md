@@ -18,15 +18,3 @@ You can change the last part as the input country :)
 
 Here plotDataFetch returns a json with having all covid statistics about the country.
 
-`def plotDataFetch(countryName):`
-
-    `link="https://api.covid19api.com/total/country/"+countryName+"/status/confirmed"`
-
-    `r=requests.get(link)`
-
-    `if not 'json' in r.headers.get('Content-Type'):`
-
-        `return False`
-
-    `return json.loads(r.text)`
-
