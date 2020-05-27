@@ -4,7 +4,7 @@ Hello there! This my wiki page. I am a senior at Bogazici University Computer En
 * [GitHub](https://github.com/farukozderim)
 
 
-### Update With Practice-APP
+### Update With practice-app
 
 1-I created main flask template.
 
