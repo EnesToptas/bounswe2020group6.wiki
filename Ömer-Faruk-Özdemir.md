@@ -18,3 +18,4 @@ You can change the last part as the input country :)
 
 Here plotDataFetch returns a json with having all covid statistics about the country.
 
+![p1](G:\Terms\term7\cmpe352\bounswe2020group6.wiki\faruk_s1.png)
