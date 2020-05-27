@@ -18,4 +18,9 @@ You can change the last part as the input country :)
 
 Here plotDataFetch returns a json with having all covid statistics about the country.
 
+And /api/plot returns this json.
+
+Also /plot_country uses this data to plot the graph.
+
 ![p1](G:\Terms\term7\cmpe352\bounswe2020group6.wiki\faruk_s1.png)
+![p2](G:\Terms\term7\cmpe352\bounswe2020group6.wiki\faruk_s2.png)
