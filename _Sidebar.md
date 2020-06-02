@@ -57,3 +57,7 @@
 ### Project Plan  
 
 * [Project Plan](https://github.com/bounswe/bounswe2020group6/wiki/Project-Plan)
+
+### Brain Storms  
+
+* [Spring 2020 Review](https://moodle.boun.edu.tr/mod/wiki/view.php?pageid=3355&group=1918)

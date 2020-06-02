@@ -22,6 +22,9 @@
 ## Communication Plan ##
 * [Communication Plan](https://github.com/bounswe/bounswe2020group6/wiki/Communication-Plan)
 
+## Practice-App ##
+* [Practice-App](https://github.com/bounswe/bounswe2020group6/tree/master/practice-app)
+
 ## Team Members ##
 * [Ahmet Berat Can](https://github.com/bounswe/bounswe2020group6/wiki/Ahmet-Berat-Can)
 * [Cemre Efe Karakaş](https://github.com/bounswe/bounswe2020group6/wiki/Cemre-Efe-Karaka%C5%9F)

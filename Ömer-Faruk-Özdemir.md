@@ -14,7 +14,17 @@ Hello there! This my wiki page. I am a senior at Bogazici University Computer En
 
 http://ec2-54-229-68-140.eu-west-1.compute.amazonaws.com/plotCountry?country=turkey
 
+
+
 You can change the last part as the input country :)
 
 Here plotDataFetch returns a json with having all covid statistics about the country.
+
+And /api/plot returns this json.
+
+Also /plot_country uses this data to plot the graph.
+
+![p1](https://github.com/bounswe/bounswe2020group6/wiki/faruk_s1.png)
+
+![p2](https://github.com/bounswe/bounswe2020group6/wiki/faruk_s2.png)
 
