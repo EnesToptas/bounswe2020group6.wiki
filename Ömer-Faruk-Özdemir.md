@@ -26,5 +26,5 @@ Also /plot_country uses this data to plot the graph.
 
 ![p1](https://github.com/bounswe/bounswe2020group6/wiki/faruk_s1.png)
 
-![p2](https://github.com/bounswe/bounswe2020group6/wiki/faruk_s2.png)
+![p2](https://github.com/bounswe/bounswe2020group6/wiki/faruk_s3.png)
 
