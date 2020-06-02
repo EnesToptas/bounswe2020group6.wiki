@@ -22,6 +22,12 @@ Here plotDataFetch returns a json with having all covid statistics about the cou
 
 And /api/plot returns this json.
 
+Example:
+
+curl --data "name=turkey" http://ec2-54-229-68-140.eu-west-1.compute.amazonaws.com/api/plot.png
+
+curl --data "name=uk" http://ec2-54-229-68-140.eu-west-1.compute.amazonaws.com/api/plot.png
+
 Also /plot_country uses this data to plot the graph.
 
 ![p1](https://github.com/bounswe/bounswe2020group6/wiki/faruk_s1.png)
