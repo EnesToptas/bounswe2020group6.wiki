@@ -14,7 +14,7 @@ Hello there! This my wiki page. I am a senior at Bogazici University Computer En
 
 http://ec2-54-229-68-140.eu-west-1.compute.amazonaws.com/plotCountry?country=turkey
 
-
+http://ec2-54-229-68-140.eu-west-1.compute.amazonaws.com/plotCountry?country=china
 
 You can change the last part as the input country :)
 
@@ -24,9 +24,11 @@ And /api/plot returns this json.
 
 Example:
 
-curl --data "name=turkey" http://ec2-54-229-68-140.eu-west-1.compute.amazonaws.com/api/plot.png
+curl --header "Content-Type: application/json" --request POST --data '{"name":"turkey"}' http://ec2-54-229-68-140.eu-west-1.compute.amazonaws.com/api/plot.png
 
-curl --data "name=uk" http://ec2-54-229-68-140.eu-west-1.compute.amazonaws.com/api/plot.png
+curl --header "Content-Type: application/json" --request POST --data '{"name":"sweden"}' http://ec2-54-229-68-140.eu-west-1.compute.amazonaws.com/api/plot.png
+
+curl --header "Content-Type: application/json" --request POST --data '{"name":"china"}' http://ec2-54-229-68-140.eu-west-1.compute.amazonaws.com/api/plot.png
 
 Also /plot_country uses this data to plot the graph.
 
